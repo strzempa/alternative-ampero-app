@@ -38,12 +38,15 @@ abstract final class AppPaths {
   /// A file name that is safe on macOS and Windows.
   static String safeName(String s) => s.replaceAll(RegExp(r'[\\/:*?"<>|]+'), '_').trim();
 
-  /// The MIDI helper: next to the app's .exe in the Windows download, otherwise the one built in
+  /// The MIDI helper: inside the downloaded app (.exe folder / .app bundle), otherwise the one built in
   /// this repository, found by walking up from the app bundle or the working directory.
   static String? findHelper() {
-    if (Platform.isWindows) {
-      final beside = File('${File(Platform.resolvedExecutable).parent.path}/ampero-midi.exe');
-      if (beside.existsSync()) return beside.path;
+    // the downloaded app: next to the .exe on Windows, inside the .app bundle on macOS
+    final exeDir = File(Platform.resolvedExecutable).parent.path;
+    for (final f in Platform.isWindows
+        ? ['$exeDir/ampero-midi.exe']
+        : ['$exeDir/ampero-midi', '$exeDir/../Resources/ampero-midi']) {
+      if (File(f).existsSync()) return f;
     }
     final rel = Platform.isWindows
         ? 'helper/ampero-midi-win/ampero-midi.exe'

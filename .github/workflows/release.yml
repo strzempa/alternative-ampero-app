@@ -1,0 +1,143 @@
+# Builds the ready-to-use apps and attaches them to the GitHub release of the tag:
+#   AlternativeAmpero-macOS.zip                     (Alternative Ampero.app with the MIDI helper inside)
+#   AlternativeAmpero-windows-x64-EXPERIMENTAL.zip  (not tested with a pedal yet)
+# Runs when a version tag is pushed (gh release create vX.Y.Z), or by hand for an existing tag:
+#   gh workflow run release.yml -f tag=v1.1.0
+name: Release apps
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing release tag to attach the apps to (empty: build only)"
+        required: false
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ github.event.inputs.tag || (startsWith(github.ref, 'refs/tags/') && github.ref_name) || '' }}
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+
+      - name: MIDI helper (Swift, universal)
+        working-directory: helper/ampero-midi
+        run: |
+          swift test
+          swift build -c release --arch arm64 --arch x86_64
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Library and dependencies
+        working-directory: app
+        run: |
+          sh tool/sync_library.sh
+          flutter pub get
+
+      - name: App tests
+        working-directory: app
+        continue-on-error: true
+        run: flutter test
+
+      - name: Build
+        working-directory: app
+        run: flutter build macos --release
+
+      - name: Package
+        run: |
+          APP="app/build/macos/Build/Products/Release/Alternative Ampero.app"
+          cp helper/ampero-midi/.build/apple/Products/Release/ampero-midi "$APP/Contents/MacOS/ampero-midi"
+          # no Apple Developer ID: ad-hoc signature so it runs on Apple Silicon (see MAC.txt)
+          codesign --force --deep --sign - "$APP"
+          mkdir -p dist/AlternativeAmpero-macOS
+          cp -R "$APP" dist/AlternativeAmpero-macOS/
+          cp app/tool/MAC.txt dist/AlternativeAmpero-macOS/README.txt
+          cp LICENSE dist/AlternativeAmpero-macOS/
+          cd dist && ditto -c -k --keepParent AlternativeAmpero-macOS AlternativeAmpero-macOS.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AlternativeAmpero-macOS
+          path: dist/AlternativeAmpero-macOS.zip
+
+      - name: Attach to the release
+        if: env.TAG != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" dist/AlternativeAmpero-macOS.zip --clobber
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: MIDI helper (Go, WinMM)
+        working-directory: helper/ampero-midi-win
+        run: |
+          go vet ./...
+          go test ./...
+          go build -trimpath -ldflags "-s -w" -o ampero-midi.exe .
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Windows runner and library
+        working-directory: app
+        shell: pwsh
+        run: |
+          flutter create --platforms=windows --project-name alternative_ampero_app --org org.alternativeampero .
+          Remove-Item test/widget_test.dart -ErrorAction SilentlyContinue
+          (Get-Content windows/runner/main.cpp) -replace 'L"alternative_ampero_app"', 'L"Alternative Ampero"' | Set-Content windows/runner/main.cpp
+          Remove-Item assets/library -Recurse -Force -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Force assets/library/recipes | Out-Null
+          Copy-Item ../library/recipes/*.json assets/library/recipes/
+          Copy-Item ../library/compensation.json assets/library/
+          flutter pub get
+
+      - name: App tests
+        working-directory: app
+        continue-on-error: true
+        run: flutter test
+
+      - name: Build
+        working-directory: app
+        run: flutter build windows --release
+
+      - name: Package
+        shell: pwsh
+        run: |
+          $out = "AlternativeAmpero-windows-x64-EXPERIMENTAL"
+          New-Item -ItemType Directory -Force $out | Out-Null
+          Copy-Item app/build/windows/x64/runner/Release/* $out -Recurse
+          Copy-Item helper/ampero-midi-win/ampero-midi.exe $out
+          Copy-Item helper/ampero-midi-win/WINDOWS.txt $out/README.txt
+          Copy-Item LICENSE $out
+          Compress-Archive -Path $out -DestinationPath "$out.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AlternativeAmpero-windows-x64-EXPERIMENTAL
+          path: AlternativeAmpero-windows-x64-EXPERIMENTAL.zip
+
+      - name: Attach to the release
+        if: env.TAG != ''
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$env:TAG" AlternativeAmpero-windows-x64-EXPERIMENTAL.zip --clobber

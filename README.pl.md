@@ -47,16 +47,29 @@ modułów w aplikacji, banku fabrycznego, Linuksa. Windows jest eksperymentalny 
 - Nic się nie zapisuje bez Twojego działania: przycisk Zapisz w aplikacji albo kod potwierdzenia dla asystenta.
 - Bank fabryczny nigdy nie jest nadpisywany.
 
+## Pobierz
+
+Pobierz aplikację dla swojego systemu z **[Releases](https://github.com/strzempa/alternative-ampero-app/releases/latest)**
+(nie pliki „Source code”):
+
+- **macOS**: `AlternativeAmpero-macOS.zip`. Rozpakuj i przeciągnij *Alternative Ampero.app* do Aplikacji.
+  Przy pierwszym uruchomieniu trzeba kliknąć „Otwórz mimo to” w Ustawieniach systemowych > Prywatność
+  i ochrona (aplikacja nie jest podpisana płatnym kontem Apple); szczegóły w README.txt w zipie.
+- **Windows**: `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip`, nieprzetestowany, patrz niżej.
+
+Potrzebny jest też zainstalowany oficjalny **Ampero Editor** (z niego czytana jest lista efektów);
+zamknij go na czas pracy z tą aplikacją.
+
 ## Windows (eksperymentalnie)
 
 Pobierz `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip` z
 [Releases](https://github.com/strzempa/alternative-ampero-app/releases), rozpakuj, zamknij Ampero
 Editor i uruchom `alternative_ampero_app.exe` (`ampero-midi.exe` musi leżeć obok). Szczegóły i szybki
 test: [helper/ampero-midi-win/WINDOWS.txt](helper/ampero-midi-win/WINDOWS.txt). Wersję buduje GitHub
-Actions ([.github/workflows/windows.yml](.github/workflows/windows.yml)); pomocnik MIDI jest napisany
+Actions ([.github/workflows/release.yml](.github/workflows/release.yml)); pomocnik MIDI jest napisany
 w Go na WinMM ([helper/ampero-midi-win](helper/ampero-midi-win)).
 
-## Szybki start (macOS)
+## Budowanie ze źródeł (macOS)
 
 Wymagania: macOS, zainstalowany oficjalny **Ampero Editor** (z niego czytany jest katalog efektów),
 Flutter 3.22+, narzędzia wiersza poleceń Xcode (Swift).

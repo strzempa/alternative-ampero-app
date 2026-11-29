@@ -9,6 +9,8 @@
   workflow that builds the app and attaches `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip` to the
   release. The author has no Windows machine: please try it and send a
   [Windows test report](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- **Ready-to-use macOS app** in every release (`AlternativeAmpero-macOS.zip`, universal, MIDI helper
+  inside, ad-hoc signed), built by GitHub Actions.
 - Windows paths for settings (%APPDATA%) and for finding Ampero Editor's catalog.
 - Presets from other players are welcome: README notes and a preset issue template.
 
@@ -19,6 +21,8 @@
   oraz GitHub Actions, które budują aplikację i dołączają do wydania
   `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip`. Autor nie ma komputera z Windows: spróbuj i wyślij
   [raport z testu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- **Gotowa aplikacja na macOS** w każdym wydaniu (`AlternativeAmpero-macOS.zip`, Apple Silicon i Intel,
+  pomocnik MIDI w środku, podpis ad-hoc), budowana przez GitHub Actions.
 - Ścieżki Windows dla ustawień (%APPDATA%) i szukania katalogu z Ampero Editor.
 - Presety od innych grających mile widziane: informacja w README i szablon zgłoszenia.
 

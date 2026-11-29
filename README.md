@@ -47,16 +47,29 @@ the app, the factory bank, Linux. Windows is experimental and untested (see abov
 - Nothing is saved without your action: Save in the app, or a confirmation code for the assistant.
 - The factory bank is never written.
 
+## Download
+
+Get the app for your system from **[Releases](https://github.com/strzempa/alternative-ampero-app/releases/latest)**
+(not the "Source code" files):
+
+- **macOS**: `AlternativeAmpero-macOS.zip`. Unzip, drag *Alternative Ampero.app* to Applications.
+  The first start needs "Open Anyway" in System Settings > Privacy & Security (the app is not signed
+  with a paid Apple ID); see the README.txt in the zip.
+- **Windows**: `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip`, untested, see below.
+
+You also need the official **Ampero Editor installed** (the effects list is read from it); close it
+while you use this app.
+
 ## Windows (experimental)
 
 Download `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip` from
 [Releases](https://github.com/strzempa/alternative-ampero-app/releases), unzip, close Ampero Editor,
 run `alternative_ampero_app.exe` (keep `ampero-midi.exe` next to it). Details and a quick check:
 [helper/ampero-midi-win/WINDOWS.txt](helper/ampero-midi-win/WINDOWS.txt). The build is made by
-GitHub Actions ([.github/workflows/windows.yml](.github/workflows/windows.yml)); the MIDI helper is
+GitHub Actions ([.github/workflows/release.yml](.github/workflows/release.yml)); the MIDI helper is
 written in Go on WinMM ([helper/ampero-midi-win](helper/ampero-midi-win)).
 
-## Quick start (macOS)
+## Build from source (macOS)
 
 Requirements: macOS, the official **Ampero Editor** installed (the effects catalog is read from it),
 Flutter 3.22+, Xcode command line tools (Swift).
