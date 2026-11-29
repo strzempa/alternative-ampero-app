@@ -20,8 +20,7 @@ Future<void> main(List<String> argv) async {
     stdout.writeln('usage: ampero_probe [--helper PATH] [--name Ampero] [--tag 2|P|d|all] [--out FILE]');
     return;
   }
-  const built = '../helper/ampero-midi/.build/release/ampero-midi';
-  final helper = arg('--helper', File(built).existsSync() ? built : 'ampero-midi')!;
+  final helper = arg('--helper', defaultHelperPath())!;
   final stamp = DateTime.now().toIso8601String().replaceAll(':', '-').split('.').first;
   final out = arg('--out', 'probe-$stamp.json')!;
   final tagArg = arg('--tag', 'all')!;

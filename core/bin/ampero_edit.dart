@@ -25,8 +25,7 @@ Future<void> main(List<String> argv) async {
     return v;
   }
 
-  const built = '../helper/ampero-midi/.build/release/ampero-midi';
-  final helper = opt('--helper') ?? (File(built).existsSync() ? built : 'ampero-midi');
+  final helper = opt('--helper') ?? defaultHelperPath();
   final catalog = loadCatalog(opt('--catalog'));
   if (catalog == null) {
     stderr.writeln('No catalog: install Ampero Editor in /Applications or pass --catalog');

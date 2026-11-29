@@ -7,7 +7,9 @@ abstract final class AppPaths {
 
   static String get support => Platform.isMacOS
       ? '$_home/Library/Application Support/Alternative Ampero App'
-      : '$_home/.alternative_ampero_app';
+      : Platform.isWindows
+          ? '${Platform.environment['APPDATA'] ?? _home}/Alternative Ampero App'
+          : '$_home/.alternative_ampero_app';
 
   static String get documents => '$_home/Documents/Alternative Ampero';
 
@@ -36,10 +38,16 @@ abstract final class AppPaths {
   /// A file name that is safe on macOS and Windows.
   static String safeName(String s) => s.replaceAll(RegExp(r'[\\/:*?"<>|]+'), '_').trim();
 
-  /// The ampero-midi helper built in this repository, found by walking up from the app bundle
-  /// (…/app/build/macos/…/Alternative Ampero.app/Contents/MacOS/…) or the working directory.
+  /// The MIDI helper: next to the app's .exe in the Windows download, otherwise the one built in
+  /// this repository, found by walking up from the app bundle or the working directory.
   static String? findHelper() {
-    const rel = 'helper/ampero-midi/.build/release/ampero-midi';
+    if (Platform.isWindows) {
+      final beside = File('${File(Platform.resolvedExecutable).parent.path}/ampero-midi.exe');
+      if (beside.existsSync()) return beside.path;
+    }
+    final rel = Platform.isWindows
+        ? 'helper/ampero-midi-win/ampero-midi.exe'
+        : 'helper/ampero-midi/.build/release/ampero-midi';
     for (final start in [Platform.resolvedExecutable, Directory.current.path]) {
       var dir = Directory(start);
       for (var i = 0; i < 12; i++) {

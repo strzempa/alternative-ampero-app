@@ -27,6 +27,18 @@ class IncomingSysex {
   final AmperoFrame? frame;
 }
 
+/// The helper built in this repository, relative to core/: the Swift one on macOS
+/// (helper/ampero-midi) or the Go one on Windows (helper/ampero-midi-win, experimental).
+String defaultHelperPath() {
+  final candidates = Platform.isWindows
+      ? ['../helper/ampero-midi-win/ampero-midi.exe', 'ampero-midi.exe']
+      : ['../helper/ampero-midi/.build/release/ampero-midi'];
+  for (final c in candidates) {
+    if (File(c).existsSync()) return c;
+  }
+  return Platform.isWindows ? 'ampero-midi.exe' : 'ampero-midi';
+}
+
 class MidiHelperTransport {
   /// For tests: any line sink + line stream pair that behaves like the helper.
   MidiHelperTransport.fromStreams({

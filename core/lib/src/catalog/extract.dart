@@ -9,16 +9,23 @@ import 'dart:io';
 const List<String> amperoEditorDataDirs = [
   '/Library/Application Support/Hotone/Ampero Editor/File',
   'C:/Program Files/Hotone/Ampero Editor/File',
+  'C:/Program Files (x86)/Hotone/Ampero Editor/File',
+  'C:/Program Files/Hotone/Ampero Editor',
+  'C:/Program Files (x86)/Hotone/Ampero Editor',
 ];
 
 /// The first folder holding algorithm_50.xml: [extra] first, then the default places and the
 /// user's own Library folder.
 Directory? findAmperoEditorData({List<String> extra = const []}) {
-  final home = Platform.environment['HOME'];
+  final env = Platform.environment;
+  final home = env['HOME'];
   for (final path in [
     ...extra,
     ...amperoEditorDataDirs,
     if (home != null) '$home/Library/Application Support/Hotone/Ampero Editor/File',
+    // Windows: where the editor keeps algorithm_50.xml is not confirmed yet (experimental support)
+    for (final v in ['ProgramData', 'APPDATA', 'LOCALAPPDATA'])
+      if (env[v] != null) ...['${env[v]}/Hotone/Ampero Editor/File', '${env[v]}/Hotone/Ampero Editor'],
   ]) {
     if (File('$path/algorithm_50.xml').existsSync()) return Directory(path);
   }

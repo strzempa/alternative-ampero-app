@@ -1,4 +1,6 @@
 // Not connected: find the catalog, then connect the pedal or open the demo.
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 
 import '../l10n.dart';
@@ -106,8 +108,10 @@ class _ConnectScreenState extends State<ConnectScreen> {
                       Expanded(
                         child: TextField(
                           controller: _path,
-                          decoration:
-                              const InputDecoration(hintText: '/Library/Application Support/Hotone/Ampero Editor/File'),
+                          decoration: InputDecoration(
+                              hintText: Platform.isWindows
+                                  ? r'C:\Program Files\Hotone\Ampero Editor\File'
+                                  : '/Library/Application Support/Hotone/Ampero Editor/File'),
                           onSubmitted: (v) => app.loadCatalog(path: v),
                         ),
                       ),

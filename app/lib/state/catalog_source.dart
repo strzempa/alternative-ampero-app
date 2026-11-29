@@ -23,6 +23,9 @@ class CatalogSource {
   static String? _defaultCache() {
     final home = Platform.environment['HOME'] ?? Platform.environment['USERPROFILE'];
     if (home == null) return null;
+    if (Platform.isWindows) {
+      return '${Platform.environment['APPDATA'] ?? home}/Alternative Ampero App/catalog_mp50.json';
+    }
     return Platform.isMacOS
         ? '$home/Library/Application Support/Alternative Ampero App/catalog_mp50.json'
         : '$home/.alternative_ampero_app/catalog_mp50.json';

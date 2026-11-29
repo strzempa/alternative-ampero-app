@@ -19,6 +19,12 @@ Do tego **biblioteka 43 gotowych presetów** inspirowanych znanymi gitarzystami 
 > firmware, Ampero One / II i inne systemy nie były testowane. Zanim zaczniesz, zrób kopię presetów
 > oficjalnym edytorem.
 
+> **Windows: wersja eksperymentalna.** Od 1.1 jest wersja na Windows (do pobrania w
+> [Releases](https://github.com/strzempa/alternative-ampero-app/releases)), ale nie mam komputera
+> z Windows i **nikt jej jeszcze nie sprawdził z pedałem**. Liczę na społeczność: jeśli spróbujesz,
+> [daj znać, jak poszło](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml),
+> nawet jeśli nie zadziała. Dziękuję!
+
 ## Co działa (v1.0)
 
 | Część | Stan |
@@ -31,7 +37,7 @@ Do tego **biblioteka 43 gotowych presetów** inspirowanych znanymi gitarzystami 
 | Katalog efektów | Budowany lokalnie z Twojej instalacji Ampero Editor; pliki Hotone nie są dołączane |
 
 Jeszcze nie ma: odbierania zmian zrobionych na samym pedale przy otwartej aplikacji, przestawiania
-modułów w aplikacji, banku fabrycznego, Windows/Linux.
+modułów w aplikacji, banku fabrycznego, Linuksa. Windows jest eksperymentalny i nieprzetestowany (wyżej).
 
 ## Bezpieczeństwo
 
@@ -40,6 +46,15 @@ modułów w aplikacji, banku fabrycznego, Windows/Linux.
 - Komendy aktualizacji firmware'u są całkowicie zablokowane.
 - Nic się nie zapisuje bez Twojego działania: przycisk Zapisz w aplikacji albo kod potwierdzenia dla asystenta.
 - Bank fabryczny nigdy nie jest nadpisywany.
+
+## Windows (eksperymentalnie)
+
+Pobierz `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip` z
+[Releases](https://github.com/strzempa/alternative-ampero-app/releases), rozpakuj, zamknij Ampero
+Editor i uruchom `alternative_ampero_app.exe` (`ampero-midi.exe` musi leżeć obok). Szczegóły i szybki
+test: [helper/ampero-midi-win/WINDOWS.txt](helper/ampero-midi-win/WINDOWS.txt). Wersję buduje GitHub
+Actions ([.github/workflows/windows.yml](.github/workflows/windows.yml)); pomocnik MIDI jest napisany
+w Go na WinMM ([helper/ampero-midi-win](helper/ampero-midi-win)).
 
 ## Szybki start (macOS)
 
@@ -86,7 +101,8 @@ cd core && dart run bin/ampero_load_library.dart     # --first P10-1, żeby zacz
 ```
 core/        Dart: protokół SysEx, prawdziwy i wirtualny pedał, katalog, przepisy, serwer MCP, narzędzia
 app/         Aplikacja Flutter (macOS)
-helper/      ampero-midi: most CoreMIDI w Swifcie, z którym Dart rozmawia przez stdin/stdout
+helper/      mosty MIDI, z którymi Dart rozmawia przez stdin/stdout: ampero-midi (Swift, macOS),
+             ampero-midi-win (Go, Windows, eksperymentalny)
 library/     Przepisy presetów (JSON) + schemat
 tools/       Skrypty Pythona: katalog, walidacja biblioteki, dekodowanie nagrań
 docs/        Protokół, zasady źródeł i licencji, decyzje, plan, zrzuty ekranu
@@ -113,7 +129,8 @@ Bardzo mile widziana, po polsku albo po angielsku:
 - **Przepisy**: przeczytaj [library/README.md](library/README.md) i [docs/SOURCES.md](docs/SOURCES.md).
   Opisz prawdziwy sprzęt ze źródłami, przełóż go na bloki Ampero, nie kopiuj cudzych plików presetów.
 - **Dostrój przepis** na prawdziwym pedale i podeślij wartości.
-- **Kod**: pomocnik MIDI dla Windows/Linux, przestawianie modułów w aplikacji, zmiany z pedału.
+- **Przetestuj wersję na Windows** z pedałem i wypełnij [raport z testu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- **Kod**: pomocnik MIDI dla Linuksa, przestawianie modułów w aplikacji, zmiany z pedału.
 
 ## Podziękowania
 

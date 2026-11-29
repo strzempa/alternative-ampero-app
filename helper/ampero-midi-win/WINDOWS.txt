@@ -1,0 +1,32 @@
+Alternative Ampero for Windows - EXPERIMENTAL
+=============================================
+
+EN: This Windows build has NOT been tested with a pedal yet. The author only has a Mac and one
+Ampero Mini. It may not find the pedal, may not read presets, or may not start at all.
+Please tell us what happens: https://github.com/strzempa/alternative-ampero-app/issues
+(the "Windows test report" template). Every report helps.
+
+Before you start: back up your presets with the official Ampero Editor, then CLOSE Ampero Editor
+(only one program can use the pedal's MIDI port at a time).
+
+1. Unzip anywhere and run alternative_ampero_app.exe (ampero-midi.exe must stay next to it).
+2. Windows may warn about an unknown publisher (the app is not signed): More info > Run anyway.
+3. The effects catalog is read from your Ampero Editor install. If the app cannot find it, point it
+   to the folder that holds algorithm_50.xml and tell us where it was.
+4. Connect the pedal over USB and press Connect. Without a pedal, use Demo mode.
+
+Quick check from a terminal (cmd or PowerShell, in this folder):
+   echo {"op":"list"} | ampero-midi.exe
+should print the MIDI inputs and outputs; the pedal should be among them.
+
+PL: Ta wersja dla Windows NIE byla jeszcze testowana z pedalem. Autor ma tylko Maca i jedno Ampero
+Mini. Moze nie znalezc pedalu, nie odczytac presetow albo w ogole sie nie uruchomic. Daj znac, co
+sie dzieje: https://github.com/strzempa/alternative-ampero-app/issues (szablon "Windows test
+report"). Kazde zgloszenie pomaga.
+
+Zanim zaczniesz: zrob kopie presetow w Ampero Editor, potem ZAMKNIJ Ampero Editor.
+1. Rozpakuj i uruchom alternative_ampero_app.exe (ampero-midi.exe musi lezec obok).
+2. Windows moze ostrzec o nieznanym wydawcy: Wiecej informacji > Uruchom mimo to.
+3. Katalog efektow jest czytany z instalacji Ampero Editor. Jesli aplikacja go nie znajdzie, wskaz
+   folder z plikiem algorithm_50.xml i napisz nam, gdzie byl.
+4. Podlacz pedal przez USB i kliknij Polacz. Bez pedalu uzyj Trybu demo.

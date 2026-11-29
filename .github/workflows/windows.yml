@@ -1,0 +1,83 @@
+# Experimental Windows build: the Flutter app plus the Go MIDI helper (helper/ampero-midi-win),
+# zipped. Runs on version tags (and by hand); on a tag the zip is attached to its GitHub release.
+# Nobody has run this build against a pedal yet: see helper/ampero-midi-win/README.md.
+name: Windows (experimental)
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: MIDI helper (Go, WinMM)
+        working-directory: helper/ampero-midi-win
+        run: |
+          go vet ./...
+          go test ./...
+          go build -trimpath -ldflags "-s -w" -o ampero-midi.exe .
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Core tests (Dart)
+        working-directory: core
+        continue-on-error: true
+        run: |
+          dart pub get
+          dart test
+
+      - name: Windows runner and library
+        working-directory: app
+        shell: pwsh
+        run: |
+          flutter create --platforms=windows --project-name alternative_ampero_app --org org.alternativeampero .
+          Remove-Item test/widget_test.dart -ErrorAction SilentlyContinue
+          (Get-Content windows/runner/main.cpp) -replace 'L"alternative_ampero_app"', 'L"Alternative Ampero"' | Set-Content windows/runner/main.cpp
+          Remove-Item assets/library -Recurse -Force -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Force assets/library/recipes | Out-Null
+          Copy-Item ../library/recipes/*.json assets/library/recipes/
+          Copy-Item ../library/compensation.json assets/library/
+          flutter pub get
+
+      - name: App tests
+        working-directory: app
+        continue-on-error: true
+        run: flutter test
+
+      - name: Build
+        working-directory: app
+        run: flutter build windows --release
+
+      - name: Package
+        shell: pwsh
+        run: |
+          $out = "AlternativeAmpero-windows-x64-EXPERIMENTAL"
+          New-Item -ItemType Directory -Force $out | Out-Null
+          Copy-Item app/build/windows/x64/runner/Release/* $out -Recurse
+          Copy-Item helper/ampero-midi-win/ampero-midi.exe $out
+          Copy-Item helper/ampero-midi-win/WINDOWS.txt $out/README.txt
+          Copy-Item LICENSE $out
+          Compress-Archive -Path $out -DestinationPath "$out.zip"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AlternativeAmpero-windows-x64-EXPERIMENTAL
+          path: AlternativeAmpero-windows-x64-EXPERIMENTAL.zip
+
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.ref_name }}" AlternativeAmpero-windows-x64-EXPERIMENTAL.zip --clobber

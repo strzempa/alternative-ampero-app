@@ -18,8 +18,7 @@ Future<void> main(List<String> argv) async {
     return i >= 0 && i + 1 < argv.length ? argv[i + 1] : fallback;
   }
 
-  const built = '../helper/ampero-midi/.build/release/ampero-midi';
-  final helper = arg('--helper', File(built).existsSync() ? built : 'ampero-midi')!;
+  final helper = arg('--helper', defaultHelperPath())!;
   final catalog = loadCatalog(arg('--catalog'));
   if (catalog == null) {
     stderr.writeln('No catalog: install Ampero Editor in /Applications or pass --catalog');

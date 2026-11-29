@@ -430,7 +430,7 @@ class LPl extends L {
   String helperFound(String path) => 'Znaleziony: $path';
   @override
   String get helperMissing =>
-      'Nie znaleziony: zbuduj helper/ampero-midi (swift build -c release) albo wpisz ścieżkę.';
+      'Nie znaleziony: na macOS zbuduj helper/ampero-midi (swift build -c release), na Windows trzymaj ampero-midi.exe obok aplikacji; albo wpisz ścieżkę.';
   @override
   String get resetDemo => 'Przywróć demo z biblioteki';
   @override
@@ -717,7 +717,7 @@ class LEn extends L {
   @override
   String helperFound(String path) => 'Found: $path';
   @override
-  String get helperMissing => 'Not found: build helper/ampero-midi (swift build -c release) or type the path.';
+  String get helperMissing => 'Not found: on macOS build helper/ampero-midi (swift build -c release), on Windows keep ampero-midi.exe next to the app; or type the path.';
   @override
   String get resetDemo => 'Reset demo from the library';
   @override

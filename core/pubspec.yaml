@@ -1,6 +1,6 @@
 name: ampero_core
 description: Protocol, catalog, preset library and MCP server for the Hotone Ampero Mini (unofficial).
-version: 1.0.0
+version: 1.1.0
 publish_to: none
 
 environment:

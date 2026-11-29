@@ -1,0 +1,50 @@
+name: "Windows test report / Raport z testu na Windows"
+description: "Tried the experimental Windows build? Tell us what happened / Testowałeś wersję na Windows? Daj znać"
+title: "[windows] "
+labels: ["windows", "testing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! The Windows build has not been tested with a pedal by the author, so every report counts.
+        Dziękuję! Autor nie testował wersji na Windows z pedałem, więc każdy raport się liczy.
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows version / Wersja Windows"
+      placeholder: "Windows 11 23H2, x64"
+    validations:
+      required: true
+  - type: input
+    id: pedal
+    attributes:
+      label: "Pedal and firmware / Pedał i firmware"
+      placeholder: "Ampero Mini, 2.2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: "What worked / Co działało"
+      options:
+        - label: "The app starts / Aplikacja się uruchamia"
+        - label: "The effects catalog was found / Katalog efektów został znaleziony"
+        - label: "`echo {\"op\":\"list\"} | ampero-midi.exe` lists the pedal / pokazuje pedał"
+        - label: "Connect works, the open preset is shown / Połącz działa, widać otwarty preset"
+        - label: "Knobs change the sound live / Pokrętła zmieniają brzmienie na żywo"
+        - label: "Switching presets works / Przełączanie presetów działa"
+        - label: "Saving works / Zapis działa"
+  - type: input
+    id: catalog
+    attributes:
+      label: "Where is algorithm_50.xml on your PC? / Gdzie jest algorithm_50.xml?"
+      placeholder: "C:\\Program Files\\Hotone\\Ampero Editor\\File"
+  - type: textarea
+    id: output
+    attributes:
+      label: "Output of `echo {\"op\":\"list\"} | ampero-midi.exe` and any error / Wynik i ewentualne błędy"
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Anything else / Coś jeszcze"

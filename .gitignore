@@ -21,3 +21,7 @@ core/pubspec.lock
 .idea/
 .vscode/
 __pycache__/
+
+# Windows helper build output
+helper/ampero-midi-win/ampero-midi.exe
+helper/ampero-midi-win/*.exe

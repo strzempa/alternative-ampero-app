@@ -1,5 +1,27 @@
 # Changelog / Historia zmian
 
+## 1.1.0 — 2026-11-29
+
+**English**
+
+- **Windows build, experimental and untested with a pedal.** A Windows MIDI helper in Go on WinMM
+  (`helper/ampero-midi-win`, same protocol and safety rules as the macOS one) and a GitHub Actions
+  workflow that builds the app and attaches `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip` to the
+  release. The author has no Windows machine: please try it and send a
+  [Windows test report](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- Windows paths for settings (%APPDATA%) and for finding Ampero Editor's catalog.
+- Presets from other players are welcome: README notes and a preset issue template.
+
+**Polski**
+
+- **Wersja na Windows, eksperymentalna i nieprzetestowana z pedałem.** Pomocnik MIDI dla Windows
+  w Go na WinMM (`helper/ampero-midi-win`, ten sam protokół i te same zabezpieczenia co na macOS)
+  oraz GitHub Actions, które budują aplikację i dołączają do wydania
+  `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip`. Autor nie ma komputera z Windows: spróbuj i wyślij
+  [raport z testu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- Ścieżki Windows dla ustawień (%APPDATA%) i szukania katalogu z Ampero Editor.
+- Presety od innych grających mile widziane: informacja w README i szablon zgłoszenia.
+
 ## 1.0.0 — 2026-11-29
 
 **English**
