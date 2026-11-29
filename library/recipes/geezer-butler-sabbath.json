@@ -1,0 +1,77 @@
+{
+  "id": "geezer-butler-sabbath",
+  "name": "Geezer Butler (Black Sabbath) - early 70s - starting point",
+  "preset_name": "B Geezer Sabbath",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Geezer Butler",
+  "band": "Black Sabbath",
+  "era": "Black Sabbath / Paranoid (1970)",
+  "aliases": [
+    "geezer",
+    "black sabbath",
+    "sabbath",
+    "nib",
+    "war pigs",
+    "laney",
+    "precision"
+  ],
+  "idea": "A P-Bass through a loud valve guitar amp and a battered 4x12: thick, distorted, dark.",
+  "real_rig": {
+    "instrument": "1968 Fender Precision",
+    "amp": "70 W Laney guitar amp, Laney Supergroup",
+    "cab": "Park 4x12 with blown speakers",
+    "pedals": []
+  },
+  "confidence": "Starting point. No Laney model: Marshell 50 is a similar British valve head; UK Trad 4x12 a vintage guitar 4x12. Bass is kept up so it still sounds like a bass.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50",
+      "settings": {
+        "Volume": 65,
+        "Presence": 40,
+        "Output": 50,
+        "Bass": 70,
+        "Middle": 60,
+        "Treble": 40
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Trad 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 2",
+      "settings": {
+        "50Hz": 10,
+        "120Hz": 10,
+        "400Hz": 0,
+        "800Hz": 5,
+        "4.5kHz": -15,
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "Fingers, neck pickup; tune down for the later albums."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - Geezer's favorite bass tone",
+      "url": "https://www.guitarworld.com/features/geezer-butler-names-his-favorite-bass-tone",
+      "used_for": "Laney guitar amp and a Park 4x12 with wrecked speakers on the first album"
+    },
+    {
+      "title": "Guitar Guitar - Black Sabbath gear",
+      "url": "https://www.guitarguitar.co.uk/tag/black-sabbath-gear/",
+      "used_for": "Precision and Laney Supergroup LA100BL"
+    }
+  ]
+}

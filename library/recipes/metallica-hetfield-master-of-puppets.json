@@ -1,0 +1,112 @@
+{
+  "id": "metallica-hetfield-master-of-puppets",
+  "name": "Metallica - James Hetfield, Master of Puppets - starting point",
+  "preset_name": "G Hetfield MoP",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "James Hetfield",
+  "band": "Metallica",
+  "era": "Master of Puppets (1986)",
+  "aliases": [
+    "metallica",
+    "hetfield",
+    "master of puppets",
+    "battery",
+    "thrash",
+    "mesa",
+    "mark iic+"
+  ],
+  "idea": "Mesa/Boogie Mark IIC+ lead channel: tight, saturated thrash rhythm with the Boogie's mids, tamed by a gate; between the early Marshall-and-Tube-Screamer sound and the later scooped one.",
+  "real_rig": {
+    "instrument": "Gibson Explorer, Jackson King V",
+    "amp": "Mesa/Boogie Mark IIC+ (IIC++) used as a preamp into Marshall power amps",
+    "cab": "Mesa and Marshall 4x12s",
+    "pedals": [
+      "Ibanez Tube Screamer on earlier albums",
+      "Aphex compressor/gate and EQ in the loop"
+    ]
+  },
+  "confidence": "Starting point. Amp and rig are well sourced; the Mark IIC+ lead channel is a direct model on the Ampero. The graphic-EQ curve is a common approximation of a mild V, not from a source. Tune by ear; for Ride the Lightning switch on the Tube Screamer and try Marshell 800.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Green Drive",
+      "enabled": false,
+      "settings": {
+        "Gain": 10,
+        "Tone": 55,
+        "Volume": 80
+      },
+      "note": "Tube Screamer as a boost (Ride the Lightning era)."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 45
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Messe IIC+ 1",
+      "settings": {
+        "Gain": 75,
+        "Presence": 55,
+        "Master": 50,
+        "Bass": 55,
+        "Middle": 40,
+        "Treble": 65
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Rector 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Graphic EQ",
+      "settings": {
+        "31Hz": 0,
+        "63Hz": 2,
+        "125Hz": 3,
+        "250Hz": 0,
+        "500Hz": -2,
+        "1kHz": -3,
+        "2kHz": -1,
+        "4kHz": 2,
+        "8kHz": 2,
+        "16kHz": 0
+      }
+    }
+  ],
+  "ask": [
+    "Downpicked rhythm or leads? For leads raise Middle and lower the gate."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia - Mesa/Boogie Mark IIC+",
+      "url": "https://en.wikipedia.org/wiki/Mesa/Boogie_Mark_IIC%2B",
+      "used_for": "Master of Puppets as the Mark IIC+'s most famous recording"
+    },
+    {
+      "title": "Guitar World - In praise of the 1984-85 Mark IIC+",
+      "url": "https://guitarworld.com/features/mesa-boogie-mark-iic-1984-1985",
+      "used_for": "Hetfield and Hammett had IIC++ models with Aphex EQ and compressor/gate in the loop"
+    },
+    {
+      "title": "Total Guitar - Master of Puppets",
+      "url": "https://www.pressreader.com/australia/total-guitar/20220701/282222309435417",
+      "used_for": "Mark IIC+ preamps slaved into a Marshall 2203 power amp; between the Marshall-and-Tube-Screamer and scooped Boogie sounds"
+    },
+    {
+      "title": "Ground Guitar - Hetfield's Ibanez TS-9",
+      "url": "https://www.groundguitar.com/james-hetfield-guitars-and-gear/james-hetfields-ibanez-ts-9-tube-screamer/",
+      "used_for": "TS-9 with a Marshall on Ride the Lightning; Mark IIC+ by Master of Puppets"
+    }
+  ]
+}

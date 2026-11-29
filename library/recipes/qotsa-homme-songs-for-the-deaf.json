@@ -1,0 +1,152 @@
+{
+  "id": "qotsa-homme-songs-for-the-deaf",
+  "name": "Queens of the Stone Age - Josh Homme, Songs for the Deaf - starting point",
+  "preset_name": "G Homme SFTD",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Josh Homme",
+  "band": "Queens of the Stone Age",
+  "era": "Rated R / Songs for the Deaf (2000-2002)",
+  "aliases": [
+    "qotsa",
+    "queens of the stone age",
+    "josh homme",
+    "no one knows",
+    "songs for the deaf",
+    "go with the flow",
+    "desert rock",
+    "stoner"
+  ],
+  "idea": "Guitar through big Ampeg and Fender-style amps instead of high-gain heads: thick, low, gritty, with a boost always on and an octave fuzz for leads.",
+  "real_rig": {
+    "instrument": "Maton BB1200 (and Ultra GP in Kyuss days)",
+    "amp": "Ampeg VT-40 4x10 combos, Ampeg VT-22 and V-4/V-4B, Peavey solid-states, Tube Works MosValve",
+    "cab": "Ampeg 8x10 bass cabinet with the MosValve in Kyuss",
+    "pedals": [
+      "Z.Vex Super Hard-On",
+      "Univox Super-Fuzz",
+      "Fulltone Ultimate Octave",
+      "Klon Centaur",
+      "Maestro parametric filter"
+    ]
+  },
+  "confidence": "Starting point. Amps and pedals are sourced. The Ampero Mini has no Ampeg guitar amps: Baseman Bright with the Bassman 4x10 cabinet stands in for the VT-40, Affinity Boost for the Super Hard-On, Face Fuzz for the octave fuzz. The NAM variant gets much closer. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Affinity Boost",
+      "settings": {
+        "Gain": 30,
+        "Volume": 70,
+        "Bass": 55,
+        "Treble": 45
+      },
+      "note": "Always-on boost, in place of the Z.Vex Super Hard-On."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Face Fuzz",
+      "enabled": false,
+      "settings": {
+        "Fuzz": 75,
+        "Volume": 45
+      },
+      "note": "Lead fuzz; the real one is an octave fuzz (Univox Super-Fuzz / Ultimate Octave)."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Baseman Bright",
+      "settings": {
+        "Volume": 70,
+        "Presence": 45,
+        "Output": 40,
+        "Bass": 55,
+        "Middle": 70,
+        "Treble": 45
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Para EQ",
+      "settings": {
+        "Band 1": 100,
+        "Gain 1": 2,
+        "Band 2": 800,
+        "Gain 2": 4,
+        "Band 3": 3000,
+        "Gain 3": -3,
+        "Band 4": 8000,
+        "Gain 4": -4
+      },
+      "note": "Mid push and darker top, in the spirit of his parametric filter and neck pickup."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Baseman 4x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 10",
+      "replaces": "Baseman Bright",
+      "title": "Ampeg V-4B (greatmre) - TONE3000",
+      "url": "https://www.tone3000.com/tones/ampeg-v-4b-68106",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Gain": 55,
+        "VOL": 50,
+        "Bass": 35,
+        "Middle": 65,
+        "Treble": 50
+      },
+      "note": "An Ampeg V-4B head, one of the Ampeg bass heads he played guitar through. Captured with bass settings: lower Bass on the clone for guitar."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Sound Clone 3",
+      "replaces": "Face Fuzz",
+      "title": "Voodoo Lab Superfuzz (tone3000) - TONE3000",
+      "url": "https://www.tone3000.com/tones/voodoo-lab-superfuzz-6531",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Gain": 70,
+        "VOL": 50,
+        "Bass": 50,
+        "Middle": 55,
+        "Treble": 50
+      },
+      "note": "Superfuzz-style octave fuzz for the leads; goes in FX2 in place of Face Fuzz."
+    }
+  ],
+  "ask": [
+    "Neck or bridge pickup? Leads in his style often use the neck pickup with the tone rolled back."
+  ],
+  "sources": [
+    {
+      "title": "Reverb - Tones for the Deaf: Nailing Josh Homme's Sound",
+      "url": "https://reverb.com/news/tones-for-the-deaf-nailing-josh-hommes-sound",
+      "used_for": "Vintage Ampeg combos, especially the 4x10 VT-40, a Super Reverb-like design with fat cleans"
+    },
+    {
+      "title": "Mixdown - Gear Rundown: Josh Homme",
+      "url": "https://mixdownmag.com.au/features/rig-rundown-josh-homme/",
+      "used_for": "Univox Super-Fuzz and Fulltone Ultimate Octave in studio and live"
+    },
+    {
+      "title": "Mixdown - A history of Josh Homme's gear",
+      "url": "https://mixdownmag.com.au/features/a-history-of-josh-hommes-unique-arsenal-of-gear/",
+      "used_for": "MosValve into an Ampeg 8x10 bass cabinet in Kyuss; VT-40 central in early QOTSA"
+    },
+    {
+      "title": "Equipboard - Josh Homme's gear",
+      "url": "https://equipboard.com/pros/josh-homme",
+      "used_for": "Ampeg VT-40 and VT-22; Peavey Standard on Songs for the Deaf; Z.Vex Super Hard-On as a main pedal on that tour"
+    }
+  ]
+}

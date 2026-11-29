@@ -1,0 +1,133 @@
+{
+  "id": "cliff-burton-kill-em-all",
+  "name": "Cliff Burton (Metallica) - Kill 'Em All era - starting point",
+  "preset_name": "B Cliff KEA",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Cliff Burton",
+  "band": "Metallica",
+  "era": "Kill 'Em All (1983)",
+  "aliases": [
+    "cliff",
+    "cliff burton",
+    "metallica bass",
+    "pulling teeth",
+    "anesthesia",
+    "lead bass",
+    "fuzz bass"
+  ],
+  "idea": "Lead bass: a wah into a Big Muff in front of a valve Mesa bass head, played with fingers, high mids for articulation.",
+  "real_rig": {
+    "instrument": "Rickenbacker 4001 (Kill 'Em All), later Aria Pro II",
+    "amp": "Mesa/Boogie heads (D-180, Bass 400); Sunn and Peavey earlier",
+    "cab": "Mesa/Boogie 4x12 with a 1x15",
+    "pedals": [
+      "Morley Power Wah / Power Wah Fuzz",
+      "Electro-Harmonix Big Muff Pi",
+      "Boss CS-2 compressor"
+    ],
+    "settings": "Not documented by Burton; descriptions stress the high mids"
+  },
+  "confidence": "Starting point. The pedals (wah, Big Muff, compressor) and Mesa amps are sourced. Messe Bass 400 is a direct model of one of his amps; the cabinet (US Bass 2x10) and all values are approximations. The compressor is left out because both pre-amp slots are used. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Cry Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 60,
+        "Q": 55,
+        "Volume": 55
+      },
+      "note": "Switch on for the Pulling Teeth parts. The real one was a Morley; this is a CryBaby model."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Big Pie",
+      "settings": {
+        "Sustain": 60,
+        "Tone": 55,
+        "Volume": 50
+      },
+      "note": "He later swapped the Muff for a TS-808: try Green Drive here for the later sound."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Messe Bass 400",
+      "settings": {
+        "Volume": 60,
+        "Master": 60,
+        "Bass": 55,
+        "Middle": 65,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "US Bass 2x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 8",
+      "replaces": "Messe Bass 400",
+      "title": "Mesa/Boogie D-180 (vintagevalves) - TONE3000",
+      "url": "https://www.tone3000.com/tones/mesa-boogie-d-180-1084",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "MesaD180M9 or MesaD180M8V15V25 (driven), MesaD180clean",
+      "settings": {
+        "Gain": 50,
+        "VOL": 50,
+        "Bass": 55,
+        "Middle": 60,
+        "Treble": 55
+      },
+      "note": "The capture author notes the D-180 is best known as the amp Cliff Burton used."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "User IR 2",
+      "replaces": "US Bass 2x10",
+      "title": "Mesa Boogie Subway 1x15 IR (salamiexcerpt5j) - TONE3000",
+      "url": "https://www.tone3000.com/tones/mesa-boogie-subway-1x15-31188",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Volume": 50
+      },
+      "note": "Mesa 1x15, the bottom half of his Mesa 4x12 + 1x15 pair."
+    }
+  ],
+  "ask": [
+    "Fingers or pick? Burton played fingerstyle; with a pick lower Treble.",
+    "Is this for the solos only? Then keep Big Pie off and use it as a lead switch."
+  ],
+  "notes": [],
+  "sources": [
+    {
+      "title": "Equipboard - Cliff Burton's gear",
+      "url": "https://equipboard.com/pros/cliff-burton",
+      "used_for": "Morley Power Wah Fuzz followed by a Big Muff in the early days; later Mesa or Ampeg amps with Aria basses"
+    },
+    {
+      "title": "Mixdown - Gear Rundown: Cliff Burton",
+      "url": "https://mixdownmag.com.au/features/rig-rundown-cliff-burton-of-metallica/",
+      "used_for": "Two valve Mesa/Boogie D-180 heads into a Mesa 4x12 and a 1x15; the Big Muff was later replaced by a TS-808"
+    },
+    {
+      "title": "Equipboard - Kill 'Em All gear",
+      "url": "https://equipboard.com/albums/metallica-kill-em-all-remastered",
+      "used_for": "Big Muff Pi associated with the Kill 'Em All period"
+    },
+    {
+      "title": "Thomann blog - Cliff Burton Day: 5 essential pieces of gear",
+      "url": "https://www.thomann.de/blog/en/?p=72781",
+      "used_for": "Boss CS-2 + Big Muff + Morley Power Wah as the fuzz-bass chain"
+    }
+  ]
+}

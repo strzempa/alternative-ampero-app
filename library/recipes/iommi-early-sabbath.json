@@ -1,0 +1,114 @@
+{
+  "id": "iommi-early-sabbath",
+  "name": "Tony Iommi (Black Sabbath) - early 70s - starting point",
+  "preset_name": "G Iommi Sabbath",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Tony Iommi",
+  "band": "Black Sabbath",
+  "era": "Black Sabbath to Master of Reality (1970-1971)",
+  "aliases": [
+    "iommi",
+    "black sabbath",
+    "sabbath",
+    "paranoid",
+    "war pigs",
+    "iron man",
+    "treble booster",
+    "doom"
+  ],
+  "idea": "A treble booster slamming the normal channel of a 100 W British valve head with the bass rolled off and mids, treble and presence high: thick, mid-forward, saturated but still articulate.",
+  "real_rig": {
+    "instrument": "1964 Gibson SG Special with P-90s",
+    "amp": "Laney LA100BL / Supergroup 100 W heads, normal channel",
+    "cab": "Laney 4x12",
+    "pedals": [
+      "Modified Dallas Rangemaster treble booster (always on)",
+      "Wah on a few tracks"
+    ],
+    "settings": "Bass rolled off; middle, treble and presence turned up"
+  },
+  "confidence": "Starting point. The amp, the always-on treble booster and the EQ direction are sourced. The Ampero Mini has neither a Laney nor a Rangemaster: Marshell 50 (normal channel) stands in for the Laney and Enhancer (with +3dB and Bright) for the treble booster. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Enhancer",
+      "settings": {
+        "+3dB": 1,
+        "Bright": 1,
+        "Volume": 80
+      },
+      "note": "Stands in for the Rangemaster: it is the boost, not a fuzz, that drives the amp."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50",
+      "settings": {
+        "Volume": 75,
+        "Presence": 85,
+        "Bass": 10,
+        "Middle": 90,
+        "Treble": 85,
+        "Output": 50
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Green 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      },
+      "note": "Vintage British 4x12 as an approximation of the Laney cabinets."
+    }
+  ],
+  "captures": [
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 9",
+      "replaces": "Marshell 50",
+      "title": "Laney LA100BL pre Supergroup 1969 (AmalgamAudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/laney-la100bl-pre-supergroup-1969-54840",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "LANY SGRP TR Edge BAL2 CAB",
+      "settings": {
+        "Gain": 50,
+        "VOL": 50,
+        "Bass": 20,
+        "Middle": 80,
+        "Treble": 70
+      },
+      "note": "Full rig capture (amp + Marshall 4x12 Greenbacks) at edge of breakup: switch the CAB module off, keep Enhancer in FX1 as the treble booster."
+    }
+  ],
+  "ask": [
+    "Humbuckers or single coils? P-90s and humbuckers both work; with single coils raise Enhancer Volume.",
+    "Tuned down? From Master of Reality on he tuned lower, which this chain handles well."
+  ],
+  "notes": [
+    "If it gets fizzy, lower Treble before Presence; the presence is part of the bite."
+  ],
+  "sources": [
+    {
+      "title": "MusicRadar - Tony Iommi: Tone tips",
+      "url": "https://musicradar.com/totalguitar/tony-iommi-tone-tips-336115",
+      "used_for": "Early Sabbath distortion came from a Rangemaster treble booster into a Laney stack, not a fuzz pedal; for Paranoid the bass was rolled off with middle, treble and presence maxed"
+    },
+    {
+      "title": "Reverb - Master of Reality: Sound Like Tony Iommi",
+      "url": "https://reverb.com/news/master-of-reality-sound-like-black-sabbaths-tony-iommi",
+      "used_for": "100 W EL34 Laney Supergroup heads set with bass off and middle, treble and presence up, hit with a Rangemaster"
+    },
+    {
+      "title": "Guitar.com - 5 facts about Black Sabbath's gear",
+      "url": "https://guitar.com/guides/essential-guide/5-facts-black-sabbaths-gear/",
+      "used_for": "Rangemaster used from the start of Sabbath until 1982; a modified unit"
+    },
+    {
+      "title": "Equipboard - Black Sabbath (album) gear",
+      "url": "https://equipboard.com/albums/black-sabbath-black-sabbath-2014-remaster",
+      "used_for": "Laney LA100BL on the first albums; Iommi used the normal channel with a treble booster in front"
+    }
+  ]
+}

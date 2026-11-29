@@ -1,0 +1,248 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/alternative-ampero-app/library/schema.json",
+  "title": "Ampero Mini tone recipe",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "kind",
+    "instrument",
+    "idea",
+    "confidence",
+    "status",
+    "chain",
+    "sources"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "player",
+        "style",
+        "utility"
+      ]
+    },
+    "instrument": {
+      "enum": [
+        "guitar",
+        "bass"
+      ]
+    },
+    "artist": {
+      "type": "string"
+    },
+    "band": {
+      "type": "string"
+    },
+    "era": {
+      "type": "string",
+      "description": "Album, tour or years the recipe targets"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "idea": {
+      "type": "string",
+      "description": "One or two sentences on what the tone is"
+    },
+    "real_rig": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "instrument": {
+          "type": "string"
+        },
+        "amp": {
+          "type": "string"
+        },
+        "cab": {
+          "type": "string"
+        },
+        "pedals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "settings": {
+          "type": "string"
+        }
+      }
+    },
+    "confidence": {
+      "type": "string",
+      "description": "What is sourced and what is approximated"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "tested"
+      ],
+      "description": "tested = heard on a real Ampero Mini"
+    },
+    "chain": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "module",
+          "algorithm"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "module": {
+            "enum": [
+              "FX1",
+              "FX2",
+              "AMP",
+              "NR",
+              "CAB",
+              "EQ",
+              "FX3",
+              "DLY",
+              "RVB"
+            ]
+          },
+          "algorithm": {
+            "type": "string",
+            "description": "Ampero Mini algorithm name, as in the catalog"
+          },
+          "enabled": {
+            "type": "boolean",
+            "default": true
+          },
+          "settings": {
+            "type": "object",
+            "description": "Knob/switch name -> value (0-100 for knobs, 0/1 for switches, option label for menus)",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "string",
+                "boolean"
+              ]
+            }
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "captures": {
+      "type": "array",
+      "description": "Optional precise variant: NAM captures for Sound Clone slots and IRs for user IR slots. Files are linked, never stored in the repository.",
+      "items": {
+        "type": "object",
+        "required": [
+          "module",
+          "algorithm",
+          "title",
+          "url"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "module": {
+            "enum": [
+              "FX1",
+              "FX2",
+              "AMP",
+              "CAB"
+            ]
+          },
+          "algorithm": {
+            "type": "string",
+            "description": "\"Sound Clone 1\"-\"Sound Clone 10\" or \"User IR 1\"-\"User IR 10\""
+          },
+          "replaces": {
+            "type": "string",
+            "description": "Built-in algorithm of the main chain this capture replaces"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "model": {
+            "type": "string",
+            "description": "Which model/file of the pack to use"
+          },
+          "license": {
+            "type": "string"
+          },
+          "settings": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "number",
+                "string",
+                "boolean"
+              ]
+            }
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ask": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Questions worth asking the player"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "url",
+          "used_for"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "used_for": {
+            "type": "string",
+            "description": "Which fact came from this source (in our own words)"
+          }
+        }
+      }
+    },
+    "preset_name": {
+      "type": "string",
+      "maxLength": 16,
+      "description": "Name to give the preset on the pedal (16 characters max), starting with 'B ' for bass or 'G ' for guitar.",
+      "pattern": "^[BG] "
+    }
+  }
+}

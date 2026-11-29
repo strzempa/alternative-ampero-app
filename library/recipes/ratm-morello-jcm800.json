@@ -1,0 +1,119 @@
+{
+  "id": "ratm-morello-jcm800",
+  "name": "Rage Against the Machine - Tom Morello, JCM800 - starting point",
+  "preset_name": "G Morello Rage",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Tom Morello",
+  "band": "Rage Against the Machine",
+  "era": "1991 onwards",
+  "aliases": [
+    "ratm",
+    "rage against the machine",
+    "morello",
+    "killing in the name",
+    "bulls on parade",
+    "whammy",
+    "jcm800",
+    "audioslave"
+  ],
+  "idea": "A 50-watt Marshall JCM800 with bass and mids all the way up into a Peavey 4x12: thick, punchy, mid-forward crunch, with a Whammy an octave up for the leads.",
+  "real_rig": {
+    "instrument": "'Arm the Homeless' custom, 'Sendero Luminoso' Telecaster (drop D)",
+    "amp": "Marshall JCM800 2205 50W",
+    "cab": "1987 Peavey 4x12 with Celestion G12K-85",
+    "pedals": [
+      "DigiTech WH-1 Whammy",
+      "Dunlop Cry Baby",
+      "Boss DD-2/DD-3 delay",
+      "MXR Phase 90",
+      "DigiTech XP300 Space Station"
+    ]
+  },
+  "confidence": "Starting point. Amp, cab and pedals are well sourced and his amp settings are published (unchanged for decades); Marshell 800 is a direct JCM800 model and Eddie 4x12 is a Peavey 4x12. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Cry Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 50,
+        "Q": 50,
+        "Volume": 50
+      }
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 30
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 800",
+      "settings": {
+        "Gain": 90,
+        "Presence": 70,
+        "Master": 60,
+        "Bass": 100,
+        "Middle": 100,
+        "Treble": 70
+      },
+      "note": "His settings: Gain 9, Bass 10, Middle 10, Treble 7, Presence 7, Volume 6."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Eddie 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Classic PS",
+      "enabled": false,
+      "settings": {
+        "Range": "+1 Oct",
+        "Position": 100,
+        "Mix": 100,
+        "Level": 100
+      },
+      "note": "DigiTech Whammy; his pedals run in the amp's loop, which is where FX3 sits."
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Pure Eko",
+      "enabled": false,
+      "settings": {
+        "Mix": 25,
+        "Feedback": 20,
+        "Time": 320
+      },
+      "note": "Boss DD-3-style digital delay."
+    }
+  ],
+  "notes": [
+    "The Mini has one modulation slot after the amp: the Phase 90 would replace the Whammy in FX3.",
+    "The toggle-switch killswitch stutter is played on the guitar, not the pedal."
+  ],
+  "sources": [
+    {
+      "title": "Premier Guitar - Rig Rundown: Tom Morello",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/tom-morello",
+      "used_for": "JCM800 2205 50W and 1987 Peavey 4x12 with Celestion G12K-85"
+    },
+    {
+      "title": "Neural DSP - Tom Morello's pedalboard and amp settings",
+      "url": "https://neuraldsp.com/articles/tom-morello-pedalboard-and-amp-settings",
+      "used_for": "Amp settings (Gain 9, Bass 10, Middle 10, Treble 7, Presence 7), pedals in the effects loop"
+    },
+    {
+      "title": "Premier Guitar - Rig Rundown (pedals)",
+      "url": "https://www.premierguitar.com/videos/rig-rundowns/tom-morello?rebelltitem=1",
+      "used_for": "Phase 90, two DD-3s, WH-1 Whammy, Cry Baby, XP300"
+    }
+  ]
+}

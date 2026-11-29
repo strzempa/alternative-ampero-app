@@ -1,0 +1,112 @@
+{
+  "id": "soad-clean-shavo",
+  "name": "System of a Down - clean grit (Shavo Odadjian) - starting point",
+  "preset_name": "B Shavo Clean",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Shavo Odadjian",
+  "band": "System of a Down",
+  "era": "Toxicity / Steal This Album (2001-2002)",
+  "aliases": [
+    "soad",
+    "system of a down",
+    "shavo",
+    "toxicity",
+    "chop suey",
+    "aerials"
+  ],
+  "idea": "Clean SVT bass with a SansAmp blended in for edge, gated and compressed: tight and present for fast picked parts.",
+  "real_rig": {
+    "instrument": "Gibson Thunderbird and others, played mostly with a pick",
+    "amp": "Ampeg SVT-AV on Toxicity; later Ashdown heads with 8x10s",
+    "pedals": [
+      "Tech 21 SansAmp Bass Driver DI"
+    ]
+  },
+  "confidence": "Starting point ported from your Anagram 'SOAD CLEAN' preset (SansAmp-style drive at blend 70, gate, SVT-style head, 8x10). Ampage Classic is a direct SVT model. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 50,
+        "Ratio": 40,
+        "Output": 55,
+        "Attack": 50,
+        "Release": 50,
+        "Tone": 50,
+        "Blend": 100
+      },
+      "note": "Stands in for the FET compressor at the start of the Anagram chain."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 45,
+        "Blend": 70,
+        "Volume": 60,
+        "Bass": 50,
+        "Treble": 50
+      },
+      "note": "The SansAmp-style 'comic' block (drive 4.5, blend 70)."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 38
+      },
+      "note": "Stands in for the Suppressor gate."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 35,
+        "Bass": 50,
+        "Middle": 55,
+        "Midrange": "800Hz",
+        "Treble": 50,
+        "Master": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "Pick or fingers? Shavo mostly uses a pick; with fingers raise Treble."
+  ],
+  "notes": [
+    "The original had two pitch shifters (+1 and +2 semitones) on standby; on the Ampero use FX3 Pitch Shift if you need one."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Equipboard - Toxicity gear",
+      "url": "https://equipboard.com/albums/system-of-a-down-toxicity",
+      "used_for": "Ampeg SVT-AV head and Gibson Thunderbird during the Toxicity sessions"
+    },
+    {
+      "title": "Uberproaudio - Shavo Odadjian's bass rig",
+      "url": "https://www.uberproaudio.com/who-plays-what/256-system-of-a-down-shavo-odadjian-bass-gear-rig",
+      "used_for": "Tech 21 SansAmp Bass Driver; Ashdown heads with 8x10 cabinets"
+    },
+    {
+      "title": "Wikipedia - Shavo Odadjian",
+      "url": "https://en.wikipedia.org/wiki/Shavo_Odadjian",
+      "used_for": "Plays mostly with a pick"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "slash-appetite",
+  "name": "Slash (Guns N' Roses) - Appetite for Destruction - starting point",
+  "preset_name": "G Slash AFD",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Slash",
+  "band": "Guns N' Roses",
+  "era": "Appetite for Destruction (1987)",
+  "aliases": [
+    "slash",
+    "guns n roses",
+    "gnr",
+    "appetite",
+    "sweet child",
+    "welcome to the jungle",
+    "jcm800",
+    "les paul"
+  ],
+  "idea": "A Les Paul into a hot-rodded Marshall: gritty, bright, with warm overtones; wah and a touch of delay for leads.",
+  "real_rig": {
+    "instrument": "Les Paul replica (Max Baranet / Kris Derrig)",
+    "amp": "Modified Marshall rented from S.I.R. (Super Lead or JCM800, sources differ)",
+    "cab": "Marshall 4x12",
+    "pedals": [
+      "Dunlop Cry Baby wah",
+      "delay for leads"
+    ]
+  },
+  "confidence": "Starting point. Marshall's AFD100 recreation is JCM800-based, so Marshell 800 with extra gain is the base.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Cry Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 55,
+        "Q": 55,
+        "Volume": 50
+      },
+      "note": "Sweet Child solo wah."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 800",
+      "settings": {
+        "Gain": 70,
+        "Presence": 60,
+        "Master": 45,
+        "Bass": 50,
+        "Middle": 65,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 25
+      }
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Analog Eko",
+      "enabled": false,
+      "settings": {
+        "Mix": 15,
+        "Feedback": 25,
+        "Time": 380
+      },
+      "note": "For leads."
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Plate",
+      "settings": {
+        "Mix": 12,
+        "Decay": 40,
+        "High Damp": 55
+      }
+    }
+  ],
+  "ask": [
+    "Neck pickup for the Sweet Child intro."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - Slash: Appetite for Reconstruction",
+      "url": "https://guitarworld.com/features/slash-appetite-reconstruction",
+      "used_for": "Modified S.I.R. rental Marshall"
+    },
+    {
+      "title": "MusicRadar - Marshall AFD100",
+      "url": "https://musicradar.com/totalguitar/marshall-announce-second-slash-signature-model-the-afd100-248421",
+      "used_for": "AFD100 recreates a modified JCM800 2203"
+    },
+    {
+      "title": "Gearnews - How to sound like Slash",
+      "url": "https://www.gearnews.com/?p=96601",
+      "used_for": "Speakers, S.I.R. #39/#36"
+    }
+  ]
+}

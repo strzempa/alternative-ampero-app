@@ -1,0 +1,78 @@
+{
+  "id": "duff-appetite",
+  "name": "Duff McKagan (Guns N' Roses) - Appetite bass - starting point",
+  "preset_name": "B Duff AFD",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Duff McKagan",
+  "band": "Guns N' Roses",
+  "era": "Appetite for Destruction (1987)",
+  "aliases": [
+    "duff",
+    "guns n roses",
+    "gnr",
+    "appetite",
+    "its so easy",
+    "sweet child",
+    "gallien-krueger",
+    "jazz special"
+  ],
+  "idea": "A P/J bass played with a pick into a solid-state Gallien-Krueger: scooped, with a crisp top that cuts through two loud guitars.",
+  "real_rig": {
+    "instrument": "Fender Jazz Bass Special (Japan, P body + J neck)",
+    "amp": "Gallien-Krueger",
+    "cab": "Gallien-Krueger 4x10",
+    "pedals": [
+      "SansAmp Bass Driver later"
+    ]
+  },
+  "confidence": "Starting point. No GK model: Alchemy Pre gives a clean solid-state base, the EQ does the scoop and the click; Ampage 4x10 for a punchy 4x10.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Alchemy Pre",
+      "settings": {
+        "Volume": 50,
+        "Bass": 55,
+        "Middle": 40,
+        "Treble": 65
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 4x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 1",
+      "settings": {
+        "33Hz": 0,
+        "150Hz": 10,
+        "600Hz": -15,
+        "2kHz": 15,
+        "8kHz": 10,
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "With a pick, roundwounds (Rotosound)."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - Duff on Sweet Child O' Mine",
+      "url": "https://www.guitarworld.com/features/duff-mckagan-guns-n-roses-sweet-child-o-mine",
+      "used_for": "Jazz Special, Rotosounds and a Gallien-Krueger rig"
+    },
+    {
+      "title": "Fender - Duff signature Jazz Bass Special",
+      "url": "https://www.fender.com/newsroom/271856-fender-celebrates-guns-n-roses-bassist-duff-mckagan-with-latest-artist-signature-bass-collaboration/",
+      "used_for": "P body + J neck Jazz Bass Special on Appetite"
+    }
+  ]
+}

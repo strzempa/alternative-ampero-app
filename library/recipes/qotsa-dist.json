@@ -1,0 +1,128 @@
+{
+  "id": "qotsa-dist",
+  "name": "Queens of the Stone Age - distorted bass - starting point",
+  "preset_name": "B Oliveri Dist",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Nick Oliveri / Michael Shuman",
+  "band": "Queens of the Stone Age",
+  "era": "General",
+  "aliases": [
+    "qotsa",
+    "queens of the stone age",
+    "qotsa distortion",
+    "go with the flow",
+    "little sister"
+  ],
+  "idea": "A heavier, modern distortion with growl into an SVT, low mids boosted and the upper mids trimmed so it sits under the guitars.",
+  "real_rig": {
+    "amp": "Ampeg heads and 8x10 cabinets"
+  },
+  "confidence": "Starting point ported from your Anagram 'QOTSA DIST' preset (Alpha Omicron with Growl, parametric EQ, SVT-style head, 8x10). Bass Crusher stands in for the Darkglass drive. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 50,
+        "Ratio": 40,
+        "Output": 55,
+        "Attack": 50,
+        "Release": 50,
+        "Tone": 50,
+        "Blend": 100
+      },
+      "note": "Stands in for the FET compressor at the start of the Anagram chain."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 75,
+        "Blend": 75,
+        "Volume": 50,
+        "Bass": 60,
+        "Treble": 50
+      },
+      "note": "Stands in for the Alpha Omicron (drive 7.5, Growl on, blend 75)."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 35
+      },
+      "note": "Stands in for the Suppressor gate."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 40,
+        "Bass": 50,
+        "Middle": 50,
+        "Midrange": "450Hz",
+        "Treble": 50,
+        "Master": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Para EQ",
+      "settings": {
+        "Band 1": 80,
+        "Gain 1": 5,
+        "Band 2": 250,
+        "Gain 2": 5,
+        "Band 3": 1200,
+        "Gain 3": 0,
+        "Band 4": 5000,
+        "Gain 4": -4
+      },
+      "note": "Same curve as the Anagram parametric EQ (dB, Hz). Band 4 starts at 5 kHz on the Ampero, so the 3000 Hz boost moved up to 5 kHz: lower it if it gets fizzy."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "FX2",
+      "algorithm": "Sound Clone 1",
+      "replaces": "Bass Crusher",
+      "title": "Darkglass Alpha Omega Ultra (arlingtonaudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/darkglass-alpha-omega-ultra-2420",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "Alpha channel, high drive",
+      "settings": {
+        "Gain": 60,
+        "VOL": 50,
+        "Bass": 60,
+        "Middle": 50,
+        "Treble": 45
+      }
+    }
+  ],
+  "notes": [
+    "The Ampero Mini has one signal path: the Anagram's parallel rows and its second compressor at the end of the chain are left out.",
+    "The Anagram footswitch extras (pitch shifter, fuzz, octaver) don't fit: the Ampero Mini has two slots before the amp. Clean Octa can go in FX3 if you need the octave."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Equipboard - Nick Oliveri's gear",
+      "url": "https://equipboard.com/pros/nick-oliveri",
+      "used_for": "Ampeg SVT-810E 8x10 cabinet live"
+    }
+  ]
+}

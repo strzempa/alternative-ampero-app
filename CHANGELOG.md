@@ -1,0 +1,34 @@
+# Changelog / Historia zmian
+
+## 1.0.0 — 2026-11-29
+
+**English**
+
+First public release. Hobby project, tested on one Ampero Mini (firmware 2.2) with macOS.
+
+- Ampero Mini USB MIDI / SysEx protocol decoded from captures and confirmed on the pedal: reading
+  stored and open presets (all 9 modules, on/off, every parameter), live edits, preset change,
+  rename, save, patch volume and tempo, module order.
+- macOS desktop app (Flutter): connect to the pedal, preset list P01-1 … P33-3, signal chain, knobs,
+  undo/redo, save with confirmation; demo mode without hardware; Polish and English UI.
+- Built-in MCP server: an AI assistant reads and edits the open preset live; saving needs a code shown
+  in the app.
+- Library of 43 recipes (21 guitar, 22 bass) with sources; NAM/IR variants for some.
+- Command-line tools: read presets, live edits, write the whole library to the pedal.
+- Safety: only captured messages are sent (checked in Dart and in the Swift helper); firmware-update
+  traffic is blocked; the factory bank is never written.
+
+**Polski**
+
+Pierwsze publiczne wydanie. Projekt hobbystyczny, testowany na jednym Ampero Mini (firmware 2.2) z macOS.
+
+- Protokół USB MIDI / SysEx Ampero Mini rozszyfrowany z nagrań i sprawdzony na pedale: odczyt
+  zapisanych i otwartego presetu (9 modułów, wł./wył., wszystkie parametry), zmiany na żywo, zmiana
+  presetu, nazwa, zapis, głośność i tempo presetu, kolejność modułów.
+- Aplikacja na macOS (Flutter): połączenie z pedałem, lista presetów P01-1 … P33-3, łańcuch, pokrętła,
+  cofnij/ponów, zapis z potwierdzeniem; tryb demo bez sprzętu; interfejs po polsku i angielsku.
+- Wbudowany serwer MCP: asystent AI czyta i zmienia otwarty preset na żywo; zapis wymaga kodu z aplikacji.
+- Biblioteka 43 przepisów (21 gitarowych, 22 basowe) ze źródłami; część z wariantem NAM/IR.
+- Narzędzia w terminalu: odczyt presetów, zmiany na żywo, wgranie całej biblioteki na pedał.
+- Bezpieczeństwo: wysyłane są tylko podpatrzone komunikaty (sprawdzane w Darcie i w pomocniku Swift);
+  komendy aktualizacji firmware'u są zablokowane; bank fabryczny nigdy nie jest nadpisywany.

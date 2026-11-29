@@ -1,0 +1,88 @@
+{
+  "id": "mccartney-pepper",
+  "name": "Paul McCartney (The Beatles) - Sgt. Pepper Rickenbacker - starting point",
+  "preset_name": "B Macca Pepper",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Paul McCartney",
+  "band": "The Beatles",
+  "era": "Sgt. Pepper's (1967)",
+  "aliases": [
+    "mccartney",
+    "beatles",
+    "sgt pepper",
+    "rickenbacker",
+    "vox",
+    "lucy in the sky",
+    "come together"
+  ],
+  "idea": "A Rickenbacker 4001S played with a pick, clean and round, recorded largely direct with Vox amps: melodic, present, little grit.",
+  "real_rig": {
+    "instrument": "1964 Rickenbacker 4001S",
+    "amp": "Vox UL4120/UL730, Fender Bassman",
+    "cab": "Bassman 2x12",
+    "pedals": []
+  },
+  "confidence": "Starting point. Voxy Bass is a Vox AC-100 bass head; Baseman 2x12 the Bassman cab. Kept clean, close to the DI sound.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Voxy Bass",
+      "settings": {
+        "Volume": 45,
+        "Bass": 55,
+        "Treble": 50
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Baseman 2x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 1",
+      "settings": {
+        "33Hz": -10,
+        "150Hz": 5,
+        "600Hz": 5,
+        "2kHz": 5,
+        "8kHz": 0,
+        "Volume": 50
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 8,
+        "Pre Delay": 10,
+        "Decay": 25
+      }
+    }
+  ],
+  "ask": [
+    "With a pick. Hofner violin bass sounds even rounder: lower the treble."
+  ],
+  "sources": [
+    {
+      "title": "Bass Player - Sgt Pepper classic album",
+      "url": "https://www.pressreader.com/uk/bass-player/20190108/281496457473434",
+      "used_for": "4001S into a Vox UL4120 and a Bassman with 2x12"
+    },
+    {
+      "title": "Produce Like A Pro - Pepper-era bass",
+      "url": "https://producelikeapro.com/blog/classic-studio-techniques-getting-the-beatles-pepper-era-bass/",
+      "used_for": "Two mics or mic plus DI"
+    },
+    {
+      "title": "Guitar World - Sgt Pepper gear",
+      "url": "https://www.guitarworld.com/artists/guide-recording-equipment-and-instruments-featured-beatles-sgt-peppers-lonely-hearts-club-band",
+      "used_for": "Available Vox and Fender amps"
+    }
+  ]
+}

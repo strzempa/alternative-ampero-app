@@ -1,0 +1,137 @@
+{
+  "id": "soad-dist-shavo",
+  "name": "System of a Down - distorted (Shavo Odadjian) - starting point",
+  "preset_name": "B Shavo Dist",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Shavo Odadjian",
+  "band": "System of a Down",
+  "era": "Toxicity onwards",
+  "aliases": [
+    "soad",
+    "system of a down",
+    "shavo",
+    "b.y.o.b.",
+    "prison song",
+    "soad distortion"
+  ],
+  "idea": "Biting bass distortion with the upper mids lifted into an SVT and 8x10, for the heavy unison riffs.",
+  "real_rig": {
+    "amp": "Ampeg SVT-AV, later Ashdown",
+    "pedals": [
+      "Tech 21 SansAmp Bass Driver DI"
+    ]
+  },
+  "confidence": "Starting point ported from your Anagram 'SOAD DIST' preset (Alpha Omicron with Bite, parametric EQ, SVT-style head, 8x10). Bass Crusher stands in for the Darkglass drive. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 50,
+        "Ratio": 40,
+        "Output": 55,
+        "Attack": 50,
+        "Release": 50,
+        "Tone": 50,
+        "Blend": 100
+      },
+      "note": "Stands in for the FET compressor at the start of the Anagram chain."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 65,
+        "Blend": 65,
+        "Volume": 50,
+        "Bass": 50,
+        "Treble": 60
+      },
+      "note": "Stands in for the Alpha Omicron (drive 6.5, Bite on, blend 65)."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 40
+      },
+      "note": "Stands in for the Suppressor gate."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 40,
+        "Bass": 50,
+        "Middle": 50,
+        "Midrange": "800Hz",
+        "Treble": 50,
+        "Master": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Para EQ",
+      "settings": {
+        "Band 1": 80,
+        "Gain 1": 3,
+        "Band 2": 400,
+        "Gain 2": 3,
+        "Band 3": 1500,
+        "Gain 3": 4,
+        "Band 4": 5000,
+        "Gain 4": 3
+      },
+      "note": "Same curve as the Anagram parametric EQ (dB, Hz)."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "FX2",
+      "algorithm": "Sound Clone 1",
+      "replaces": "Bass Crusher",
+      "title": "Darkglass Alpha Omega Ultra (arlingtonaudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/darkglass-alpha-omega-ultra-2420",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "Alpha channel, medium drive",
+      "settings": {
+        "Gain": 55,
+        "VOL": 50,
+        "Bass": 50,
+        "Middle": 55,
+        "Treble": 60
+      }
+    }
+  ],
+  "notes": [
+    "The Ampero Mini has one signal path: the Anagram's parallel rows and its second compressor at the end of the chain are left out.",
+    "The Anagram footswitch extras (pitch shifter, fuzz, octaver) don't fit: the Ampero Mini has two slots before the amp. Clean Octa can go in FX3 if you need the octave."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Equipboard - Toxicity gear",
+      "url": "https://equipboard.com/albums/system-of-a-down-toxicity",
+      "used_for": "Ampeg SVT-AV head during the Toxicity sessions"
+    },
+    {
+      "title": "Uberproaudio - Shavo Odadjian's bass rig",
+      "url": "https://www.uberproaudio.com/who-plays-what/256-system-of-a-down-shavo-odadjian-bass-gear-rig",
+      "used_for": "Tech 21 SansAmp Bass Driver"
+    }
+  ]
+}

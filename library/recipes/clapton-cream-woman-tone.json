@@ -1,0 +1,105 @@
+{
+  "id": "clapton-cream-woman-tone",
+  "name": "Eric Clapton (Cream) - 'woman tone' - starting point",
+  "preset_name": "G Clapton Woman",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Eric Clapton",
+  "band": "Cream",
+  "era": "Disraeli Gears (1967)",
+  "aliases": [
+    "clapton",
+    "cream",
+    "woman tone",
+    "sunshine of your love",
+    "jtm45",
+    "sg",
+    "the fool"
+  ],
+  "idea": "A humbucker on the neck pickup with the tone knob rolled off, into a cranked JTM45/100: thick, vocal, dark overdrive.",
+  "real_rig": {
+    "instrument": "1964 Gibson SG 'The Fool'",
+    "amp": "1966 Marshall JTM45/100",
+    "cab": "Marshall 1960B 4x12",
+    "pedals": [
+      "Vox wah"
+    ]
+  },
+  "confidence": "Starting point. Marshell 45 is the JTM45 normal channel. The EQ cuts the top end that the rolled-off tone knob removes; if you roll your guitar tone down, switch the EQ off.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Cry Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 50,
+        "Q": 55,
+        "Volume": 50
+      },
+      "note": "Tales of Brave Ulysses wah."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 45",
+      "settings": {
+        "Volume": 75,
+        "Presence": 45,
+        "Output": 45,
+        "Bass": 50,
+        "Middle": 65,
+        "Treble": 50
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Graphic EQ",
+      "settings": {
+        "31Hz": 0,
+        "63Hz": 0,
+        "125Hz": 1,
+        "250Hz": 2,
+        "500Hz": 3,
+        "1kHz": 2,
+        "2kHz": -3,
+        "4kHz": -7,
+        "8kHz": -10,
+        "16kHz": -12,
+        "Volume": 50
+      },
+      "note": "The rolled-off tone knob."
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 15,
+        "Pre Delay": 15,
+        "Decay": 40
+      }
+    }
+  ],
+  "ask": [
+    "Neck pickup, guitar tone knob low if the EQ is off."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - Sunshine of Your Love tone",
+      "url": "https://www.guitarworld.com/features/eric-clapton-cream-sunshine-of-your-love-tone",
+      "used_for": "1964 SG 'The Fool', 1966 JTM45/100 on Disraeli Gears"
+    },
+    {
+      "title": "Guitar Player - Cream riffs",
+      "url": "https://www.guitarplayer.com/technique/eric-claptons-top-10-cream-riffs-video",
+      "used_for": "Treble rolled off the neck humbucker into an overdriven Marshall"
+    }
+  ]
+}

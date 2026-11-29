@@ -1,0 +1,23 @@
+# Generated from the user's own Hotone Ampero Editor install: never commit (see docs/SOURCES.md)
+build/
+*.xml
+!library/**/*.xml
+
+# Third-party preset files: import locally, never commit
+*.prst
+*.hlx
+*.hls
+*.hsp
+*.clo
+*.nam
+
+# Dart
+core/.dart_tool/
+core/.packages
+core/pubspec.lock
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+__pycache__/

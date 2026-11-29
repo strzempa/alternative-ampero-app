@@ -1,0 +1,88 @@
+{
+  "id": "soad-malakian-toxicity",
+  "name": "System of a Down - Daron Malakian, Toxicity - starting point",
+  "preset_name": "G Daron Toxicity",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Daron Malakian",
+  "band": "System of a Down",
+  "era": "Toxicity / Steal This Album (2001-2002)",
+  "aliases": [
+    "soad",
+    "system of a down",
+    "daron malakian",
+    "toxicity",
+    "chop suey",
+    "aerials",
+    "rectifier"
+  ],
+  "idea": "A Mesa Rectifier for the teeth and a Marshall for the body: tight, aggressive, but fuller in the mids than a pure scooped Recto.",
+  "real_rig": {
+    "instrument": "Gibson SG and Les Paul, Jackson and Ibanez",
+    "amp": "Mesa/Boogie Triple Rectifier blended with a Marshall Plexi",
+    "cab": "Marshall and Mesa 4x12s",
+    "pedals": [
+      "Few or none in the studio"
+    ]
+  },
+  "confidence": "Starting point. The Rectifier + Marshall blend is sourced; the Ampero Mini runs one amp, so the Rectifier model gets more mids and a Marshall 4x12 to add the 'body'. Values are approximations. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 35
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Rector Dual M",
+      "settings": {
+        "Gain": 70,
+        "Presence": 55,
+        "Master": 50,
+        "Bass": 60,
+        "Middle": 45,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 10,
+        "Pre Delay": 20,
+        "Decay": 35
+      }
+    }
+  ],
+  "notes": [
+    "For the Marshall side alone, see soad-malakian-mezmerize."
+  ],
+  "sources": [
+    {
+      "title": "Equipboard - Toxicity gear",
+      "url": "https://equipboard.com/albums/system-of-a-down-toxicity",
+      "used_for": "Triple Rectifier live and on Toxicity; engineer: the Mesa gave the teeth, the Marshall the body"
+    },
+    {
+      "title": "Equipboard - Steal This Album gear",
+      "url": "https://equipboard.com/albums/system-of-a-down-steal-this-album",
+      "used_for": "He doesn't like playing through pedals; Marshall and Mesa heads and cabinets combined"
+    },
+    {
+      "title": "Thomann blog - SOAD guitars and amps",
+      "url": "https://www.thomannmusic.com/blog/gear/system-of-a-down-guitars-amps-the-soad-sound/",
+      "used_for": "Triple Rectifier as a cornerstone until 2005; Friedman BE amps today"
+    }
+  ]
+}

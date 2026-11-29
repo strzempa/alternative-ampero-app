@@ -1,0 +1,93 @@
+{
+  "id": "angus-young-acdc",
+  "name": "Angus Young (AC/DC) - Marshall crunch - starting point",
+  "preset_name": "G Angus ACDC",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Angus Young",
+  "band": "AC/DC",
+  "era": "Let There Be Rock to Back in Black (1977-1980)",
+  "aliases": [
+    "angus",
+    "ac/dc",
+    "acdc",
+    "highway to hell",
+    "back in black",
+    "thunderstruck",
+    "sg",
+    "plexi"
+  ],
+  "idea": "An SG straight into a loud 100 W Marshall: mid-rangey crunch, no pedals, the wireless belt pack giving a small push.",
+  "real_rig": {
+    "instrument": "Gibson SG Standard",
+    "amp": "Marshall 1959 Super Lead 100 W, JTM50",
+    "cab": "Marshall 1960 4x12 (G12-65)",
+    "pedals": [
+      "Schaffer-Vega Diversity System (wireless with a preamp)"
+    ]
+  },
+  "confidence": "Starting point. Marshell 50 is the JMP 50 normal channel; FET Boost is a model of a FET belt-clip preamp, a fair stand-in for the Schaffer-Vega push.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "FET Boost",
+      "settings": {
+        "Bass": 50,
+        "Treble": 55,
+        "Volume": 60
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50",
+      "settings": {
+        "Volume": 70,
+        "Presence": 55,
+        "Output": 45,
+        "Bass": 40,
+        "Middle": 65,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 20
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 12,
+        "Pre Delay": 10,
+        "Decay": 30
+      }
+    }
+  ],
+  "ask": [
+    "Humbuckers assumed. If it is too loud against the other presets, lower AMP Output first."
+  ],
+  "sources": [
+    {
+      "title": "Marshall - Guitar Heroes: Angus Young",
+      "url": "https://www.marshall.com/ge/en/backstage/guitar-heroes/angus-young",
+      "used_for": "1959 Super Lead, JTM50, 1960 cabs with G12-65, Schaffer-Vega"
+    },
+    {
+      "title": "Guitar World - Angus Young's gear",
+      "url": "https://guitarworld.com/features/angus-youngs-guitar-gear-everything-you-need-to-nail-the-acdc-stars-high-voltage-tones",
+      "used_for": "SG, no pedals, Super Leads on Back in Black"
+    }
+  ]
+}

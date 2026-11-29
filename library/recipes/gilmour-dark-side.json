@@ -1,0 +1,105 @@
+{
+  "id": "gilmour-dark-side",
+  "name": "David Gilmour (Pink Floyd) - Dark Side of the Moon era - starting point",
+  "preset_name": "G Gilmour DSOTM",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "David Gilmour",
+  "band": "Pink Floyd",
+  "era": "The Dark Side of the Moon (1973)",
+  "aliases": [
+    "gilmour",
+    "pink floyd",
+    "dark side",
+    "time",
+    "money",
+    "big muff",
+    "hiwatt",
+    "echorec"
+  ],
+  "idea": "A clean, loud, tight amp with plenty of headroom; the drive comes from a Big Muff, the space from a multi-head echo and a plate.",
+  "real_rig": {
+    "instrument": "1969 Fender Stratocaster ('The Black Strat')",
+    "amp": "Hiwatt DR103 100 W",
+    "cab": "WEM 4x12 Starfinder",
+    "pedals": [
+      "Electro-Harmonix Big Muff",
+      "Fuzz Face",
+      "Binson Echorec",
+      "Uni-Vibe"
+    ]
+  },
+  "confidence": "Starting point. There is no Hiwatt amp model: Black Twin gives the clean headroom; The Way 4x12 is a WEM cab and Hiway 4x12 a Hiwatt one. Big Pie is the Big Muff, Multi Head the Echorec idea.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Big Pie",
+      "settings": {
+        "Sustain": 70,
+        "Tone": 35,
+        "Volume": 55
+      },
+      "note": "Solo sound; switch off for the cleans."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Black Twin",
+      "settings": {
+        "Gain": 35,
+        "Master": 50,
+        "Bass": 45,
+        "Middle": 60,
+        "Treble": 55,
+        "Bright": "Off"
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "The Way 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Multi Head",
+      "settings": {
+        "Mix": 25,
+        "Feedback": 30,
+        "Time": 440,
+        "Tone": 45
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Plate",
+      "settings": {
+        "Mix": 18,
+        "Decay": 50,
+        "High Damp": 55
+      }
+    }
+  ],
+  "ask": [
+    "Delay time to the song tempo: Time is about 440 ms on Time."
+  ],
+  "sources": [
+    {
+      "title": "Reverb - The gear of Dark Side of the Moon",
+      "url": "https://reverb.com/news/the-gear-of-pink-floyds-dark-side-of-the-moon",
+      "used_for": "Hiwatt DR103 on a WEM 4x12 in the studio, EMT plates"
+    },
+    {
+      "title": "Gilmourish - gear run-down",
+      "url": "https://www.gilmourish.com/?page_id=51",
+      "used_for": "Big Muff starting settings"
+    },
+    {
+      "title": "Equipboard - David Gilmour",
+      "url": "https://equipboard.com/david-gilmour",
+      "used_for": "Hiwatt as the core of the tone"
+    }
+  ]
+}

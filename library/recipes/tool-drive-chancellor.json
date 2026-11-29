@@ -1,0 +1,189 @@
+{
+  "id": "tool-drive-chancellor",
+  "name": "Tool - drive (Justin Chancellor) - starting point",
+  "preset_name": "B Tool Drive",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Justin Chancellor",
+  "band": "Tool",
+  "era": "10,000 Days onwards (2006+)",
+  "aliases": [
+    "tool",
+    "justin chancellor",
+    "schism",
+    "forty six & 2",
+    "the pot",
+    "fear inoculum"
+  ],
+  "idea": "Punchy Gallien-Krueger bass with distortion blended in, mids forward, and a touch of chorus: Chancellor's biting, articulate drive.",
+  "real_rig": {
+    "instrument": "Wal 4-string basses",
+    "amp": "Two Gallien-Krueger 2001RB (one dirty, one clean) plus a Demeter preamp DI",
+    "cab": "Mesa/Boogie 4x12 for the dirty amp, Mesa 8x10 for the clean one",
+    "pedals": [
+      "Tech 21 SansAmp GT2",
+      "ProCo Turbo Rat",
+      "Boss CE-5 chorus",
+      "Boss DD-3 delay",
+      "DigiTech Bass Whammy",
+      "Boss GEB-7 EQ"
+    ]
+  },
+  "confidence": "Starting point ported from your Anagram 'TOOL DRIVE' preset (Alpha Omicron at blend 50, parametric EQ, chorus, GK-style head, 8x10). The GK 2001RB rig is sourced; the Ampero has no GK model, so load the GK RB800 capture or use Ampage Classic. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 50,
+        "Ratio": 40,
+        "Output": 55,
+        "Attack": 50,
+        "Release": 50,
+        "Tone": 50,
+        "Blend": 100
+      },
+      "note": "Stands in for the FET compressor at the start of the Anagram chain."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 60,
+        "Blend": 50,
+        "Volume": 50,
+        "Bass": 60,
+        "Treble": 60
+      },
+      "note": "Stands in for the Alpha Omicron (drive 6, Growl and Bite on, blend 50); his real drives are a SansAmp GT2 and a Turbo Rat."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 35,
+        "Bass": 50,
+        "Middle": 50,
+        "Midrange": "800Hz",
+        "Treble": 55,
+        "Master": 50
+      },
+      "note": "Stand-in for the Gallien-Krueger: use the RB800 capture for the real thing."
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Para EQ",
+      "settings": {
+        "Band 1": 80,
+        "Gain 1": 3,
+        "Band 2": 500,
+        "Gain 2": 5,
+        "Band 3": 1500,
+        "Gain 3": 4,
+        "Band 4": 5000,
+        "Gain 4": 2
+      },
+      "note": "Same curve as the Anagram parametric EQ (dB, Hz)."
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Choruium B",
+      "settings": {
+        "Depth": 50,
+        "Rate": 19,
+        "E.Level": 40
+      },
+      "note": "Boss CE-style chorus, as in the original (blend 40)."
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Pure Eko",
+      "enabled": false,
+      "settings": {
+        "Mix": 33,
+        "Feedback": 20,
+        "Time": 310
+      },
+      "note": "Off by default, like the original."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 7",
+      "replaces": "Ampage Classic",
+      "title": "Gallien Krueger RB800 (arlingtonaudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/gallien-krueger-rb800-070-2694",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "G3.0-G4.5 for a clean platform",
+      "settings": {
+        "Gain": 50,
+        "VOL": 50,
+        "Bass": 50,
+        "Middle": 55,
+        "Treble": 55
+      }
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Sound Clone 1",
+      "replaces": "Bass Crusher",
+      "title": "Darkglass Alpha Omega Ultra (arlingtonaudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/darkglass-alpha-omega-ultra-2420",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "Alpha channel, medium drive",
+      "settings": {
+        "Gain": 55,
+        "VOL": 50,
+        "Bass": 55,
+        "Middle": 55,
+        "Treble": 55
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "User IR 1",
+      "replaces": "Ampage 8x10",
+      "title": "GK RBH 410 IRs (felipedasg) - TONE3000",
+      "url": "https://www.tone3000.com/tones/gk-rbh-410-102146",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Volume": 50
+      }
+    }
+  ],
+  "notes": [
+    "The Ampero Mini has one signal path: the Anagram's parallel rows and its second compressor at the end of the chain are left out."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Premier Guitar - Rig Rundown: Justin Chancellor",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/justin-chancellor",
+      "used_for": "Wal 4-string, Gallien-Krueger amps, Mesa/Boogie cabs; Boss DD-3, CE-5 and BF-2 on his board"
+    },
+    {
+      "title": "Bass Player - Justin Chancellor equipment",
+      "url": "https://www.bassplayer.com/artists/tools-justin-chancellor-gives-an-inside-look-at-the-bands-next-album",
+      "used_for": "Two GK 2001RB heads, Demeter VTBP-201S, Mesa 4x12 and 8x10; SansAmp GT2, Tone Bender, Bass Whammy, CE-5"
+    },
+    {
+      "title": "MusicRadar - Justin Chancellor interview",
+      "url": "https://musicradar.com/news/tools-justin-chancellor-we-wouldnt-be-satisfied-with-something-that-wasnt-taken-as-far-as-we-could-take-it",
+      "used_for": "Dirty GK into a Mesa 4x12, clean GK into a Mesa 8x10, plus a DI"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "jaco-fretless",
+  "name": "Jaco Pastorius - fretless Jazz Bass growl - starting point",
+  "preset_name": "B Jaco Fretless",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Jaco Pastorius",
+  "band": "Weather Report",
+  "era": "Heavy Weather (1977)",
+  "aliases": [
+    "jaco",
+    "pastorius",
+    "weather report",
+    "fretless",
+    "portrait of tracy",
+    "teen town",
+    "acoustic 360"
+  ],
+  "idea": "A fretless Jazz Bass with roundwounds, bridge pickup favoured, into a clean amp with a strong mid boost: singing, growling, horn-like.",
+  "real_rig": {
+    "instrument": "1962 Fender Jazz Bass, frets removed",
+    "amp": "Acoustic 360 (Variamp mids boosted)",
+    "cab": "Acoustic 361 (18-inch folded horn)",
+    "pedals": [
+      "MXR digital delay into a second amp"
+    ]
+  },
+  "confidence": "Starting point. No Acoustic model: Alchemy Pre gives a clean, hi-fi base, the Para EQ does the Variamp mid boost; Adam 1x15 is the nearest single big speaker.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Alchemy Pre",
+      "settings": {
+        "Volume": 50,
+        "Bass": 50,
+        "Middle": 60,
+        "Treble": 55
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Adam 1x15",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Para EQ",
+      "settings": {
+        "Band 2": 700,
+        "Q 2": 1.0,
+        "Gain 2": 6,
+        "Band 3": 2500,
+        "Q 3": 1.0,
+        "Gain 3": 2,
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Choruium B",
+      "enabled": false,
+      "settings": {
+        "Depth": 25,
+        "Rate": 25,
+        "E.Level": 40
+      },
+      "note": "Stands in for the delay into a second amp."
+    }
+  ],
+  "ask": [
+    "Bridge pickup louder than the neck one; fretless works best, but a fretted Jazz gets close."
+  ],
+  "sources": [
+    {
+      "title": "TalkBass - Jaco's gear (Bass Player, 2002)",
+      "url": "https://www.talkbass.com/threads/another-question-about-jazz-bass-pickups.607002/",
+      "used_for": "Variamp mid boost on two Acoustic 360s, MXR delay to a second rig"
+    },
+    {
+      "title": "Reverb - Jaco's favorite gear",
+      "url": "https://reverb.com/news/remembering-jaco-pastorius-a-tribute-to-his-favorite-gear",
+      "used_for": "Acoustic 360/361 and its 18-inch cab"
+    },
+    {
+      "title": "MusicRadar - Bass legends: Jaco",
+      "url": "https://www.musicradar.com/news/bass/bass-legends-jaco-pastorius-509121",
+      "used_for": "Direct in the studio, two Acoustic 360s live"
+    }
+  ]
+}

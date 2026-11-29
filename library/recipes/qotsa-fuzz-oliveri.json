@@ -1,0 +1,95 @@
+{
+  "id": "qotsa-fuzz-oliveri",
+  "name": "Queens of the Stone Age - fuzz bass (Nick Oliveri era) - starting point",
+  "preset_name": "B Oliveri Fuzz",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Nick Oliveri",
+  "band": "Queens of the Stone Age",
+  "era": "Rated R / Songs for the Deaf (2000-2002)",
+  "aliases": [
+    "qotsa",
+    "queens of the stone age",
+    "oliveri",
+    "no one knows",
+    "songs for the deaf",
+    "stoner",
+    "desert rock"
+  ],
+  "idea": "SansAmp-style grit with the mids pushed, a Big Muff blended in underneath, into an Ampeg SVT and 8x10: thick, chunky desert-rock bass.",
+  "real_rig": {
+    "instrument": "Fender Precision basses",
+    "amp": "Ampeg with SVT-810E cabinets live; a Peavey Decade practice amp on 'No One Knows'",
+    "cab": "Ampeg 8x10"
+  },
+  "confidence": "Starting point ported from your Anagram 'QOTSA FUZZ' preset (scene 1). The Ampero Mini has no scenes: the original's scenes 2-3 (less drive, more fuzz) are listed in the notes. The compressor is dropped because both pre-amp slots are used. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 40,
+        "Blend": 99,
+        "Volume": 70,
+        "Bass": 54,
+        "Treble": 54
+      },
+      "note": "The SansAmp-style 'comic' block (drive 4, mids 7, level 7)."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Big Pie",
+      "settings": {
+        "Sustain": 60,
+        "Tone": 50,
+        "Volume": 40
+      },
+      "note": "The Big Muff-style 'pirate' (dist 6, blend 40): no blend on the Ampero, so the volume is kept low."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 40,
+        "Bass": 40,
+        "Middle": 60,
+        "Midrange": "800Hz",
+        "Treble": 40,
+        "Master": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "Pick or fingers? Oliveri played with a pick; with fingers raise Bass Crusher Treble."
+  ],
+  "notes": [
+    "Original scene 2/3: SansAmp drive 1.5, mids 6.5, level 10; fuzz tone 7.6, blend 50. On the Ampero: Bass Crusher Gain 15, Volume 100; Big Pie Tone 76, Volume 50.",
+    "The Anagram footswitch extras (pitch shifter, fuzz, octaver) don't fit: the Ampero Mini has two slots before the amp. Clean Octa can go in FX3 if you need the octave."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Equipboard - Nick Oliveri's gear",
+      "url": "https://equipboard.com/pros/nick-oliveri",
+      "used_for": "Fender Precision basses; Ampeg SVT-810E 8x10 cabinet live"
+    },
+    {
+      "title": "Gearnews - Sound like Queens of the Stone Age",
+      "url": "https://www.gearnews.com/queens-of-the-stone-age",
+      "used_for": "The chunky bass on 'No One Knows' was recorded through a mic'd Peavey Decade practice amp"
+    }
+  ]
+}

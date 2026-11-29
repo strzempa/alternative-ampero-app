@@ -1,0 +1,86 @@
+{
+  "id": "knopfler-sultans",
+  "name": "Mark Knopfler (Dire Straits) - Sultans of Swing - starting point",
+  "preset_name": "G Knopfler",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Mark Knopfler",
+  "band": "Dire Straits",
+  "era": "Dire Straits (1978)",
+  "aliases": [
+    "knopfler",
+    "dire straits",
+    "sultans of swing",
+    "strat",
+    "vibrolux",
+    "fingerstyle"
+  ],
+  "idea": "A Strat in the bridge+middle position, played with the fingers, into a small, almost clean Fender with a little compression and plate.",
+  "real_rig": {
+    "instrument": "1961 Fender Stratocaster",
+    "amp": "Early-60s brown Fender Vibrolux (6G11); Twin Reverbs live",
+    "cab": "1x12 combo",
+    "pedals": [
+      "compressor (often said to be a Ross)"
+    ]
+  },
+  "confidence": "Starting point. Black Prince (blackface Princeton) into Black Vint 1x12 (a Vibrolux cab) is the closest small Fender pairing; Comprosso is the Ross compressor.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Comprosso",
+      "settings": {
+        "Sustain": 35,
+        "Output": 55
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Black Prince",
+      "settings": {
+        "Volume": 45,
+        "Output": 55,
+        "Bass": 45,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Black Vint 1x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Plate",
+      "settings": {
+        "Mix": 15,
+        "Decay": 40,
+        "High Damp": 50
+      }
+    }
+  ],
+  "ask": [
+    "Position 4 (bridge + middle) on the Strat; play with the fingers."
+  ],
+  "sources": [
+    {
+      "title": "MusicRadar - Sultans of Swing",
+      "url": "https://musicradar.com/news/sultans-of-swing-dire-straits-mark-knopfler",
+      "used_for": "1961 Strat into Illsley's Vibrolux"
+    },
+    {
+      "title": "MK-Guitar - the brown Vibrolux",
+      "url": "https://www.mk-guitar.com/?p=860",
+      "used_for": "Vibrolux; the record may have used Twin/JC too"
+    },
+    {
+      "title": "Equipboard - Mark Knopfler",
+      "url": "https://equipboard.com/mark-knopfler",
+      "used_for": "Vibrolux 6G11"
+    }
+  ]
+}

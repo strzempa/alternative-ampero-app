@@ -1,0 +1,91 @@
+{
+  "id": "edge-joshua-tree",
+  "name": "The Edge (U2) - Joshua Tree dotted-eighth delay - starting point",
+  "preset_name": "G Edge Delay",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "The Edge",
+  "band": "U2",
+  "era": "The Joshua Tree (1987)",
+  "aliases": [
+    "edge",
+    "u2",
+    "joshua tree",
+    "where the streets have no name",
+    "dotted eighth",
+    "memory man",
+    "ac30"
+  ],
+  "idea": "A chiming AC30 at the edge of breakup and a dotted-eighth delay loud in the mix, so single notes turn into rhythmic patterns.",
+  "real_rig": {
+    "instrument": "Fender Stratocaster, Gibson Explorer",
+    "amp": "Vox AC30",
+    "cab": "AC30 2x12",
+    "pedals": [
+      "Electro-Harmonix Deluxe Memory Man",
+      "Korg SDD-3000 / TC 2290 delays later"
+    ]
+  },
+  "confidence": "Starting point. Voxy 30HW TB is the AC30 Top Boost, Recaller the Deluxe Memory Man. 360 ms is a dotted eighth at about 125 BPM: change Time to the song.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Voxy 30HW TB",
+      "settings": {
+        "Volume": 50,
+        "Tone Cut": 30,
+        "Master": 55,
+        "Bass": 45,
+        "Treble": 65,
+        "Char": "Hot"
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Voxy 2x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Recaller",
+      "settings": {
+        "Mix": 40,
+        "Feedback": 35,
+        "Time": 360
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Plate",
+      "settings": {
+        "Mix": 15,
+        "Decay": 45,
+        "High Damp": 50
+      }
+    }
+  ],
+  "ask": [
+    "Dotted eighth = 0.75 x the quarter note (60000 / BPM x 0.75 ms)."
+  ],
+  "sources": [
+    {
+      "title": "Equipboard - The Edge",
+      "url": "https://equipboard.com/the-edge",
+      "used_for": "Deluxe Memory Man as his first and main delay before The Joshua Tree"
+    },
+    {
+      "title": "Universal Audio - Tone Swipe: The Edge",
+      "url": "https://www.uaudio.com/blogs/ua/get-the-edges-iconic-chime-and-rhythmic-delay-effects",
+      "used_for": "AC30 base, Memory Man and plate"
+    },
+    {
+      "title": "Total Guitar - Where the Streets Have No Name",
+      "url": "https://www.pressreader.com/australia/total-guitar/20181019/282093457714242",
+      "used_for": "Dotted eighth 360 ms at 125 BPM"
+    }
+  ]
+}

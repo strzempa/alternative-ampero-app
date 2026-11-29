@@ -1,0 +1,93 @@
+{
+  "id": "steve-harris-maiden",
+  "name": "Steve Harris (Iron Maiden) - galloping clank - starting point",
+  "preset_name": "B Harris Maiden",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Steve Harris",
+  "band": "Iron Maiden",
+  "era": "1980s onwards",
+  "aliases": [
+    "steve harris",
+    "iron maiden",
+    "maiden",
+    "the trooper",
+    "run to the hills",
+    "precision",
+    "gallop"
+  ],
+  "idea": "A P-Bass played with the fingers, very treble-heavy and compressed so every note of the gallop clicks, through 4x12s with EV speakers.",
+  "real_rig": {
+    "instrument": "Mid-70s Fender Precision (volume only, no tone pot)",
+    "amp": "Custom solid-state preamp (Hiwatt-based 'Alectron'), Trace Elliot, dbx compressor",
+    "cab": "Marshall 4x12 cabs with Electro-Voice speakers",
+    "pedals": []
+  },
+  "confidence": "Starting point. Alchemy Pre with the treble up plays the clean preamp; Hacker 4x12 is a 4x12 bass cab; Squeezer does the dbx-style compression.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 45,
+        "Ratio": 50,
+        "Output": 55,
+        "Attack": 40,
+        "Release": 40,
+        "Tone": 55,
+        "Blend": 100
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Alchemy Pre",
+      "settings": {
+        "Volume": 50,
+        "Bass": 50,
+        "Middle": 45,
+        "Treble": 75
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Hacker 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 1",
+      "settings": {
+        "33Hz": 0,
+        "150Hz": 0,
+        "600Hz": -5,
+        "2kHz": 15,
+        "8kHz": 20,
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "Pluck hard near the neck end of the pickup; P-Bass with roundwounds gives the clank."
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia - Steve Harris",
+      "url": "https://en.wikipedia.org/wiki/Steve_Harris_(musician)",
+      "used_for": "Treble-heavy EQ and compression, Trace Elliot and dbx"
+    },
+    {
+      "title": "Vintage Guitar - Tech 21 SH1",
+      "url": "https://vintageguitar.com/41453/tech-21-steve-harris-sh1-signature-sansamp",
+      "used_for": "Marshall 4x12 with EV speakers, P-Bass"
+    },
+    {
+      "title": "Guitar World - Steve Harris gear",
+      "url": "https://www.guitarworld.com/features/iron-maidens-steve-harris-talks-british-lion-songwriting-and-why-his-sansamp-is-a-carry-on-essential-when-touring",
+      "used_for": "P-Bass with volume only"
+    }
+  ]
+}

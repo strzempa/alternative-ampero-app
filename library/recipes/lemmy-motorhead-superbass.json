@@ -1,0 +1,99 @@
+{
+  "id": "lemmy-motorhead-superbass",
+  "name": "Lemmy (Motörhead) - Marshall Super Bass - starting point",
+  "preset_name": "B Lemmy Marshall",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Lemmy Kilmister",
+  "band": "Motörhead",
+  "era": "Marshall Super Bass years (1970s-2015)",
+  "aliases": [
+    "lemmy",
+    "motorhead",
+    "motörhead",
+    "ace of spades",
+    "overdriven rickenbacker",
+    "marshall bass"
+  ],
+  "idea": "Bass played like a rhythm guitar: a cranked all-valve Marshall head with the lows cut, mids pushed and presence high, so the bass growls and fills the space between guitar and drums. No pedals.",
+  "real_rig": {
+    "instrument": "Rickenbacker 4001/4003, later the 4004LK signature",
+    "amp": "Marshall JMP Super Bass 100 W heads (modified 'Murder One'; later the 1992LEM signature with parts of a Super Lead circuit)",
+    "cab": "Marshall 4x12 and custom 4x15 cabinets",
+    "pedals": [],
+    "settings": "Volume and presence around 8/10; players who studied the rig describe bass nearly off, mids up, highs slightly down"
+  },
+  "confidence": "Starting point. Amp, cabs and the volume/presence setting are sourced; the EQ comes from community descriptions. The Ampero Mini has no Super Bass model: Marshell 50 (JMP 50, normal channel) is the nearest valve Marshall voicing. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50",
+      "settings": {
+        "Volume": 80,
+        "Presence": 80,
+        "Bass": 15,
+        "Middle": 80,
+        "Treble": 45,
+        "Output": 50
+      },
+      "note": "The drive comes from the amp, not from a pedal. If it is too clean for your bass, raise Volume before adding anything."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      },
+      "note": "Marshall 4x12 as in the real rig. For more floor, try Ampage 8x10 instead."
+    }
+  ],
+  "captures": [
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 6",
+      "replaces": "Marshell 50",
+      "title": "1977 Marshall Super Bass (matz) - TONE3000",
+      "url": "https://www.tone3000.com/tones/1977-marshall-super-bass-6708",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Gain": 70,
+        "VOL": 50,
+        "Bass": 20,
+        "Middle": 75,
+        "Treble": 50
+      },
+      "note": "His actual amp model, captured at flat settings (gain 3): the clone's EQ does the bass-down, mids-up shaping; raise Gain for more growl."
+    }
+  ],
+  "ask": [
+    "Passive or active bass? Active basses usually need Volume lower to keep the same grit.",
+    "Pick or fingers? Lemmy played with a pick; with fingers raise Middle a bit."
+  ],
+  "notes": [
+    "Neck pickup with the tone knob fully open is the usual Rickenbacker setting for this sound."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - How to get Lemmy's overdriven bass tone",
+      "url": "https://www.guitarworld.com/features/how-to-get-lemmys-overdriven-bass-tone",
+      "used_for": "Two Marshall JMP Super Bass heads with 4x15 and 4x12 cabinets; presence and volume around 8 out of 10"
+    },
+    {
+      "title": "MusicRadar - Lemmy gets signature Marshall bass head",
+      "url": "https://www.musicradar.com/news/guitars/lemmy-gets-signature-marshall-bass-head-144707",
+      "used_for": "The 1992LEM is a 100 W Super Bass with EL34s and parts of a Super Lead circuit, modelled on his 'Murder One'"
+    },
+    {
+      "title": "Uberproaudio - Lemmy bass gear",
+      "url": "https://uberproaudio.com/who-plays-what/318-motorhead-lemmy-bass-gear-rig-and-equipment",
+      "used_for": "Rickenbackers straight into Marshalls, no pedals; Marshall 4x12 cabinets"
+    },
+    {
+      "title": "TalkBass - How do I replicate Lemmy tone?",
+      "url": "https://www.talkbass.com/threads/how-do-i-replicate-lemmy-tone.341637/",
+      "used_for": "Community description of the EQ: bass almost off, mids up, highs slightly cut, neck pickup with tone open (secondary source)"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "about": "Measured EQ corrections for Sound Clones converted from NAM captures by Ampero Editor. Keyed by the capture's url (as in the recipes). dB per Graphic EQ band to add on the pedal, 0 at 1 kHz. Written by tools/clone_calibrate.py measure --write; see docs/NAM_BASS.md.",
+  "captures": {}
+}

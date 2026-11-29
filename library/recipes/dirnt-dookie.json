@@ -1,0 +1,76 @@
+{
+  "id": "dirnt-dookie",
+  "name": "Mike Dirnt (Green Day) - Dookie punk bass - starting point",
+  "preset_name": "B Dirnt Dookie",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Mike Dirnt",
+  "band": "Green Day",
+  "era": "Dookie (1994)",
+  "aliases": [
+    "dirnt",
+    "green day",
+    "dookie",
+    "longview",
+    "basket case",
+    "svt",
+    "pick"
+  ],
+  "idea": "A P-Bass with a pick into an SVT with some drive: punchy, gritty mids, fast eighth notes that sit under loud Marshalls.",
+  "real_rig": {
+    "instrument": "Fender Precision (Gibson Grabber on Longview)",
+    "amp": "Ampeg SVT-II",
+    "cab": "Acoustic 6x10 and Ampeg cabs",
+    "pedals": []
+  },
+  "confidence": "Starting point. Ampage Classic is the SVT; Ampage 4x10 stands in for the 6x10.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 35,
+        "Blend": 40,
+        "Volume": 50,
+        "Bass": 50,
+        "Treble": 55
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 55,
+        "Bass": 60,
+        "Middle": 60,
+        "Midrange": "800Hz",
+        "Treble": 55,
+        "Master": 45
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 4x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "With a pick, alternate picking."
+  ],
+  "sources": [
+    {
+      "title": "Equipboard - Dookie",
+      "url": "https://equipboard.com/albums/green-day-dookie",
+      "used_for": "SVT-II and the Acoustic 6x10 on the records"
+    },
+    {
+      "title": "Guitar World - Mike Dirnt interview",
+      "url": "https://guitarworld.com/features/green-days-mike-dirnt-on-making-uno-dos-and-tre-building-a-bass-for-paul-mccartney-and-his-surprise-encounter-with-cliff-burton",
+      "used_for": "6x10 plus SVT for lows"
+    }
+  ]
+}

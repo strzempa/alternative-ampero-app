@@ -1,0 +1,110 @@
+{
+  "id": "limp-bizkit-borland-significant-other",
+  "name": "Limp Bizkit - Wes Borland, Significant Other era - starting point",
+  "preset_name": "G Borland Recto",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Wes Borland",
+  "band": "Limp Bizkit",
+  "era": "Three Dollar Bill / Significant Other (1997-1999)",
+  "aliases": [
+    "limp bizkit",
+    "wes borland",
+    "significant other",
+    "nookie",
+    "re-arranged",
+    "nu metal",
+    "rectifier"
+  ],
+  "idea": "Downtuned 7-string into a Mesa Dual Rectifier: tight, saturated, scooped nu-metal rhythm, with a phaser and chorus for the clean, weird parts.",
+  "real_rig": {
+    "instrument": "Ibanez 7-strings (unusual tunings)",
+    "amp": "Mesa/Boogie Dual Rectifier (also Triple Rectifier)",
+    "cab": "Mesa 4x12",
+    "pedals": [
+      "MXR Phase 90",
+      "Boss CE-300 Super Chorus",
+      "Boss RV-5 reverb"
+    ]
+  },
+  "confidence": "Starting point. Amp, cabinet and pedals are sourced; values are approximations (the Dual Rectifier model is a direct match on the Ampero). Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "90 Phaser",
+      "enabled": false,
+      "settings": {
+        "Rate": 30
+      },
+      "note": "MXR Phase 90: for the clean, swirly parts."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 35
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Rector Dual M",
+      "settings": {
+        "Gain": 75,
+        "Presence": 55,
+        "Master": 50,
+        "Bass": 60,
+        "Middle": 35,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Rector 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Aozora Chorus",
+      "enabled": false,
+      "settings": {
+        "Depth": 60,
+        "Rate": 20,
+        "Tone": 50
+      },
+      "note": "In place of the Boss CE-300 Super Chorus."
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 15,
+        "Pre Delay": 30,
+        "Decay": 40
+      }
+    }
+  ],
+  "ask": [
+    "Seven-string or six-string, and which tuning? Lower tunings may need Bass down to 50."
+  ],
+  "sources": [
+    {
+      "title": "Line 6 - Wes Borland Significant Other tour rig",
+      "url": "https://line6.com/tone-templates-diagrams/wes-borland--significant-other-tour-rig.html",
+      "used_for": "Ibanez 7-string in a custom tuning, MXR Phase 90, Boss CE-300, Boss RV-5, Mesa Dual Rectifier"
+    },
+    {
+      "title": "Equipboard - Wes Borland's gear",
+      "url": "https://equipboard.com/wes-borland",
+      "used_for": "Mesa Dual Rectifier used to record Three Dollar Bill"
+    },
+    {
+      "title": "Uberproaudio - Wes Borland's rig",
+      "url": "https://www.uberproaudio.com/who-plays-what/426-wes-borland-guitar-gear-rig-and-equipment",
+      "used_for": "Mesa Dual and Triple Rectifiers with Mesa 4x12 cabinets"
+    }
+  ]
+}

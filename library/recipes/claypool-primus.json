@@ -1,0 +1,96 @@
+{
+  "id": "claypool-primus",
+  "name": "Les Claypool (Primus) - Mesa slap - starting point",
+  "preset_name": "B Claypool",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Les Claypool",
+  "band": "Primus",
+  "era": "Sailing the Seas of Cheese era (1990s)",
+  "aliases": [
+    "claypool",
+    "primus",
+    "jerry was a race car driver",
+    "tommy the cat",
+    "carl thompson",
+    "mesa",
+    "slap"
+  ],
+  "idea": "Active Carl Thompson basses into a Mesa/Boogie Bass 400+: bright, thick, mid-forward for slapping, tapping and flamenco strums.",
+  "real_rig": {
+    "instrument": "Carl Thompson 4- and 6-strings (EMG)",
+    "amp": "Mesa/Boogie Bass 400+",
+    "cab": "Mesa/Boogie 2x15 Diesel",
+    "pedals": [
+      "SansAmp-style distortion",
+      "delays"
+    ]
+  },
+  "confidence": "Starting point. Messe Bass 400 is a direct model of his amp family; US Bass 2x10 is a Mesa bass cab (the 2x15 is not available). Bass Crusher for the dirty parts.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Bass Crusher",
+      "enabled": false,
+      "settings": {
+        "Gain": 50,
+        "Blend": 40,
+        "Volume": 50,
+        "Bass": 50,
+        "Treble": 55
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Messe Bass 400",
+      "settings": {
+        "Volume": 55,
+        "Master": 50,
+        "Bass": 55,
+        "Middle": 60,
+        "Treble": 65
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "US Bass 2x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 2",
+      "settings": {
+        "50Hz": 5,
+        "120Hz": 5,
+        "400Hz": 5,
+        "800Hz": 10,
+        "4.5kHz": 15,
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "Active pickups like his? Lower the amp Volume a little."
+  ],
+  "sources": [
+    {
+      "title": "Mixdown - Les Claypool gear",
+      "url": "https://mixdownmag.com.au/?p=67169",
+      "used_for": "Mesa Bass 400+ with two 2x15 Diesel cabs in the 90s"
+    },
+    {
+      "title": "Mixdown - Gear rundown: Les Claypool",
+      "url": "https://mixdownmag.com.au/features/rig-rundown-les-claypool/",
+      "used_for": "Carl Thompson basses, Mesa amps"
+    },
+    {
+      "title": "UberProAudio - Les Claypool",
+      "url": "https://uberproaudio.com/who-plays-what/62-primus-les-claypools-bass-gear-rig-and-equipment",
+      "used_for": "SansAmp distortion"
+    }
+  ]
+}

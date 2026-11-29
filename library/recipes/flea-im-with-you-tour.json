@@ -1,0 +1,123 @@
+{
+  "id": "flea-im-with-you-tour",
+  "name": "Flea (Red Hot Chili Peppers) - I'm With You tour - starting point",
+  "preset_name": "B Flea IWY Tour",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Flea",
+  "band": "Red Hot Chili Peppers",
+  "era": "I'm With You tour (2011-2012)",
+  "aliases": [
+    "flea",
+    "rhcp",
+    "red hot chili peppers",
+    "funk rock",
+    "slap",
+    "gallien-krueger"
+  ],
+  "idea": "Punchy, clean, solid-state funk-rock bass with plenty of low end from the bass itself and the treble on the instrument rolled off; a clean boost for slap and leads and an envelope filter for one song.",
+  "real_rig": {
+    "instrument": "Modulus basses, bass knob almost full, treble rolled off",
+    "amp": "Gallien-Krueger 2001RB (three, one driving the others)",
+    "cab": "Gallien-Krueger 4x10 and 1x15 cabinets",
+    "pedals": [
+      "MXR Micro Amp (clean boost for slap and leads)",
+      "Electro-Harmonix Q-Tron (Sir Psycho Sexy)",
+      "Malekko Bassmaster (fuzz)",
+      "Moog MF phaser"
+    ],
+    "settings": "No amp settings published"
+  },
+  "confidence": "Starting point. Amps, cabinets, pedals and the bass's own knob settings are sourced. The Ampero Mini has no Gallien-Krueger model: Ampage Classic with moderate gain is a stand-in, and all values are approximations. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "FET Boost",
+      "enabled": false,
+      "settings": {
+        "Bass": 50,
+        "Treble": 55,
+        "Volume": 60,
+        "Low Cut": 0
+      },
+      "note": "Stands in for the MXR Micro Amp: switch on for slap parts and fills."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Toucher",
+      "enabled": false,
+      "settings": {
+        "Mode": "Bass",
+        "Sens": 55,
+        "Range": 70,
+        "Q": 55,
+        "Mix": 100
+      },
+      "note": "Envelope filter in place of the Q-Tron."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 30,
+        "Bass": 55,
+        "Middle": 40,
+        "Midrange": "800Hz",
+        "Treble": 60,
+        "Master": 55
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 4x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 7",
+      "replaces": "Ampage Classic",
+      "title": "Gallien Krueger RB800 (arlingtonaudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/gallien-krueger-rb800-070-2694",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "G2.0-G3.5 (clean platform)",
+      "settings": {
+        "Gain": 50,
+        "VOL": 50,
+        "Bass": 55,
+        "Middle": 45,
+        "Treble": 60
+      },
+      "note": "GK RB800, the predecessor of his 2001RB; the capture author names RHCP as a classic use."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "User IR 1",
+      "replaces": "Ampage 4x10",
+      "title": "GK RBH 410 IRs (felipedasg) - TONE3000",
+      "url": "https://www.tone3000.com/tones/gk-rbh-410-102146",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Volume": 50
+      },
+      "note": "Gallien-Krueger 4x10, as in his GK 410 + 115 rig."
+    }
+  ],
+  "ask": [
+    "Do you slap or play with fingers most of the time? For slap raise Treble and switch on FET Boost.",
+    "Does your bass have an active EQ? Start it flat, then copy Flea's idea: bass up, treble down on the instrument."
+  ],
+  "notes": [],
+  "sources": [
+    {
+      "title": "Premier Guitar - Top 5 Bass Rig Rundowns (Flea)",
+      "url": "https://www.premierguitar.com/top-5-bass-rig-rundowns?page=5",
+      "used_for": "Three GK 2001RB heads, GK 410 and 115 cabinets, MXR Micro Amp, EHX Q-Tron, Malekko Bassmaster, Moog phaser; bass knob almost full and treble rolled off on his Modulus"
+    }
+  ]
+}

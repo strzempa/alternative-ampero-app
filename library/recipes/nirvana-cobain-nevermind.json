@@ -1,0 +1,119 @@
+{
+  "id": "nirvana-cobain-nevermind",
+  "name": "Nirvana - Kurt Cobain, Nevermind - starting point",
+  "preset_name": "G Cobain Spirit",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Kurt Cobain",
+  "band": "Nirvana",
+  "era": "Nevermind (1991)",
+  "aliases": [
+    "nirvana",
+    "cobain",
+    "smells like teen spirit",
+    "nevermind",
+    "grunge",
+    "ds-1",
+    "come as you are"
+  ],
+  "idea": "A clean, mid-heavy Mesa preamp with a Boss DS-1 doing all the distortion, into Marshall 4x12s; a chorus for the clean, watery parts.",
+  "real_rig": {
+    "instrument": "Fender Mustang, Jaguar",
+    "amp": "Mesa/Boogie Studio preamp (rhythm channel, clean) into a Crown Power Base 2",
+    "cab": "Marshall 1960B 4x12s",
+    "pedals": [
+      "Boss DS-1",
+      "Electro-Harmonix Small Clone",
+      "Big Muff on Lithium"
+    ]
+  },
+  "confidence": "Starting point. Rig and the preamp settings follow Guitar World; the Ampero has no Studio preamp, so the clean channel of a Mesa Lone Star stands in, and Smooth Dist is the DS-1-style pedal. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Smooth Dist",
+      "settings": {
+        "Gain": 70,
+        "Tone": 55,
+        "Volume": 45
+      },
+      "note": "Boss DS-1: his distortion channel. Off for the verses."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 25
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Superstar Clean",
+      "settings": {
+        "Gain": 60,
+        "Presence": 55,
+        "Master": 20,
+        "Bass": 30,
+        "Middle": 80,
+        "Treble": 60
+      },
+      "note": "Studio preamp rhythm channel: Volume 6, Master 5, Treble 6, Bass 3, Middle 8."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Graphic EQ",
+      "settings": {
+        "31Hz": 0,
+        "63Hz": 3,
+        "125Hz": 1,
+        "250Hz": -2,
+        "500Hz": 0,
+        "1kHz": 0,
+        "2kHz": 4,
+        "4kHz": 3,
+        "8kHz": 2,
+        "16kHz": 0
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Aozora Chorus",
+      "enabled": false,
+      "settings": {
+        "Depth": 55,
+        "Rate": 35,
+        "Tone": 50
+      },
+      "note": "In place of the Small Clone (Come As You Are)."
+    }
+  ],
+  "notes": [
+    "The graphic EQ follows his preamp's EQ (80 Hz +3, 240 -2, 2.2 kHz +5, 6.6 kHz +3) mapped onto the Ampero's bands."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - Kurt Cobain's tone on Smells Like Teen Spirit",
+      "url": "https://guitarworld.com/features/the-secrets-behind-kurt-cobains-guitar-tone-on-nirvanas-smells-like-teen-spirit",
+      "used_for": "Studio preamp, Crown power amp, Marshall 1960B; preamp and EQ settings; DS-1 as his dirty channel"
+    },
+    {
+      "title": "Equipboard - Kurt Cobain's amplifiers",
+      "url": "https://equipboard.com/pros/kurt-cobain/gear/amplifiers",
+      "used_for": "Mesa Studio preamp through the Nevermind and In Utero tours"
+    },
+    {
+      "title": "MusicTeacher - Kurt Cobain guitar rig 1991",
+      "url": "https://musicteacher.com/kurt-cobain-guitar-rig-1991/",
+      "used_for": "DS-1 and Small Clone; Big Muff on Lithium"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: alternative_ampero_app
+description: "Open-source editor for the Hotone Ampero Mini with an MCP server. Not affiliated with Hotone."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ampero_core:
+    path: ../core
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # filled by tool/sync_library.sh from ../library (recipes are ours, MIT)
+    - assets/library/
+    - assets/library/recipes/

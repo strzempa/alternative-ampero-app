@@ -1,0 +1,95 @@
+{
+  "id": "geddy-lee-rickenbacker",
+  "name": "Geddy Lee (Rush) - Rickenbacker grit - starting point",
+  "preset_name": "B Geddy Ric",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Geddy Lee",
+  "band": "Rush",
+  "era": "2112 to Moving Pictures (1976-1981)",
+  "aliases": [
+    "geddy",
+    "rush",
+    "tom sawyer",
+    "yyz",
+    "2112",
+    "rickenbacker",
+    "svt"
+  ],
+  "idea": "A Rickenbacker 4001 with roundwounds into an SVT pushed into grit: bright, clanky top with a growl, a little chorus on some tracks.",
+  "real_rig": {
+    "instrument": "Rickenbacker 4001 (Fender Jazz on parts of Moving Pictures)",
+    "amp": "Ampeg SVT (stereo with a Sunn on the bridge pickup)",
+    "cab": "Ampeg V4B 2x15",
+    "pedals": [
+      "chorus on some songs"
+    ]
+  },
+  "confidence": "Starting point. Ampage Classic is the SVT; the stereo Ric-O-Sound split cannot be done in one chain, so the EQ adds the bridge-pickup bite.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 60,
+        "Bass": 55,
+        "Middle": 55,
+        "Midrange": "800Hz",
+        "Treble": 65,
+        "Master": 45
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 1",
+      "settings": {
+        "33Hz": 0,
+        "150Hz": 5,
+        "600Hz": 10,
+        "2kHz": 15,
+        "8kHz": 10,
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Choruium B",
+      "enabled": false,
+      "settings": {
+        "Depth": 35,
+        "Rate": 30,
+        "E.Level": 50
+      },
+      "note": "Vital Signs-style chorus."
+    }
+  ],
+  "ask": [
+    "Roundwound strings and a pick-like finger attack near the bridge."
+  ],
+  "sources": [
+    {
+      "title": "Rush.com - Rickenbacker 4001",
+      "url": "https://www.rush.com/gear/rickenbacker-4001/",
+      "used_for": "4001 used 1975-1984"
+    },
+    {
+      "title": "RickResource - A Farewell to Kings tour book",
+      "url": "https://www.rickresource.com/forum/viewtopic.php?p=243987",
+      "used_for": "Stereo 4001 into SVTs, Sunn and V4B cabs"
+    },
+    {
+      "title": "Wikipedia - Geddy Lee",
+      "url": "https://en.wikipedia.org/wiki/Geddy_Lee",
+      "used_for": "Gritty 4001 tone; Jazz Bass on Tom Sawyer"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+connect, editor loads everything
+select scratch preset
+AMP -> Rector Dual M
+AMP Gain 0, 1, 2
+AMP Gain 50, 100
+DLY -> Analog Eko; Time 20, 127, 128, 500, 4000
+EQ -> Para EQ; Gain 1 -12, 0, +12
+AMP -> Voxy 30HW TB; Char Cool, Hot
+FX1 off, on
+BPM 120, 121, 60
+rename TEST1234
+save to scratch slot
+pedal: next preset and back
+pedal: turn a knob
+drag DLY before AMP, then back
+quit editor

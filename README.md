@@ -1,0 +1,113 @@
+# Alternative Ampero App
+
+**English** · [Polski](README.pl.md)
+
+A free, open-source alternative editor for the **Hotone Ampero Mini** (MP-50), built around an
+**MCP server**, so an AI assistant (Claude, Copilot, …) can read and edit your tone live on the pedal,
+together with a **library of 43 ready-made presets** inspired by famous guitarists and bassists.
+
+![Alternative Ampero connected to an Ampero Mini](docs/screenshots/editor-pedal.png)
+
+> **A hobby project.** I build it in my free time, for fun and for my own playing. There is no
+> company behind it, no support promise and no schedule. **Collaboration is very welcome**: issues,
+> ideas, recipes, testing on other pedals, pull requests. See [Contributing](#contributing).
+
+> **Unofficial, not affiliated with Hotone Audio.** Ampero is a trademark of its manufacturer.
+> Artist names only describe the sound a recipe aims for; no endorsement is implied.
+
+> **Tested on one pedal only:** a single Ampero Mini on firmware 2.2, with macOS. Other firmware
+> versions, the Ampero One / II and other systems are untested. Back up your presets with the official
+> editor before you start.
+
+## What works (v1.0)
+
+| Part | State |
+|---|---|
+| USB MIDI / SysEx protocol | Decoded from captures and confirmed on the pedal: read presets, live edits (algorithm, parameter, on/off), preset change, rename, save, patch volume/tempo, module order ([docs/PROTOCOL.md](docs/PROTOCOL.md)) |
+| Desktop app (`app/`) | Flutter, macOS. Connects to the pedal over USB, preset list P01-1 … P33-3, signal chain, knobs, undo/redo, recipe library, built-in MCP server. Demo mode (virtual pedal) without hardware |
+| MCP server | Claude reads and edits the open preset live; saving needs a code you read from the app |
+| Preset library | 43 recipes (21 guitar, 22 bass) with sources and an honest confidence note ([library/](library/)) |
+| Command-line tools | `core/bin/ampero_read.dart` (read only), `ampero_edit.dart` (live edits), `ampero_load_library.dart` (write the library to the pedal) |
+| Effects catalog | Built locally from your own Ampero Editor install; Hotone files are never shipped |
+
+Not done yet: picking up changes made on the pedal itself while the app is open, moving modules in
+the app, the factory bank, Windows/Linux.
+
+## Safety
+
+- Only messages seen in captures of the official editor are sent, checked twice: in Dart
+  (`SafetyGuard`) and in the Swift MIDI helper (`OutgoingGuard`).
+- Firmware-update traffic is blocked outright.
+- Nothing is saved without your action: Save in the app, or a confirmation code for the assistant.
+- The factory bank is never written.
+
+## Quick start (macOS)
+
+Requirements: macOS, the official **Ampero Editor** installed (the effects catalog is read from it),
+Flutter 3.22+, Xcode command line tools (Swift).
+
+```bash
+git clone https://github.com/strzempa/alternative-ampero-app.git
+cd alternative-ampero-app
+
+# 1. MIDI helper (Swift/CoreMIDI)
+cd helper/ampero-midi && swift build -c release && cd ../..
+
+# 2. App
+cd app
+sh tool/setup_macos.sh        # once
+flutter run -d macos
+```
+
+Close Ampero Editor, connect the pedal over USB and press **Connect**. Without a pedal, use
+**Demo mode**.
+
+### Claude Desktop (MCP)
+
+Turn MCP on in the app's top bar, then add to `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "ampero": { "command": "npx", "args": ["-y", "mcp-remote", "http://127.0.0.1:8737/mcp"] }
+  }
+}
+```
+
+### Write the whole library to the pedal
+
+**This overwrites user presets from P01-2 on.** Back up first.
+
+```bash
+cd core && dart run bin/ampero_load_library.dart     # --first P10-1 to start elsewhere
+```
+
+## Repository layout
+
+```
+core/        Dart: SysEx protocol, real and mock pedal, catalog, recipes, MCP server, CLI tools
+app/         Flutter desktop app (macOS)
+helper/      ampero-midi: Swift CoreMIDI bridge the Dart side talks to over stdin/stdout
+library/     Preset recipes (JSON) + schema
+tools/       Python helpers: catalog extraction, library validation, capture decoding
+docs/        Protocol, sources & licensing policy, decisions, roadmap, screenshots
+```
+
+## Contributing
+
+Very welcome, in English or Polish:
+
+- **Test on your pedal** (other firmware, Ampero One / II) and open an issue with what you saw.
+- **Recipes**: read [library/README.md](library/README.md) and [docs/SOURCES.md](docs/SOURCES.md).
+  Describe the real rig with sources, map it to Ampero blocks, never copy someone else's preset file.
+- **Tune a draft recipe** on a real pedal and send the values.
+- **Code**: Windows/Linux MIDI helper, module reordering in the app, pedal-side changes.
+
+## Credits
+
+- Layout inspired by [Anagram App](https://github.com/jordaobass/anagram_app) by jordao_bass (MIT).
+- Built by strzempa with a lot of help from Claude (Anthropic).
+
+## License
+
+[MIT](LICENSE)

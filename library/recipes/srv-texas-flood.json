@@ -1,0 +1,114 @@
+{
+  "id": "srv-texas-flood",
+  "name": "Stevie Ray Vaughan - Texas Flood era - starting point",
+  "preset_name": "G SRV Texas",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Stevie Ray Vaughan",
+  "band": "Double Trouble",
+  "era": "Texas Flood (1983)",
+  "aliases": [
+    "srv",
+    "stevie ray vaughan",
+    "pride and joy",
+    "texas flood",
+    "tube screamer",
+    "vibroverb",
+    "strat"
+  ],
+  "idea": "A Strat with heavy strings into loud blackface Fender amps on the edge of breakup, a Tube Screamer with low drive and high level to push them.",
+  "real_rig": {
+    "instrument": "Fender Stratocaster 'Number One'",
+    "amp": "Two 1964 Fender Vibroverbs, later Super Reverbs and a Dumble Steel String Singer",
+    "cab": "combos (Vibroverb 2x10, Super Reverb 4x10)",
+    "pedals": [
+      "Ibanez Tube Screamer (TS808, mostly TS9)",
+      "Vox wah",
+      "Uni-Vibe"
+    ]
+  },
+  "confidence": "Starting point. Black Twin is the blackface Fender with the most headroom here; Baseman 4x10 stands in for the Super Reverb's 4x10; Green Drive is the TS808.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Green Drive",
+      "settings": {
+        "Gain": 20,
+        "Tone": 55,
+        "Volume": 75
+      }
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Voxy Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 55,
+        "Q": 55,
+        "Volume": 50
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Black Twin",
+      "settings": {
+        "Gain": 55,
+        "Master": 50,
+        "Bass": 45,
+        "Middle": 55,
+        "Treble": 60,
+        "Bright": "On"
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Baseman 4x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Revolver",
+      "enabled": false,
+      "settings": {
+        "Depth": 55,
+        "Rate": 40,
+        "Volume": 50,
+        "Mode": "Vibrato"
+      },
+      "note": "Cold Shot / Couldn't Stand the Weather vibe."
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Spring",
+      "settings": {
+        "Mix": 20,
+        "Decay": 45,
+        "Tone": 50
+      }
+    }
+  ],
+  "ask": [
+    "Dig in hard: the tone comes from picking strength as much as from the gear."
+  ],
+  "sources": [
+    {
+      "title": "Guitar World - SRV's amps and effects",
+      "url": "https://guitarworld.com/magazine/blues-power-depth-guide-amps-and-effect-pedals-stevie-ray-vaughan-s-arsenal",
+      "used_for": "1964 Vibroverbs, Dumble, Super Reverbs, TS9 rather than TS808"
+    },
+    {
+      "title": "Equipboard - Texas Flood",
+      "url": "https://equipboard.com/albums/stevie-ray-vaughan-texas-flood",
+      "used_for": "Two 1964 Vibroverbs"
+    },
+    {
+      "title": "Bonedo - SRV gear",
+      "url": "https://www.bonedo.de/?p=2868240",
+      "used_for": "Tube Screamer tightening and boosting loud amps"
+    }
+  ]
+}

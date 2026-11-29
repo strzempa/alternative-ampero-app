@@ -1,0 +1,69 @@
+// Alternative Ampero App: an open-source editor for the Hotone Ampero Mini with an MCP server.
+// Demo mode runs on a virtual pedal; the real pedal follows once the protocol is confirmed.
+import 'dart:convert';
+
+import 'package:ampero_core/ampero_core.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+import 'l10n.dart';
+import 'state/app_controller.dart';
+import 'state/paths.dart';
+import 'state/settings.dart';
+import 'theme.dart';
+import 'ui/connect_screen.dart';
+import 'ui/editor_screen.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final app = AppController(
+    library: await loadBundledLibrary(rootBundle),
+    compensation: await loadBundledCompensation(rootBundle),
+    settings: AppSettings.load(),
+    settingsFile: AppPaths.settingsFile,
+    demoFile: AppPaths.demoFile,
+    userRecipesDir: AppPaths.recipes,
+  )..loadUserRecipes();
+  runApp(AmperoApp(app: app));
+  await app.loadCatalog();
+}
+
+/// Recipes copied into assets/library/recipes by tool/sync_library.sh.
+Future<RecipeLibrary> loadBundledLibrary(AssetBundle bundle) async {
+  final manifest = await AssetManifest.loadFromAssetBundle(bundle);
+  final paths = manifest.listAssets().where((p) => p.startsWith('assets/library/recipes/') && p.endsWith('.json'));
+  return RecipeLibrary.fromJsonStrings([for (final p in paths) await bundle.loadString(p)]);
+}
+
+Future<CompensationTable> loadBundledCompensation(AssetBundle bundle) async {
+  try {
+    return CompensationTable.fromJson(
+        jsonDecode(await bundle.loadString('assets/library/compensation.json')) as Map<String, dynamic>);
+  } catch (_) {
+    return CompensationTable.empty();
+  }
+}
+
+final _theme = buildTheme();
+
+class AmperoApp extends StatelessWidget {
+  const AmperoApp({super.key, required this.app});
+  final AppController app;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: app,
+        builder: (context, _) => MaterialApp(
+          title: 'Alternative Ampero',
+          debugShowCheckedModeBanner: false,
+          theme: _theme,
+          // a language change rebuilds everything, const widgets included
+          home: KeyedSubtree(
+            key: ValueKey(tr.code),
+            child: Scaffold(
+              body: SafeArea(child: app.connected ? EditorScreen(app: app) : ConnectScreen(app: app)),
+            ),
+          ),
+        ),
+      );
+}

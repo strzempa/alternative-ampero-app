@@ -1,0 +1,115 @@
+{
+  "id": "hendrix-experience",
+  "name": "Jimi Hendrix - Experience era, Plexi + Fuzz Face - starting point",
+  "preset_name": "G Hendrix Plexi",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Jimi Hendrix",
+  "band": "The Jimi Hendrix Experience",
+  "era": "1967-1970",
+  "aliases": [
+    "hendrix",
+    "purple haze",
+    "voodoo child",
+    "fuzz face",
+    "uni-vibe",
+    "woodstock",
+    "plexi"
+  ],
+  "idea": "A Strat into a cranked 100 W Marshall Super Lead with a Fuzz Face in front; wah and Uni-Vibe for colour. Roll the guitar volume back and the fuzz cleans up.",
+  "real_rig": {
+    "instrument": "Fender Stratocaster (right-handed, strung upside down)",
+    "amp": "Marshall Super Lead 100 W (1959)",
+    "cab": "Marshall 4x12s",
+    "pedals": [
+      "Dallas Arbiter Fuzz Face",
+      "Vox V846 wah",
+      "Shin-ei Uni-Vibe",
+      "Roger Mayer Octavia"
+    ]
+  },
+  "confidence": "Starting point. Marshell 50+ is the bright (High Treble) Plexi channel, Face Fuzz is a direct Fuzz Face model, Revolver a Uni-Vibe. The Octavia has no model here.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Face Fuzz",
+      "settings": {
+        "Fuzz": 75,
+        "Volume": 55
+      }
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Voxy Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 60,
+        "Q": 55,
+        "Volume": 50
+      },
+      "note": "Vox V846: assign to the expression pedal."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50+",
+      "settings": {
+        "Volume": 65,
+        "Presence": 55,
+        "Output": 50,
+        "Bass": 45,
+        "Middle": 60,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Black 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Revolver",
+      "enabled": false,
+      "settings": {
+        "Depth": 60,
+        "Rate": 35,
+        "Volume": 50,
+        "Mode": "Chorus"
+      },
+      "note": "Uni-Vibe for Machine Gun-style throb."
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 12,
+        "Pre Delay": 10,
+        "Decay": 35
+      }
+    }
+  ],
+  "ask": [
+    "Single coils? With humbuckers lower the fuzz and the amp Volume a little."
+  ],
+  "sources": [
+    {
+      "title": "Ground Guitar - Hendrix at Woodstock",
+      "url": "https://www.groundguitar.com/tone-breakdown/jimi-hendrix-woodstock-gear/",
+      "used_for": "Strat, 1959 Super Lead heads, Vox V846 wah, Uni-Vibe, Fuzz Face"
+    },
+    {
+      "title": "Guitar World - Hendrix's guitar gear",
+      "url": "https://www.guitarworld.com/features/jimi-hendrixs-guitar-gear-how-to-capture-the-tone-of-the-greatest-guitarist-who-ever-lived",
+      "used_for": "Super Lead as the defining amp"
+    },
+    {
+      "title": "Guitar World - Hendrix's blues gear",
+      "url": "https://guitarworld.com/features/jimi-hendrix-blues-gear",
+      "used_for": "Fuzz Face left on, guitar volume rolled off for cleans"
+    }
+  ]
+}

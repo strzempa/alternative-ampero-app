@@ -1,0 +1,112 @@
+{
+  "id": "page-led-zeppelin",
+  "name": "Jimmy Page (Led Zeppelin) - Super Bass era - starting point",
+  "preset_name": "G Page Zeppelin",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Jimmy Page",
+  "band": "Led Zeppelin",
+  "era": "Led Zeppelin II to Presence (1969-1976)",
+  "aliases": [
+    "page",
+    "led zeppelin",
+    "whole lotta love",
+    "black dog",
+    "tone bender",
+    "super bass",
+    "les paul"
+  ],
+  "idea": "A Les Paul into a modified 100 W Marshall, mid-heavy crunch with a Tone Bender for the fuzzier riffs and an Echoplex for space.",
+  "real_rig": {
+    "instrument": "Gibson Les Paul Standard 'Number One' (Telecaster on Led Zeppelin I)",
+    "amp": "1969 Marshall JMP Super Bass 100 (modified); Supro Coronado on the first album",
+    "cab": "Marshall 4x12",
+    "pedals": [
+      "Sola Sound Tone Bender MkII",
+      "Vox wah",
+      "Maestro Echoplex"
+    ]
+  },
+  "confidence": "Starting point. Marshell 50 Jump is a jumped JMP 50; Bend Fuzz models the Tone Bender MkII; Tube Eko stands in for the Echoplex.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Bend Fuzz",
+      "enabled": false,
+      "settings": {
+        "Fuzz": 60,
+        "Volume": 55
+      },
+      "note": "Tone Bender MkII for Dazed and Confused-type riffs."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Voxy Wah",
+      "enabled": false,
+      "settings": {
+        "Range": 55,
+        "Q": 55,
+        "Volume": 50
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50 Jump",
+      "settings": {
+        "Gain": 65,
+        "Presence": 50,
+        "Output": 50,
+        "Bass": 50,
+        "Middle": 65,
+        "Treble": 55
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Tube Eko",
+      "settings": {
+        "Mix": 15,
+        "Feedback": 20,
+        "Time": 320
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 15,
+        "Pre Delay": 15,
+        "Decay": 40
+      }
+    }
+  ],
+  "ask": [
+    "For Led Zeppelin I: lower the amp Gain to 45 and use a single-coil bridge pickup."
+  ],
+  "sources": [
+    {
+      "title": "Guitar Player - Page names his favorite amp",
+      "url": "https://guitarplayer.com/news/jimmy-page-names-his-favorite-amp",
+      "used_for": "1969 Marshall JMP Super Bass, modified, main amp from 1969"
+    },
+    {
+      "title": "Louder - How to sound like Jimmy Page",
+      "url": "https://www.loudersound.com/features/how-to-sound-like-led-zeppelins-jimmy-page",
+      "used_for": "Telecaster, Supro and Tone Bender on the debut"
+    },
+    {
+      "title": "Gear4music - Jimmy Page gear",
+      "url": "https://www.gear4music.com/blog/?p=32820",
+      "used_for": "Vox wah, Tone Bender, Echoplex"
+    }
+  ]
+}

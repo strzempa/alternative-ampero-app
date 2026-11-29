@@ -1,0 +1,120 @@
+{
+  "id": "van-halen-brown-sound",
+  "name": "Eddie Van Halen - 1978 'brown sound' - starting point",
+  "preset_name": "G EVH Brown",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Eddie Van Halen",
+  "band": "Van Halen",
+  "era": "Van Halen (1978)",
+  "aliases": [
+    "evh",
+    "van halen",
+    "brown sound",
+    "eruption",
+    "aint talkin bout love",
+    "phase 90",
+    "plexi",
+    "variac"
+  ],
+  "idea": "A cranked 1968 Marshall Super Lead on a variac (sagging, spongy), a Phase 90 at low speed for solos and a touch of Echoplex and plate.",
+  "real_rig": {
+    "instrument": "Frankenstrat (single bridge humbucker)",
+    "amp": "1967/68 Marshall Super Lead 100 W on a variac (~90 V)",
+    "cab": "Marshall 4x12 (Greenbacks)",
+    "pedals": [
+      "MXR Phase 90",
+      "MXR Flanger",
+      "Maestro Echoplex"
+    ]
+  },
+  "confidence": "Starting point. Marshell 50+ with Volume high gives the cranked Plexi; the variac sag cannot be modelled. 90 Phaser stands in for the Phase 90, Jetter for the MXR Flanger.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "90 Phaser",
+      "settings": {
+        "Rate": 25
+      },
+      "note": "Low speed, mostly for solos."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50+",
+      "settings": {
+        "Volume": 80,
+        "Presence": 55,
+        "Output": 40,
+        "Bass": 50,
+        "Middle": 65,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Green 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 25
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Jetter",
+      "enabled": false,
+      "settings": {
+        "Depth": 50,
+        "Rate": 30,
+        "Pre Delay": 40,
+        "Feedback": 70
+      },
+      "note": "Unchained-style flanger."
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Tube Eko",
+      "settings": {
+        "Mix": 15,
+        "Feedback": 15,
+        "Time": 280
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Plate",
+      "settings": {
+        "Mix": 18,
+        "Decay": 45,
+        "High Damp": 50
+      }
+    }
+  ],
+  "ask": [
+    "Original is tuned a half step down."
+  ],
+  "sources": [
+    {
+      "title": "Legendary Tones - EVH's brown sound",
+      "url": "https://legendarytones.com/?p=449",
+      "used_for": "Variac at about 90 V, Super Lead into Greenback/JBL cabs"
+    },
+    {
+      "title": "Guitar World - Everybody Wants Some",
+      "url": "https://www.guitarworld.com/features/the-secrets-behind-eddie-van-halens-guitar-tone-on-everybody-wants-some",
+      "used_for": "1968 Super Lead, MXR Flanger and Phase 90 settings"
+    },
+    {
+      "title": "Reverb - Copping the brown sound",
+      "url": "https://reverb.com/news/copping-the-brown-sound-of-eddie-van-halen",
+      "used_for": "Phase 90 as a key ingredient"
+    }
+  ]
+}

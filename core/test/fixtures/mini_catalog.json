@@ -1,0 +1,4171 @@
+{
+ "device": "Ampero Mini",
+ "model": "MP50",
+ "note": "Test fixture: names, IDs and ranges of the algorithms the library uses; no descriptions.",
+ "algorithms": [
+  {
+   "module": "FX1",
+   "name": "Squeezer",
+   "base_index": 0,
+   "child_index": 1,
+   "index": 1,
+   "params": [
+    {
+     "id": 1,
+     "name": "Threshold",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Ratio",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Output",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Attack",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Release",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Tone",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 7,
+     "name": "Blend",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "FET Boost",
+   "base_index": 0,
+   "child_index": 3,
+   "index": 3,
+   "params": [
+    {
+     "id": 1,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Low Cut",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Enhancer",
+   "base_index": 0,
+   "child_index": 4,
+   "index": 4,
+   "params": [
+    {
+     "id": 1,
+     "name": "+3dB",
+     "kind": "switch",
+     "default": 1
+    },
+    {
+     "id": 2,
+     "name": "Bright",
+     "kind": "switch",
+     "default": 1
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Cry Wah",
+   "base_index": 32,
+   "child_index": 4,
+   "index": 11,
+   "params": [
+    {
+     "id": 1,
+     "name": "Range",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Q",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Bass Crusher",
+   "base_index": 64,
+   "child_index": 11,
+   "index": 32,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Blend",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Big Pie",
+   "base_index": 0,
+   "child_index": 4,
+   "index": 4,
+   "params": [
+    {
+     "id": 1,
+     "name": "Sustain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Tone",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Bass Crusher",
+   "base_index": 0,
+   "child_index": 11,
+   "index": 11,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Blend",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Toucher",
+   "base_index": 80,
+   "child_index": 1,
+   "index": 24,
+   "params": [
+    {
+     "id": 1,
+     "name": "Sens",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Range",
+     "kind": "knob",
+     "default": 80,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Q",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 100,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Mode",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Guitar",
+      "Bass"
+     ]
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Sound Clone 1",
+   "base_index": 112,
+   "child_index": 18,
+   "index": 55,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Marshell 50",
+   "base_index": 48,
+   "child_index": 7,
+   "index": 17,
+   "params": [
+    {
+     "id": 1,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Output",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Alchemy Pre",
+   "base_index": 160,
+   "child_index": 0,
+   "index": 47,
+   "params": [
+    {
+     "id": 1,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Bright",
+     "kind": "switch",
+     "default": 1
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Ampage Classic",
+   "base_index": 160,
+   "child_index": 1,
+   "index": 48,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 27,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Midrange",
+     "kind": "menu",
+     "default": 1,
+     "options": [
+      "220Hz",
+      "450Hz",
+      "800Hz",
+      "1.6kHz",
+      "3kHz"
+     ]
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Messe Bass 400",
+   "base_index": 160,
+   "child_index": 4,
+   "index": 51,
+   "params": [
+    {
+     "id": 1,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Sound Clone 6",
+   "base_index": 192,
+   "child_index": 3,
+   "index": 55,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "NR",
+   "name": "Smart Gate",
+   "base_index": 0,
+   "child_index": 0,
+   "index": 0,
+   "params": [
+    {
+     "id": 1,
+     "name": "Threshold",
+     "kind": "knob",
+     "default": 20,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "UK Lead 4x12",
+   "base_index": 0,
+   "child_index": 22,
+   "index": 22,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 9,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 45,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "UK Green 4x12",
+   "base_index": 0,
+   "child_index": 25,
+   "index": 25,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 9,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 45,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "US Bass 2x10",
+   "base_index": 0,
+   "child_index": 43,
+   "index": 43,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 5,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 70,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Ampage 4x10",
+   "base_index": 0,
+   "child_index": 46,
+   "index": 46,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 5,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 70,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Worker 4x10",
+   "base_index": 0,
+   "child_index": 47,
+   "index": 47,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 5,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 70,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Ampage 8x10",
+   "base_index": 0,
+   "child_index": 49,
+   "index": 49,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 5,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 70,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 0,
+   "index": 60,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "EQ",
+   "name": "Para EQ",
+   "base_index": 0,
+   "child_index": 4,
+   "index": 4,
+   "params": [
+    {
+     "id": 1,
+     "name": "Band 1",
+     "kind": "knob",
+     "default": 15,
+     "display_min": 50,
+     "display_max": 400,
+     "min": 0,
+     "max": 35,
+     "step": 10
+    },
+    {
+     "id": 2,
+     "name": "Q 1",
+     "kind": "knob",
+     "default": 9,
+     "display_min": 0.1,
+     "display_max": 10,
+     "min": 0,
+     "max": 99,
+     "step": 0.1,
+     "value_type": 3
+    },
+    {
+     "id": 3,
+     "name": "Gain 1",
+     "kind": "knob",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 4,
+     "name": "Band 2",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 200,
+     "display_max": 1100,
+     "min": 0,
+     "max": 90,
+     "step": 10
+    },
+    {
+     "id": 5,
+     "name": "Q 2",
+     "kind": "knob",
+     "default": 9,
+     "display_min": 0.1,
+     "display_max": 10,
+     "min": 0,
+     "max": 99,
+     "step": 0.1,
+     "value_type": 3
+    },
+    {
+     "id": 6,
+     "name": "Gain 2",
+     "kind": "knob",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 7,
+     "name": "Band 3",
+     "kind": "knob",
+     "default": 10,
+     "display_min": 1000,
+     "display_max": 10000,
+     "min": 0,
+     "max": 90,
+     "step": 100
+    },
+    {
+     "id": 8,
+     "name": "Q 3",
+     "kind": "knob",
+     "default": 9,
+     "display_min": 0.1,
+     "display_max": 10,
+     "min": 0,
+     "max": 99,
+     "step": 0.1,
+     "value_type": 3
+    },
+    {
+     "id": 9,
+     "name": "Gain 3",
+     "kind": "knob",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 10,
+     "name": "Band 4",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 5000,
+     "display_max": 16000,
+     "min": 0,
+     "max": 110,
+     "step": 100
+    },
+    {
+     "id": 11,
+     "name": "Q 4",
+     "kind": "knob",
+     "default": 9,
+     "display_min": 0.1,
+     "display_max": 10,
+     "min": 0,
+     "max": 99,
+     "step": 0.1,
+     "value_type": 3
+    },
+    {
+     "id": 12,
+     "name": "Gain 4",
+     "kind": "knob",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 13,
+     "name": "Lo Shelf",
+     "kind": "knob",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 14,
+     "name": "Hi Shelf",
+     "kind": "knob",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 15,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX3",
+   "name": "Choruium B",
+   "base_index": 0,
+   "child_index": 3,
+   "index": 3,
+   "params": [
+    {
+     "id": 1,
+     "name": "Depth",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Rate",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "E.Level",
+     "kind": "knob",
+     "default": 80,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "Pure Eko",
+   "base_index": 0,
+   "child_index": 2,
+   "index": 2,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 20,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Feedback",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Time",
+     "kind": "knob",
+     "default": 430,
+     "display_min": 20,
+     "display_max": 4000,
+     "min": 0,
+     "max": 3980
+    },
+    {
+     "id": 4,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    },
+    {
+     "id": 5,
+     "name": "Trail",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "RVB",
+   "name": "Room",
+   "base_index": 0,
+   "child_index": 0,
+   "index": 0,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Pre Delay",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Decay",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Trail",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Sound Clone 9",
+   "base_index": 192,
+   "child_index": 6,
+   "index": 58,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Sound Clone 2",
+   "base_index": 112,
+   "child_index": 19,
+   "index": 56,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Sound Clone 7",
+   "base_index": 192,
+   "child_index": 4,
+   "index": 56,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Sound Clone 8",
+   "base_index": 192,
+   "child_index": 5,
+   "index": 57,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "90 Phaser",
+   "base_index": 128,
+   "child_index": 9,
+   "index": 46,
+   "params": [
+    {
+     "id": 1,
+     "name": "Rate",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Rector Dual M",
+   "base_index": 96,
+   "child_index": 14,
+   "index": 43,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Rector 4x12",
+   "base_index": 0,
+   "child_index": 27,
+   "index": 27,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 9,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 45,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "FX3",
+   "name": "Aozora Chorus",
+   "base_index": 0,
+   "child_index": 0,
+   "index": 0,
+   "params": [
+    {
+     "id": 1,
+     "name": "Depth",
+     "kind": "knob",
+     "default": 70,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Rate",
+     "kind": "knob",
+     "default": 20,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Tone",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Dizzle VH B",
+   "base_index": 96,
+   "child_index": 1,
+   "index": 30,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 33,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 65,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Face Fuzz",
+   "base_index": 64,
+   "child_index": 5,
+   "index": 26,
+   "params": [
+    {
+     "id": 1,
+     "name": "Fuzz",
+     "kind": "knob",
+     "default": 80,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Classic PS",
+   "base_index": 80,
+   "child_index": 13,
+   "index": 36,
+   "params": [
+    {
+     "id": 1,
+     "name": "Range",
+     "kind": "menu",
+     "default": 2,
+     "options": [
+      "-2 Oct",
+      "-1 Oct",
+      "+1 Oct",
+      "+2 Oct",
+      "+/-1Oct",
+      "+/-2Oct"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Position",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 100,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Level",
+     "kind": "knob",
+     "default": 100,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Soloist 4x12",
+   "base_index": 0,
+   "child_index": 31,
+   "index": 31,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 9,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 45,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "FX3",
+   "name": "90 Phaser",
+   "base_index": 0,
+   "child_index": 12,
+   "index": 12,
+   "params": [
+    {
+     "id": 1,
+     "name": "Rate",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "Analog Eko",
+   "base_index": 0,
+   "child_index": 3,
+   "index": 3,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Feedback",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Time",
+     "kind": "knob",
+     "default": 430,
+     "display_min": 20,
+     "display_max": 4000,
+     "min": 0,
+     "max": 3980
+    },
+    {
+     "id": 4,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    },
+    {
+     "id": 5,
+     "name": "Trail",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Sound Clone 4",
+   "base_index": 128,
+   "child_index": 21,
+   "index": 58,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Green Drive",
+   "base_index": 64,
+   "child_index": 0,
+   "index": 21,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Tone",
+     "kind": "knob",
+     "default": 80,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Marshell 50+",
+   "base_index": 48,
+   "child_index": 8,
+   "index": 18,
+   "params": [
+    {
+     "id": 1,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Output",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Affinity Boost",
+   "base_index": 0,
+   "child_index": 2,
+   "index": 2,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Face Fuzz",
+   "base_index": 0,
+   "child_index": 5,
+   "index": 5,
+   "params": [
+    {
+     "id": 1,
+     "name": "Fuzz",
+     "kind": "knob",
+     "default": 80,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Baseman Bright",
+   "base_index": 48,
+   "child_index": 0,
+   "index": 10,
+   "params": [
+    {
+     "id": 1,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Output",
+     "kind": "knob",
+     "default": 27,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 65,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Baseman 4x10",
+   "base_index": 0,
+   "child_index": 21,
+   "index": 21,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 1,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 15,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Sound Clone 10",
+   "base_index": 192,
+   "child_index": 7,
+   "index": 59,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX2",
+   "name": "Sound Clone 3",
+   "base_index": 112,
+   "child_index": 20,
+   "index": 57,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "VOL",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 1,
+   "index": 61,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 2,
+   "index": 62,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 3,
+   "index": 63,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 4,
+   "index": 64,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 5,
+   "index": 65,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 6,
+   "index": 66,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 7,
+   "index": 67,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 8,
+   "index": 68,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "",
+   "base_index": 144,
+   "child_index": 9,
+   "index": 69,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 0,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "EQ",
+   "name": "Graphic EQ",
+   "base_index": 0,
+   "child_index": 5,
+   "index": 5,
+   "params": [
+    {
+     "id": 1,
+     "name": "31Hz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 2,
+     "name": "63Hz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 3,
+     "name": "125Hz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 4,
+     "name": "250Hz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 5,
+     "name": "500Hz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 6,
+     "name": "1kHz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 7,
+     "name": "2kHz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 8,
+     "name": "4kHz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 9,
+     "name": "8kHz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 10,
+     "name": "16kHz",
+     "kind": "slider",
+     "default": 12,
+     "display_min": -12,
+     "display_max": 12,
+     "min": 0,
+     "max": 24
+    },
+    {
+     "id": 11,
+     "name": "Volume",
+     "kind": "slider",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "DLY",
+   "name": "Mag Eko",
+   "base_index": 0,
+   "child_index": 4,
+   "index": 4,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 30,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Feedback",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Time",
+     "kind": "knob",
+     "default": 430,
+     "display_min": 20,
+     "display_max": 4000,
+     "min": 0,
+     "max": 3980
+    },
+    {
+     "id": 4,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    },
+    {
+     "id": 5,
+     "name": "Trail",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "RVB",
+   "name": "Plate",
+   "base_index": 0,
+   "child_index": 3,
+   "index": 3,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Decay",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "High Damp",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Trail",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Comprosso",
+   "base_index": 0,
+   "child_index": 0,
+   "index": 0,
+   "params": [
+    {
+     "id": 1,
+     "name": "Sustain",
+     "kind": "knob",
+     "default": 25,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Output",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Messe IIC+ 1",
+   "base_index": 48,
+   "child_index": 11,
+   "index": 21,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "FX1",
+   "name": "Smooth Dist",
+   "base_index": 64,
+   "child_index": 8,
+   "index": 29,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Tone",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Marshell 45",
+   "base_index": 48,
+   "child_index": 4,
+   "index": 14,
+   "params": [
+    {
+     "id": 1,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 77,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Output",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "UK Trad 4x12",
+   "base_index": 0,
+   "child_index": 23,
+   "index": 23,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 9,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 45,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "FX3",
+   "name": "Grand Choruium",
+   "base_index": 0,
+   "child_index": 1,
+   "index": 1,
+   "params": [
+    {
+     "id": 1,
+     "name": "Depth",
+     "kind": "knob",
+     "default": 70,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Rate",
+     "kind": "knob",
+     "default": 10,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "E. Level",
+     "kind": "knob",
+     "default": 60,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Sync",
+     "kind": "switch",
+     "default": 0
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Marshell 800",
+   "base_index": 48,
+   "child_index": 15,
+   "index": 25,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 77,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "CAB",
+   "name": "Eddie 4x12",
+   "base_index": 0,
+   "child_index": 26,
+   "index": 26,
+   "params": [
+    {
+     "id": 1,
+     "name": "Mic Type",
+     "kind": "menu",
+     "default": 9,
+     "options": [
+      "Off",
+      "Dyn57",
+      "Dyn58",
+      "Dyn421",
+      "Dyn16",
+      "Dyn112",
+      "Dyn609",
+      "ConU67",
+      "Con87A",
+      "Con U87",
+      "Rib 121"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Volume",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Position X",
+     "kind": "text",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Position Y",
+     "kind": "text",
+     "default": 45,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Position Z",
+     "kind": "text",
+     "default": 75,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Low Cut",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 19,
+     "display_max": 2000,
+     "min": 0,
+     "max": 1981,
+     "value_type": 4
+    },
+    {
+     "id": 7,
+     "name": "Hi Cut",
+     "kind": "knob",
+     "default": 1801,
+     "display_min": 0,
+     "display_max": 1801,
+     "min": 0,
+     "max": 1801,
+     "step": 1,
+     "value_type": 5
+    }
+   ]
+  },
+  {
+   "module": "FX3",
+   "name": "Classic PS",
+   "base_index": 64,
+   "child_index": 12,
+   "index": 29,
+   "params": [
+    {
+     "id": 1,
+     "name": "Range",
+     "kind": "menu",
+     "default": 2,
+     "options": [
+      "-2 Oct",
+      "-1 Oct",
+      "+1 Oct",
+      "+2 Oct",
+      "+/-1Oct",
+      "+/-2Oct"
+     ]
+    },
+    {
+     "id": 2,
+     "name": "Position",
+     "kind": "knob",
+     "default": 0,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Mix",
+     "kind": "knob",
+     "default": 100,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Level",
+     "kind": "knob",
+     "default": 100,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  },
+  {
+   "module": "AMP",
+   "name": "Superstar Clean",
+   "base_index": 0,
+   "child_index": 6,
+   "index": 6,
+   "params": [
+    {
+     "id": 1,
+     "name": "Gain",
+     "kind": "knob",
+     "default": 37,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 2,
+     "name": "Presence",
+     "kind": "knob",
+     "default": 66,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 3,
+     "name": "Master",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 4,
+     "name": "Bass",
+     "kind": "knob",
+     "default": 50,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 5,
+     "name": "Middle",
+     "kind": "knob",
+     "default": 40,
+     "display_min": 0,
+     "display_max": 100
+    },
+    {
+     "id": 6,
+     "name": "Treble",
+     "kind": "knob",
+     "default": 67,
+     "display_min": 0,
+     "display_max": 100
+    }
+   ]
+  }
+ ]
+}

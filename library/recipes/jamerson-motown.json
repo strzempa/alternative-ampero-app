@@ -1,0 +1,79 @@
+{
+  "id": "jamerson-motown",
+  "name": "James Jamerson (Motown) - flatwound thump - starting point",
+  "preset_name": "B Jamerson",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "James Jamerson",
+  "band": "The Funk Brothers (Motown)",
+  "era": "1960s Motown",
+  "aliases": [
+    "jamerson",
+    "motown",
+    "funk brothers",
+    "whats going on",
+    "my girl",
+    "flatwounds",
+    "b-15"
+  ],
+  "idea": "A P-Bass with old flatwounds and a foam mute: round, short notes with a strong fundamental and almost no top.",
+  "real_rig": {
+    "instrument": "1962 Fender Precision 'Funk Machine', flatwounds, foam mute",
+    "amp": "Direct to the desk in the studio; Ampeg B-15 or Kustom 200 live",
+    "cab": "B-15 1x15",
+    "pedals": []
+  },
+  "confidence": "Starting point. Ampage Flip is the B-15, Flip Top 1x15 the cab; the EQ cuts the top and shortens the ring like the mute.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Flip",
+      "settings": {
+        "Volume": 45,
+        "Bass": 60,
+        "Treble": 35
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Flip Top 1x15",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Bass EQ 2",
+      "settings": {
+        "50Hz": 0,
+        "120Hz": 10,
+        "400Hz": 5,
+        "800Hz": 0,
+        "4.5kHz": -25,
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "Pluck with one finger (his 'Hook'); flatwounds help most."
+  ],
+  "sources": [
+    {
+      "title": "Reverb - A tribute to James Jamerson",
+      "url": "https://reverb.com/news/a-tribute-to-james-jamerson-and-his-stolen-funk-machine",
+      "used_for": "Direct to the board, B-15 or Kustom live, foam mute"
+    },
+    {
+      "title": "MusicRadar - Play bass like James Jamerson",
+      "url": "https://www.musicradar.com/news/play-bass-like-james-jamerson",
+      "used_for": "Worn flatwounds, little sustain"
+    },
+    {
+      "title": "Guitar World - Jamerson street",
+      "url": "https://www.guitarworld.com/features/james-jamerson-will-have-a-street-named-after-him",
+      "used_for": "Fairchild limiter and Pultec in the studio"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "muse-fuzz-wolstenholme",
+  "name": "Muse - modern fuzz bass (Chris Wolstenholme) - starting point",
+  "preset_name": "B Muse Fuzz",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Chris Wolstenholme",
+  "band": "Muse",
+  "era": "Later Muse (2009+)",
+  "aliases": [
+    "muse",
+    "muse fuzz",
+    "wolstenholme",
+    "supermassive",
+    "uprising",
+    "plug in baby"
+  ],
+  "idea": "Heavily saturated, mid-forward bass drive into a Marshall bass voicing: the big modern Muse fuzz-bass wall.",
+  "real_rig": {
+    "amp": "Marshall heads",
+    "pedals": [
+      "Big Muff and other fuzzes",
+      "DigiTech Whammy",
+      "Synth/filter pedals"
+    ]
+  },
+  "confidence": "Starting point ported from your Anagram 'MUSE FUZZ' preset (Alpha Omicron drive, parametric EQ, Marshall bass head, 4x10). The Ampero has no Darkglass drive: Bass Crusher stands in, or load the Alpha Omega capture. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 50,
+        "Ratio": 40,
+        "Output": 55,
+        "Attack": 50,
+        "Release": 50,
+        "Tone": 50,
+        "Blend": 100
+      },
+      "note": "Stands in for the FET compressor at the start of the Anagram chain."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 85,
+        "Blend": 80,
+        "Volume": 50,
+        "Bass": 55,
+        "Treble": 60
+      },
+      "note": "Stands in for the Alpha Omicron (drive 8.5, blend 80)."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 35
+      },
+      "note": "Stands in for the Suppressor gate."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50",
+      "settings": {
+        "Volume": 50,
+        "Presence": 50,
+        "Bass": 50,
+        "Middle": 50,
+        "Treble": 50,
+        "Output": 50
+      }
+    },
+    {
+      "module": "EQ",
+      "algorithm": "Para EQ",
+      "settings": {
+        "Band 1": 80,
+        "Gain 1": 5,
+        "Band 2": 350,
+        "Gain 2": -3,
+        "Band 3": 1500,
+        "Gain 3": 4,
+        "Band 4": 5000,
+        "Gain 4": 3
+      },
+      "note": "Same curve as the Anagram parametric EQ (dB, Hz). Band 4 starts at 5 kHz on the Ampero, so the 4000 Hz boost moved up to 5 kHz: lower it if it gets fizzy."
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 4x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "FX2",
+      "algorithm": "Sound Clone 1",
+      "replaces": "Bass Crusher",
+      "title": "Darkglass Alpha Omega Ultra (arlingtonaudio) - TONE3000",
+      "url": "https://www.tone3000.com/tones/darkglass-alpha-omega-ultra-2420",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "model": "Omega or Alpha channel at high drive",
+      "settings": {
+        "Gain": 70,
+        "VOL": 50,
+        "Bass": 50,
+        "Middle": 50,
+        "Treble": 50
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Sound Clone 6",
+      "replaces": "Marshell 50",
+      "title": "1977 Marshall Super Bass (matz) - TONE3000",
+      "url": "https://www.tone3000.com/tones/1977-marshall-super-bass-6708",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Gain": 50,
+        "VOL": 50,
+        "Bass": 50,
+        "Middle": 50,
+        "Treble": 50
+      }
+    }
+  ],
+  "ask": [
+    "Is this for riffs or for the solo bits? For solos add Big Pie in FX1 instead of the compressor."
+  ],
+  "notes": [
+    "The Ampero Mini has one signal path: the Anagram's parallel rows and its second compressor at the end of the chain are left out.",
+    "The Anagram footswitch extras (pitch shifter, fuzz, octaver) don't fit: the Ampero Mini has two slots before the amp. Clean Octa can go in FX3 if you need the octave."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Wikipedia - Chris Wolstenholme",
+      "url": "https://en.wikipedia.org/wiki/Chris_Wolstenholme",
+      "used_for": "Combines bass with effects and synths for overdriven fuzz-bass tones; Marshall amps"
+    },
+    {
+      "title": "Guitar World - Too much is never enough (Chris Wolstenholme)",
+      "url": "https://www.guitarworld.com/features/too-much-is-never-enough-muses-chris-wolstenholme-reinvents-art-rock-bass-for-the-21st-century",
+      "used_for": "Multi-layered, distorted bass tone with a very large signal path"
+    }
+  ]
+}

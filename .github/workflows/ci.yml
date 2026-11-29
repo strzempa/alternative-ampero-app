@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: core
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - run: dart pub get
+      - run: dart format --output=none --set-exit-if-changed --line-length 120 .
+        continue-on-error: true
+      - run: dart analyze
+      - run: dart test
+
+  library:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # No Hotone catalog in CI (docs/SOURCES.md): validate structure here; the Dart tests
+      # check every recipe against the test fixture catalog.
+      - run: python3 tools/validate_library.py --catalog /nonexistent
+      - run: pip install numpy scipy
+      - run: python3 tools/test_clone_calibrate.py
+      - run: python3 tools/test_sysex_log.py
+
+  midi-helper:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: helper/ampero-midi
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift build -c release
+      - run: swift test
+
+  app:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: sh tool/sync_library.sh
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test

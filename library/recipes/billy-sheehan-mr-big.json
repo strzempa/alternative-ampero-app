@@ -1,0 +1,83 @@
+{
+  "id": "billy-sheehan-mr-big",
+  "name": "Billy Sheehan (Mr. Big) - clean lows + dirty highs - starting point",
+  "preset_name": "B Sheehan",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Billy Sheehan",
+  "band": "Mr. Big",
+  "era": "Mr. Big / Lean into It (1989-1991)",
+  "aliases": [
+    "sheehan",
+    "mr big",
+    "addicted to that rush",
+    "dual output",
+    "tapping",
+    "distortion"
+  ],
+  "idea": "A clean, deep low end with a distorted, bright top on top of it, so fast tapped lines stay clear.",
+  "real_rig": {
+    "instrument": "Yamaha Attitude (two outputs) / earlier Fender P with extra neck pickup",
+    "amp": "Pearce preamp (clean + distortion), Hartke/Ampeg power",
+    "cab": "Hartke 4x10 and 1x15",
+    "pedals": [
+      "MXR M87 compressor",
+      "EBS Billy Sheehan Drive"
+    ]
+  },
+  "confidence": "Starting point. The two-output split cannot be done in one chain: Bass Crusher's Blend keeps clean lows under the drive, as his EBS pedal does.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 60,
+        "Blend": 50,
+        "Volume": 50,
+        "Bass": 45,
+        "Treble": 65
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 45,
+        "Bass": 60,
+        "Middle": 50,
+        "Midrange": "800Hz",
+        "Treble": 55,
+        "Master": 45
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "If the low end gets muddy, lower Bass Crusher's Blend."
+  ],
+  "sources": [
+    {
+      "title": "Premier Guitar - Rig Rundown: Billy Sheehan",
+      "url": "https://www.premierguitar.com/gear/rig-rundown-mr-bigs-billy-sheehan-2651078899",
+      "used_for": "Yamaha Attitude with separate outputs"
+    },
+    {
+      "title": "Equipboard - Billy Sheehan",
+      "url": "https://equipboard.com/billy-sheehan",
+      "used_for": "Pearce clean + distortion, Ashly compression, MXR M87"
+    },
+    {
+      "title": "VH1 - That Metal Gear: Billy Sheehan",
+      "url": "https://www.vh1.com/news/tsxuf5/that-metal-gear-billy-sheehan",
+      "used_for": "EBS drive blends clean with distortion"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "muse-bellamy-vh4-fuzz",
+  "name": "Muse - Matt Bellamy, Diezel + Fuzz Factory - starting point",
+  "preset_name": "G Bellamy Fuzz",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Matt Bellamy",
+  "band": "Muse",
+  "era": "Absolution onwards (2003+)",
+  "aliases": [
+    "muse",
+    "matt bellamy",
+    "plug in baby",
+    "stockholm syndrome",
+    "supermassive black hole",
+    "fuzz factory",
+    "diezel"
+  ],
+  "idea": "A gated, glitchy Fuzz Factory into a saturated Diezel VH4 with the mids up, plus a Whammy an octave up for the big riffs and solos.",
+  "real_rig": {
+    "instrument": "Manson guitars, some with a Z.Vex Fuzz Factory and MXR Phase 90 built in",
+    "amp": "Diezel VH4 (often blended with a Vox AC30), earlier Marshall JCM2000 DSL100",
+    "cab": "Soldano 4x12s",
+    "pedals": [
+      "Z.Vex Fuzz Factory",
+      "DigiTech Whammy (octave up)",
+      "MXR Phase 90",
+      "Line 6 DL4"
+    ]
+  },
+  "confidence": "Starting point. Amp, cabinets and effects are sourced; the amp values follow a published settings guide (secondary source). Face Fuzz stands in for the Fuzz Factory (or load the capture); Classic PS on '+1 Oct' plays the Whammy. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Face Fuzz",
+      "enabled": false,
+      "settings": {
+        "Fuzz": 85,
+        "Volume": 45
+      },
+      "note": "Fuzz Factory stand-in: switch on for Plug In Baby-style leads."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Classic PS",
+      "enabled": false,
+      "settings": {
+        "Range": "+1 Oct",
+        "Position": 100,
+        "Mix": 50,
+        "Level": 100
+      },
+      "note": "DigiTech Whammy an octave up."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 30
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Dizzle VH B",
+      "settings": {
+        "Gain": 80,
+        "Presence": 60,
+        "Master": 50,
+        "Bass": 50,
+        "Middle": 70,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Soloist 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "90 Phaser",
+      "enabled": false,
+      "settings": {
+        "Rate": 25
+      },
+      "note": "Phase 90 at about 11 o'clock, as on his mirror Manson."
+    },
+    {
+      "module": "DLY",
+      "algorithm": "Analog Eko",
+      "enabled": false,
+      "settings": {
+        "Mix": 25,
+        "Feedback": 30,
+        "Time": 380
+      }
+    }
+  ],
+  "captures": [
+    {
+      "module": "FX1",
+      "algorithm": "Sound Clone 4",
+      "replaces": "Face Fuzz",
+      "title": "ZVex Fuzz Factory Vexter (OutmodedElectronics) - TONE3000",
+      "url": "https://www.tone3000.com/tones/zvex-fuzz-factory-vexter-68604",
+      "license": "T3K: free to use and publish recordings; do not redistribute the file",
+      "settings": {
+        "Gain": 70,
+        "VOL": 50,
+        "Bass": 50,
+        "Middle": 50,
+        "Treble": 55
+      },
+      "note": "Captured with the drive midway, so it does not self-oscillate."
+    }
+  ],
+  "notes": [
+    "For the AC30 side of his sound, try a second preset with AMP 'Voxy 30HW TB'."
+  ],
+  "sources": [
+    {
+      "title": "Equipboard - Matthew Bellamy's gear",
+      "url": "https://equipboard.com/matthew-bellamy",
+      "used_for": "Diezel VH4 for high gain and sustain, blended with a Vox AC30; Marshall JCM2000 DSL100 before the Diezel"
+    },
+    {
+      "title": "Premier Guitar - Rig Rundown: Muse",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/muse",
+      "used_for": "Manson with a built-in Phase 90 (about 11 o'clock) and Fuzz Factory; Whammy and Fuzz Factory in the rig"
+    },
+    {
+      "title": "Guitar FX Depot - Matt Bellamy",
+      "url": "https://guitarfxdepot.com/?p=100",
+      "used_for": "Two Diezel VH4s into Soldano cabinets by the Absolution tour"
+    },
+    {
+      "title": "Guitarguitar - Matt Bellamy's effects",
+      "url": "https://guitarguitar.co.uk/news/142426",
+      "used_for": "Whammy mostly on octave up; Fuzz Factory on the Plug In Baby intro"
+    },
+    {
+      "title": "Guitar Chalk - Matt Bellamy amp settings",
+      "url": "https://www.guitarchalk.com/muse-matthew-bellamy-amp-settings/",
+      "used_for": "Suggested VH4 channel 3 settings: gain high, mids up (secondary source)"
+    }
+  ]
+}

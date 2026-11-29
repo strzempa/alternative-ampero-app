@@ -1,0 +1,88 @@
+{
+  "id": "soad-malakian-mezmerize",
+  "name": "System of a Down - Daron Malakian, Mezmerize/Hypnotize - starting point",
+  "preset_name": "G Daron JMP100",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "Daron Malakian",
+  "band": "System of a Down",
+  "era": "Mezmerize / Hypnotize (2005)",
+  "aliases": [
+    "soad",
+    "system of a down",
+    "daron malakian",
+    "mezmerize",
+    "hypnotize",
+    "b.y.o.b.",
+    "marshall",
+    "plexi"
+  ],
+  "idea": "A 1962 SG straight into a 100-watt Marshall with an extra-gain modded channel and one 4x12: raw, mid-heavy, classic British crunch pushed hard.",
+  "real_rig": {
+    "instrument": "1962 Gibson SG",
+    "amp": "Marshall JMP100, one channel stock and one modded for extra gain",
+    "cab": "One Marshall 4x12"
+  },
+  "confidence": "Starting point. The rig is sourced (Guitar World via Equipboard); the Ampero has a JMP 50, not a JMP100, and the mod is approximated with a Tube Screamer-style boost in front. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Green Drive",
+      "settings": {
+        "Gain": 20,
+        "Tone": 60,
+        "Volume": 75
+      },
+      "note": "Pushes the Marshall like the modded high-gain channel."
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 30
+      }
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 50+",
+      "settings": {
+        "Volume": 85,
+        "Presence": 55,
+        "Output": 50,
+        "Bass": 50,
+        "Middle": 65,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Lead 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 10,
+        "Pre Delay": 20,
+        "Decay": 35
+      }
+    }
+  ],
+  "sources": [
+    {
+      "title": "Equipboard - Daron Malakian's gear",
+      "url": "https://equipboard.com/pros/daron-malakian",
+      "used_for": "1962 SG into a 100-watt Marshall JMP100 with one modded high-gain channel and a single 4x12 (Guitar World)"
+    },
+    {
+      "title": "Uberproaudio - Daron Malakian's rig",
+      "url": "https://uberproaudio.com/who-plays-what/166-system-of-a-downs-daron-malakians-guitar-rig-gear-and-equipment",
+      "used_for": "Marshall 100-watt Plexis, Mode Four, Mesa Rectifiers; JMP100 on Mezmerize/Hypnotize"
+    }
+  ]
+}

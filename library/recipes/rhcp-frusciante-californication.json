@@ -1,0 +1,119 @@
+{
+  "id": "rhcp-frusciante-californication",
+  "name": "Red Hot Chili Peppers - John Frusciante, Californication - starting point",
+  "preset_name": "G Frusciante",
+  "kind": "player",
+  "instrument": "guitar",
+  "artist": "John Frusciante",
+  "band": "Red Hot Chili Peppers",
+  "era": "Californication (1999)",
+  "aliases": [
+    "rhcp",
+    "red hot chili peppers",
+    "frusciante",
+    "californication",
+    "scar tissue",
+    "otherside",
+    "ds-2",
+    "big muff"
+  ],
+  "idea": "A Strat into an old Marshall set just at the edge of breakup: dynamic, crunchy cleans that clean up with the volume knob, a DS-2 and a Big Muff for the louder parts.",
+  "real_rig": {
+    "instrument": "1950s/60s Fender Stratocasters",
+    "amp": "1965 Marshall JTM-45 and a Marshall Super Bass (Major 200W live)",
+    "cab": "Marshall 4x12s",
+    "pedals": [
+      "Boss DS-2 Turbo Distortion",
+      "Electro-Harmonix Big Muff Pi",
+      "Boss CE-1 Chorus Ensemble",
+      "Ibanez WH-10 wah",
+      "MXR Phase 90"
+    ]
+  },
+  "confidence": "Starting point. Amps and pedals are sourced; Marshell 45 is a direct model of the JTM 45. Smooth Dist stands in for the DS-2 (a DS-1 relative), Big Pie for the Big Muff. Tune by ear and ride the guitar's volume.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Smooth Dist",
+      "enabled": false,
+      "settings": {
+        "Gain": 55,
+        "Tone": 50,
+        "Volume": 65
+      },
+      "note": "Boss DS-2 stand-in: choruses and solos."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Big Pie",
+      "enabled": false,
+      "settings": {
+        "Sustain": 70,
+        "Tone": 45,
+        "Volume": 55
+      },
+      "note": "Big Muff for the heavier leads."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Marshell 45",
+      "settings": {
+        "Volume": 50,
+        "Presence": 55,
+        "Output": 60,
+        "Bass": 40,
+        "Middle": 55,
+        "Treble": 60
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "UK Trad 4x12",
+      "settings": {
+        "Mic Type": "Dyn57",
+        "Volume": 50
+      }
+    },
+    {
+      "module": "FX3",
+      "algorithm": "Grand Choruium",
+      "enabled": false,
+      "settings": {
+        "Depth": 40,
+        "Rate": 30,
+        "E. Level": 50
+      },
+      "note": "Boss CE-1; he mostly used it as a preamp and splitter."
+    },
+    {
+      "module": "RVB",
+      "algorithm": "Room",
+      "settings": {
+        "Mix": 12,
+        "Pre Delay": 20,
+        "Decay": 35
+      }
+    }
+  ],
+  "ask": [
+    "Single coils? With humbuckers lower the amp's Volume to keep the cleans clean."
+  ],
+  "sources": [
+    {
+      "title": "Ground Guitar - Frusciante's gear on Californication",
+      "url": "https://www.groundguitar.com/tone-breakdown/john-frusciante-californication-rig/",
+      "used_for": "1954 Strat, JTM-45 and Super Bass combined through the CE-1; DS-1/DS-2, WH-10, Phase 100"
+    },
+    {
+      "title": "Mixdown - Gear Rundown: Californication",
+      "url": "https://mixdownmag.com.au/features/rig-rundown-red-hot-chili-peppers-californication/",
+      "used_for": "Phase 90, Russian Big Muff, DS-2 and DS-1 on the touring board"
+    },
+    {
+      "title": "Ground Guitar - Frusciante's Marshall Major",
+      "url": "https://www.groundguitar.com/john-frusciante-gear/john-frusciantes-marshall-major-200w/",
+      "used_for": "Major 200W mainly live on the Californication tour; JTM-45 in the studio"
+    }
+  ]
+}

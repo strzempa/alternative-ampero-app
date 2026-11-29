@@ -1,0 +1,108 @@
+{
+  "id": "limp-bizkit-clean-sam-rivers",
+  "name": "Limp Bizkit - clean (Sam Rivers) - starting point",
+  "preset_name": "B Rivers Clean",
+  "kind": "player",
+  "instrument": "bass",
+  "artist": "Sam Rivers",
+  "band": "Limp Bizkit",
+  "era": "Significant Other / Chocolate Starfish (1999-2000)",
+  "aliases": [
+    "limp bizkit",
+    "sam rivers",
+    "nu metal",
+    "re-arranged",
+    "behind blue eyes"
+  ],
+  "idea": "Big, round SVT clean with a touch of SansAmp hair and a gate: the low, wide nu-metal clean bass.",
+  "real_rig": {
+    "instrument": "Warwick Streamer Stage I 5-strings (later Fender Jazz 5)",
+    "amp": "Ampeg SVT-2 Pro heads",
+    "cab": "Ampeg SVT-810E 8x10"
+  },
+  "confidence": "Starting point ported from your Anagram 'LB CLEAN SAM RIVERS' preset (SansAmp-style drive at blend 30, gate, SVT-style head, 8x10). Ampage Classic is a direct SVT model. Tune by ear.",
+  "status": "draft",
+  "chain": [
+    {
+      "module": "FX1",
+      "algorithm": "Squeezer",
+      "settings": {
+        "Threshold": 40,
+        "Ratio": 40,
+        "Output": 55,
+        "Attack": 50,
+        "Release": 50,
+        "Tone": 50,
+        "Blend": 100
+      },
+      "note": "Stands in for the FET compressor at the start of the Anagram chain."
+    },
+    {
+      "module": "FX2",
+      "algorithm": "Bass Crusher",
+      "settings": {
+        "Gain": 30,
+        "Blend": 30,
+        "Volume": 50,
+        "Bass": 50,
+        "Treble": 50
+      }
+    },
+    {
+      "module": "NR",
+      "algorithm": "Smart Gate",
+      "settings": {
+        "Threshold": 40
+      },
+      "note": "Stands in for the Suppressor gate."
+    },
+    {
+      "module": "AMP",
+      "algorithm": "Ampage Classic",
+      "settings": {
+        "Gain": 30,
+        "Bass": 60,
+        "Middle": 45,
+        "Midrange": "800Hz",
+        "Treble": 60,
+        "Master": 50
+      }
+    },
+    {
+      "module": "CAB",
+      "algorithm": "Ampage 8x10",
+      "settings": {
+        "Mic Type": "Dyn421",
+        "Volume": 50
+      }
+    }
+  ],
+  "ask": [
+    "5-string tuned down? Then keep Bass at 60 or lower to avoid mud."
+  ],
+  "notes": [
+    "In memory of Sam Rivers (1977-2025)."
+  ],
+  "sources": [
+    {
+      "title": "Anagram App PR #42 - built-in band presets (strzempa)",
+      "url": "https://github.com/jordaobass/anagram_app/pull/42",
+      "used_for": "Original Darkglass Anagram preset this recipe is ported from (chain and values, rescaled 0-10 -> 0-100)"
+    },
+    {
+      "title": "Equipboard - Sam Rivers' gear",
+      "url": "https://equipboard.com/sam-rivers",
+      "used_for": "Ampeg SVT-2 Pro heads with SVT-810E 8x10 cabinets live"
+    },
+    {
+      "title": "Equipboard - Warwick Streamer Stage I (Sam Rivers)",
+      "url": "https://equipboard.com/items/warwick-streamer-stage-i-sam-rivers-custom",
+      "used_for": "Custom Warwick Streamer Stage I 5-strings"
+    },
+    {
+      "title": "Wikipedia - Sam Rivers (bassist)",
+      "url": "https://en.wikipedia.org/wiki/Sam_Rivers_(bassist)",
+      "used_for": "Ampeg and Warwick amps; Fender Jazz 5-strings live since 2019"
+    }
+  ]
+}
