@@ -53,8 +53,9 @@ Pobierz aplikację dla swojego systemu z **[Releases](https://github.com/strzemp
 (nie pliki „Source code”):
 
 - **macOS**: `AlternativeAmpero-macOS.zip`. Rozpakuj i przeciągnij *Alternative Ampero.app* do Aplikacji.
-  Przy pierwszym uruchomieniu trzeba kliknąć „Otwórz mimo to” w Ustawieniach systemowych > Prywatność
-  i ochrona (aplikacja nie jest podpisana płatnym kontem Apple); szczegóły w README.txt w zipie.
+  Za pierwszym razem macOS poprosi o potwierdzenie otwarcia, jak przy darmowych aplikacjach spoza
+  App Store: jednorazowy krok, opisany w README.txt w zipie. Aplikacja nie prosi o żadne specjalne
+  uprawnienia.
 - **Windows**: `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip`, nieprzetestowany, patrz niżej.
 
 Potrzebny jest też zainstalowany oficjalny **Ampero Editor** (z niego czytana jest lista efektów);

@@ -2,31 +2,35 @@ Alternative Ampero for macOS
 ============================
 
 EN
-1. Back up your presets with the official Ampero Editor. Keep Ampero Editor INSTALLED (the app reads
-   its effects catalog from it), but CLOSE it while you use this app.
+1. Keep the official Ampero Editor installed (the app reads its list of effects from it), but close
+   it while you use this app. A backup of your presets in Ampero Editor is a good idea.
 2. Drag "Alternative Ampero.app" to Applications.
-3. First start: the app is not signed with an Apple Developer ID, so macOS blocks it.
-   Double-click it once, close the warning, then open System Settings > Privacy & Security,
-   scroll down and click "Open Anyway" next to Alternative Ampero. (Older macOS: right-click the
-   app > Open > Open.)
-   Terminal alternative:  xattr -dr com.apple.quarantine "/Applications/Alternative Ampero.app"
+3. First start, once only. This is a free hobby app, not distributed through Apple, so macOS asks
+   you to confirm it the first time, like many free tools. It is not a virus warning, and the app
+   asks for no special permissions.
+   - Double-click the app. macOS says it cannot check it: click Done.
+   - Open System Settings > Privacy & Security, scroll down, click "Open Anyway" next to
+     Alternative Ampero and confirm. From then on it opens normally.
+   (Older macOS: right-click the app > Open > Open.)
 4. Connect the Ampero Mini over USB and press Connect. Without a pedal, use Demo mode.
-5. Claude Desktop (MCP): turn MCP on in the top bar, then see the (i) button for the config.
+5. Claude Desktop (MCP): turn MCP on in the top bar; the (i) button shows the config.
 
 Tested on one Ampero Mini (firmware 2.2). Problems or ideas:
 https://github.com/strzempa/alternative-ampero-app/issues
 
 PL
-1. Zrób kopię presetów w oficjalnym Ampero Editor. Ampero Editor musi być ZAINSTALOWANY (aplikacja
-   czyta z niego katalog efektów), ale ZAMKNIJ go na czas pracy z tą aplikacją.
+1. Ampero Editor musi być zainstalowany (aplikacja czyta z niego listę efektów), ale zamknij go na
+   czas pracy z tą aplikacją. Warto zrobić w nim kopię presetów.
 2. Przeciągnij "Alternative Ampero.app" do Aplikacji.
-3. Pierwsze uruchomienie: aplikacja nie jest podpisana kontem Apple Developer, więc macOS ją blokuje.
-   Kliknij ją dwukrotnie, zamknij ostrzeżenie, otwórz Ustawienia systemowe > Prywatność i ochrona,
-   przewiń w dół i kliknij "Otwórz mimo to" przy Alternative Ampero. (Starszy macOS: prawy przycisk
-   na aplikacji > Otwórz > Otwórz.)
-   Albo w Terminalu:  xattr -dr com.apple.quarantine "/Applications/Alternative Ampero.app"
+3. Pierwsze uruchomienie, tylko raz. To darmowa aplikacja hobbystyczna, nie dystrybuowana przez
+   Apple, więc macOS za pierwszym razem prosi o potwierdzenie, jak przy wielu darmowych narzędziach.
+   To nie jest ostrzeżenie przed wirusem, a aplikacja nie prosi o żadne specjalne uprawnienia.
+   - Kliknij aplikację dwukrotnie. macOS napisze, że nie może jej sprawdzić: kliknij Gotowe.
+   - Otwórz Ustawienia systemowe > Prywatność i ochrona, przewiń w dół, kliknij "Otwórz mimo to"
+     przy Alternative Ampero i potwierdź. Od tej pory otwiera się normalnie.
+   (Starszy macOS: prawy przycisk na aplikacji > Otwórz > Otwórz.)
 4. Podłącz Ampero Mini przez USB i kliknij Połącz. Bez pedału użyj Trybu demo.
-5. Claude Desktop (MCP): włącz MCP w górnym pasku, konfigurację pokazuje przycisk (i).
+5. Claude Desktop (MCP): włącz MCP w górnym pasku; przycisk (i) pokazuje konfigurację.
 
 Testowane na jednym Ampero Mini (firmware 2.2). Problemy i pomysły:
 https://github.com/strzempa/alternative-ampero-app/issues

@@ -53,8 +53,8 @@ Get the app for your system from **[Releases](https://github.com/strzempa/altern
 (not the "Source code" files):
 
 - **macOS**: `AlternativeAmpero-macOS.zip`. Unzip, drag *Alternative Ampero.app* to Applications.
-  The first start needs "Open Anyway" in System Settings > Privacy & Security (the app is not signed
-  with a paid Apple ID); see the README.txt in the zip.
+  The first time, macOS asks you to confirm opening it, as for free apps from outside the App Store:
+  a one-time step, described in the README.txt in the zip. The app asks for no special permissions.
 - **Windows**: `AlternativeAmpero-windows-x64-EXPERIMENTAL.zip`, untested, see below.
 
 You also need the official **Ampero Editor installed** (the effects list is read from it); close it
