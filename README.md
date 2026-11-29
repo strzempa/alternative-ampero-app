@@ -26,7 +26,7 @@ together with a **library of 43 ready-made presets** inspired by famous guitaris
 | USB MIDI / SysEx protocol | Decoded from captures and confirmed on the pedal: read presets, live edits (algorithm, parameter, on/off), preset change, rename, save, patch volume/tempo, module order ([docs/PROTOCOL.md](docs/PROTOCOL.md)) |
 | Desktop app (`app/`) | Flutter, macOS. Connects to the pedal over USB, preset list P01-1 … P33-3, signal chain, knobs, undo/redo, recipe library, built-in MCP server. Demo mode (virtual pedal) without hardware |
 | MCP server | Claude reads and edits the open preset live; saving needs a code you read from the app |
-| Preset library | 43 recipes (21 guitar, 22 bass) with sources and an honest confidence note ([library/](library/)) |
+| Preset library | 43 recipes (21 guitar, 22 bass) with sources and an honest confidence note, in [library/recipes/](library/recipes/); load them from the app's Library or all at once with `ampero_load_library.dart` |
 | Command-line tools | `core/bin/ampero_read.dart` (read only), `ampero_edit.dart` (live edits), `ampero_load_library.dart` (write the library to the pedal) |
 | Effects catalog | Built locally from your own Ampero Editor install; Hotone files are never shipped |
 
@@ -92,6 +92,19 @@ library/     Preset recipes (JSON) + schema
 tools/       Python helpers: catalog extraction, library validation, capture decoding
 docs/        Protocol, sources & licensing policy, decisions, roadmap, screenshots
 ```
+
+## Presets from you
+
+**I'm happy to take presets from other players.** Made a tone you like on your Ampero Mini? Share it:
+
+- the easiest way: open an issue with the
+  [preset template](https://github.com/strzempa/alternative-ampero-app/issues/new?template=preset.yml)
+  and type the blocks and values (a screenshot of Ampero Editor is fine too), I'll turn it into a recipe;
+- or add a JSON file to [library/recipes/](library/recipes/) in a pull request
+  ([how to write one](library/README.md)).
+
+Your own sounds are welcome; please don't send preset files made by someone else (paid packs, other
+people's patches). You'll be credited in the recipe.
 
 ## Contributing
 

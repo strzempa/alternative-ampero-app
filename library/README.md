@@ -3,6 +3,16 @@
 Each file in `recipes/` is one tone recipe, validated against [schema.json](schema.json) and against
 the Ampero Mini catalog (`python3 tools/validate_library.py`).
 
+## Send your preset / Wyślij swój preset
+
+Presets from other players are welcome. Open an issue with the
+[preset template](https://github.com/strzempa/alternative-ampero-app/issues/new?template=preset.yml)
+or send a pull request with a recipe file. Only your own sounds, please.
+
+Chętnie przyjmę presety od innych. Załóż zgłoszenie z
+[szablonem presetu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=preset.yml)
+albo wyślij pull request z plikiem przepisu. Tylko własne brzmienia.
+
 ## Writing a recipe
 
 1. **Pick an era.** Rigs change; "Lemmy" is less useful than "Lemmy, Marshall Super Bass years".

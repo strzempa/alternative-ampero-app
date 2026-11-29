@@ -26,7 +26,7 @@ Do tego **biblioteka 43 gotowych presetów** inspirowanych znanymi gitarzystami 
 | Protokół USB MIDI / SysEx | Rozszyfrowany z nagrań i sprawdzony na pedale: odczyt presetów, zmiany na żywo (algorytm, parametr, wł./wył.), zmiana presetu, nazwa, zapis, głośność i tempo presetu, kolejność modułów ([docs/PROTOCOL.md](docs/PROTOCOL.md)) |
 | Aplikacja (`app/`) | Flutter, macOS. Łączy się z pedałem przez USB, lista presetów P01-1 … P33-3, łańcuch, pokrętła, cofnij/ponów, biblioteka przepisów, wbudowany serwer MCP. Tryb demo (wirtualny pedał) bez sprzętu |
 | Serwer MCP | Claude czyta i zmienia otwarty preset na żywo; zapis wymaga kodu, który odczytujesz z aplikacji |
-| Biblioteka | 43 przepisy (21 gitarowych, 22 basowe) ze źródłami i szczerą oceną pewności ([library/](library/)) |
+| Biblioteka | 43 przepisy (21 gitarowych, 22 basowe) ze źródłami i szczerą oceną pewności, w [library/recipes/](library/recipes/); wczytasz je z Biblioteki w aplikacji albo wszystkie naraz przez `ampero_load_library.dart` |
 | Narzędzia w terminalu | `core/bin/ampero_read.dart` (tylko odczyt), `ampero_edit.dart` (zmiany na żywo), `ampero_load_library.dart` (wgranie biblioteki na pedał) |
 | Katalog efektów | Budowany lokalnie z Twojej instalacji Ampero Editor; pliki Hotone nie są dołączane |
 
@@ -91,6 +91,19 @@ library/     Przepisy presetów (JSON) + schemat
 tools/       Skrypty Pythona: katalog, walidacja biblioteki, dekodowanie nagrań
 docs/        Protokół, zasady źródeł i licencji, decyzje, plan, zrzuty ekranu
 ```
+
+## Twoje presety
+
+**Chętnie przyjmę presety od innych grających.** Masz na Ampero Mini brzmienie, które Ci się podoba? Podziel się:
+
+- najprościej: załóż zgłoszenie z
+  [szablonem presetu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=preset.yml)
+  i wpisz bloki i wartości (zrzut ekranu z Ampero Editor też wystarczy), a ja zrobię z tego przepis;
+- albo dodaj plik JSON do [library/recipes/](library/recipes/) w pull requeście
+  ([jak go napisać](library/README.md)).
+
+Mile widziane Twoje własne brzmienia; nie wysyłaj presetów zrobionych przez kogoś innego (płatne paczki,
+cudze patche). Zostaniesz wymieniony w przepisie.
 
 ## Współpraca
 

@@ -1,0 +1,58 @@
+name: "Preset / Preset do biblioteki"
+description: "Share a tone you made on the Ampero Mini / Podziel się brzmieniem z Ampero Mini"
+title: "[preset] "
+labels: ["preset"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! Only sounds you made yourself, please (no paid packs or other people's patches).
+        Dzięki! Tylko własne brzmienia (bez płatnych paczek i cudzych patchy).
+  - type: input
+    id: name
+    attributes:
+      label: "Preset name / Nazwa presetu"
+      description: "Max 16 characters, e.g. 'G Warm Blues' or 'B Punk Pick' / maks. 16 znaków"
+    validations:
+      required: true
+  - type: dropdown
+    id: instrument
+    attributes:
+      label: "Instrument"
+      options: ["guitar / gitara", "bass / bas"]
+    validations:
+      required: true
+  - type: input
+    id: style
+    attributes:
+      label: "Style or inspiration / Styl albo inspiracja"
+      description: "e.g. 'early AC/DC crunch', 'my own clean' / np. 'crunch jak AC/DC', 'mój czysty'"
+  - type: textarea
+    id: chain
+    attributes:
+      label: "Blocks and values / Bloki i wartości"
+      description: "Each module: algorithm, on/off, knob values. A screenshot of Ampero Editor is fine too. / Każdy moduł: algorytm, wł./wył., wartości. Zrzut z Ampero Editor też wystarczy."
+      placeholder: |
+        FX1: Green Drive, on, Gain 30, Tone 55, Volume 70
+        AMP: Marshell 50, Volume 65, Bass 40, Middle 60, Treble 55, Presence 50
+        CAB: UK Lead 4x12, Dyn57
+        RVB: Room, Mix 12
+    validations:
+      required: true
+  - type: textarea
+    id: gear
+    attributes:
+      label: "Your guitar/bass and pickups / Twój instrument i przetworniki"
+      description: "Helps others match the sound / pomaga innym trafić w brzmienie"
+  - type: input
+    id: firmware
+    attributes:
+      label: "Pedal and firmware / Pedał i firmware"
+      placeholder: "Ampero Mini, 2.2"
+  - type: checkboxes
+    id: own
+    attributes:
+      label: "License / Licencja"
+      options:
+        - label: "This is my own sound and it may be published under MIT / To moje brzmienie i może być opublikowane na licencji MIT"
+          required: true
