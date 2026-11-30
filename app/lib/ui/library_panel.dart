@@ -108,7 +108,7 @@ class _RecipeTile extends StatelessWidget {
             ),
             if (app.userRecipeIds.contains(r.id))
               Padding(
-                padding: const EdgeInsets.only(left: Space.s),
+                padding: const EdgeInsetsDirectional.only(start: Space.s),
                 child: Text(tr.yours,
                     style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.accent)),
               ),
@@ -116,7 +116,7 @@ class _RecipeTile extends StatelessWidget {
               Tooltip(
                 message: tr.hasCaptures,
                 child: const Padding(
-                  padding: EdgeInsets.only(left: Space.s),
+                  padding: EdgeInsetsDirectional.only(start: Space.s),
                   child: Text('NAM', style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.assistant)),
                 ),
               ),

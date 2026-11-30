@@ -86,7 +86,7 @@ class BlockCell extends StatelessWidget {
                 ),
               ),
               Padding(
-                padding: const EdgeInsets.fromLTRB(Space.m, Space.s, Space.s, 0),
+                padding: const EdgeInsetsDirectional.fromSTEB(Space.m, Space.s, Space.s, 0),
                 child: Row(children: [
                   Text(module,
                       style: TextStyle(

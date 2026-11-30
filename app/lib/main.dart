@@ -5,6 +5,7 @@ import 'dart:convert';
 import 'package:ampero_core/ampero_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'l10n.dart';
 import 'state/app_controller.dart';
@@ -57,6 +58,11 @@ class AmperoApp extends StatelessWidget {
           title: 'Alternative Ampero',
           debugShowCheckedModeBanner: false,
           theme: _theme,
+          // the UI language also sets the text direction (Arabic, Hebrew, Persian, Urdu: right to left)
+          // and the language of Flutter's own texts (tooltips, text fields)
+          locale: Locale(tr.code),
+          supportedLocales: [for (final code in appLanguages.keys) Locale(code)],
+          localizationsDelegates: GlobalMaterialLocalizations.delegates,
           // a language change rebuilds everything, const widgets included
           home: KeyedSubtree(
             key: ValueKey(tr.code),

@@ -228,7 +228,7 @@ class _Tempo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.only(left: Space.m, right: 4),
+        padding: const EdgeInsetsDirectional.only(start: Space.m, end: 4),
         height: 32,
         decoration: const ShapeDecoration(
           color: Palette.surface,
@@ -342,7 +342,7 @@ class _PresetList extends StatelessWidget {
                         ),
                         Expanded(
                           child: Align(
-                            alignment: Alignment.centerLeft,
+                            alignment: AlignmentDirectional.centerStart,
                             child: PresetName(name,
                                 badgeSize: 16,
                                 style: TextStyle(color: name == 'Empty' ? Palette.textFaint : Palette.text)),

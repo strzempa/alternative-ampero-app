@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:alternative_ampero_app/l10n.dart';
+import 'package:alternative_ampero_app/l10n_more.dart';
 import 'package:alternative_ampero_app/main.dart';
 import 'package:alternative_ampero_app/state/app_controller.dart';
 import 'package:alternative_ampero_app/state/catalog_source.dart';
@@ -9,6 +10,7 @@ import 'package:alternative_ampero_app/ui/chain_view.dart';
 import 'package:alternative_ampero_app/ui/knob.dart';
 import 'package:ampero_core/ampero_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // The fixture catalog and the library come from the repository, read with dart:io.
@@ -235,6 +237,26 @@ void main() {
       }
       setLanguage('en');
     });
+
+    test('32 languages, the right-to-left ones among them', () {
+      expect(appLanguages.length, 32);
+      expect(appLanguages.keys, containsAll(rtlLanguages));
+    });
+  });
+
+  testWidgets('Arabic lays the app out right to left', (tester) async {
+    late TextDirection direction;
+    await tester.pumpWidget(MaterialApp(
+      locale: const Locale('ar'),
+      supportedLocales: [for (final code in appLanguages.keys) Locale(code)],
+      localizationsDelegates: GlobalMaterialLocalizations.delegates,
+      home: Builder(builder: (context) {
+        direction = Directionality.of(context);
+        return const SizedBox();
+      }),
+    ));
+    await tester.pumpAndSettle();
+    expect(direction, TextDirection.rtl);
   });
 
   testWidgets('connect screen, demo, select a block, turn a knob', (tester) async {

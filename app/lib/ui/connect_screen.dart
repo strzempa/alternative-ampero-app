@@ -128,9 +128,9 @@ class _ConnectScreenState extends State<ConnectScreen> {
           ),
         ),
       ),
-      Positioned(
+      PositionedDirectional(
         top: Space.m,
-        right: Space.m,
+        end: Space.m,
         child: IconButton(
           tooltip: tr.menuSettings,
           icon: const Icon(Icons.settings_outlined, color: Palette.textDim),

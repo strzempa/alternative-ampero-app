@@ -144,7 +144,7 @@ Very welcome, in English or Polish:
   Describe the real rig with sources, map it to Ampero blocks, never copy someone else's preset file.
 - **Tune a draft recipe** on a real pedal and send the values.
 - **Test the Windows build** with your pedal and fill in the [Windows test report](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
-- **Translations**: fix or improve a language in [app/lib/l10n_more.dart](app/lib/l10n_more.dart).
+- **Translations**: the app speaks 32 languages (Arabic, Hebrew, Persian and Urdu right to left), mostly machine-assisted; fix or improve a language in [app/lib/l10n_more.dart](app/lib/l10n_more.dart).
 - **Code**: Linux MIDI helper, module reordering in the app, pedal-side changes.
 
 ## Credits

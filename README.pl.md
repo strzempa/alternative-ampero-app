@@ -144,7 +144,7 @@ Bardzo mile widziana, po polsku albo po angielsku:
   Opisz prawdziwy sprzęt ze źródłami, przełóż go na bloki Ampero, nie kopiuj cudzych plików presetów.
 - **Dostrój przepis** na prawdziwym pedale i podeślij wartości.
 - **Przetestuj wersję na Windows** z pedałem i wypełnij [raport z testu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
-- **Tłumaczenia**: popraw albo ulepsz język w [app/lib/l10n_more.dart](app/lib/l10n_more.dart).
+- **Tłumaczenia**: aplikacja mówi w 32 językach (arabski, hebrajski, perski i urdu od prawej do lewej), głównie z pomocą maszyny; popraw albo ulepsz język w [app/lib/l10n_more.dart](app/lib/l10n_more.dart).
 - **Kod**: pomocnik MIDI dla Linuksa, przestawianie modułów w aplikacji, zmiany z pedału.
 
 ## Podziękowania

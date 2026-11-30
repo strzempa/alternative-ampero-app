@@ -12,8 +12,12 @@
 - **Ready-to-use macOS app** in every release (`AlternativeAmpero-macOS.zip`, universal, MIDI helper
   inside, ad-hoc signed), built by GitHub Actions.
 - Windows paths for settings (%APPDATA%) and for finding Ampero Editor's catalog.
-- **English is the default UI language**; 10 more languages besides Polish: Chinese, Spanish, German,
-  French, Portuguese, Italian, Russian, Japanese, Korean, Turkish (Settings > Language).
+- **English is the default UI language**; 30 more languages besides Polish (Settings > Language):
+  Chinese, Spanish, German, French, Portuguese, Italian, Russian, Japanese, Korean, Turkish, Arabic,
+  Hebrew, Persian, Urdu, Hindi, Bengali, Indonesian, Vietnamese, Thai, Ukrainian, Dutch, Swedish, Czech,
+  Greek, Romanian, Hungarian, Danish, Norwegian, Finnish, Malay.
+- **Right-to-left layout** for Arabic, Hebrew, Persian and Urdu. The translations are machine-assisted:
+  corrections from native speakers are very welcome.
 - Presets from other players are welcome: README notes and a preset issue template.
 
 **Polski**
@@ -26,8 +30,12 @@
 - **Gotowa aplikacja na macOS** w każdym wydaniu (`AlternativeAmpero-macOS.zip`, Apple Silicon i Intel,
   pomocnik MIDI w środku, podpis ad-hoc), budowana przez GitHub Actions.
 - Ścieżki Windows dla ustawień (%APPDATA%) i szukania katalogu z Ampero Editor.
-- **Angielski jest domyślnym językiem interfejsu**; poza polskim 10 kolejnych: chiński, hiszpański,
-  niemiecki, francuski, portugalski, włoski, rosyjski, japoński, koreański, turecki (Ustawienia > Język).
+- **Angielski jest domyślnym językiem interfejsu**; poza polskim 30 kolejnych (Ustawienia > Język):
+  chiński, hiszpański, niemiecki, francuski, portugalski, włoski, rosyjski, japoński, koreański, turecki,
+  arabski, hebrajski, perski, urdu, hindi, bengalski, indonezyjski, wietnamski, tajski, ukraiński,
+  niderlandzki, szwedzki, czeski, grecki, rumuński, węgierski, duński, norweski, fiński, malajski.
+- **Układ od prawej do lewej** dla arabskiego, hebrajskiego, perskiego i urdu. Tłumaczenia powstały
+  z pomocą maszyny: poprawki od native speakerów bardzo mile widziane.
 - Presety od innych grających mile widziane: informacja w README i szablon zgłoszenia.
 
 ## 1.0.0 — 2026-11-29
