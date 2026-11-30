@@ -69,7 +69,7 @@ void main() {
       await Future<void>.delayed(Duration.zero);
       expect(app.preset!.name, r.presetName);
       expect(app.preset!.blocks['AMP']!.algorithm, 'Sound Clone 6');
-      expect(messages.single, contains('Niezmierzone'));
+      expect(messages.single, contains('Unmeasured')); // English is the default language
     });
 
     test('a missing catalog is reported, not thrown', () async {

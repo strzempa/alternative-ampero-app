@@ -124,16 +124,28 @@ class PillSwitch extends StatelessWidget {
                 mainAxisAlignment: value ? MainAxisAlignment.end : MainAxisAlignment.start,
                 children: value
                     ? [
-                        Text(labelOn ?? tr.on,
-                            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.accent)),
+                        // long words (УВІМК, EIN, ...) shrink instead of overflowing the pill
+                        Flexible(
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(labelOn ?? tr.on,
+                                style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.accent)),
+                          ),
+                        ),
                         const SizedBox(width: 6),
                         const Led(on: true),
                       ]
                     : [
                         const Led(on: false),
                         const SizedBox(width: 6),
-                        Text(labelOff ?? tr.off,
-                            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.textDim)),
+                        // long words (УВІМК, EIN, ...) shrink instead of overflowing the pill
+                        Flexible(
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text(labelOff ?? tr.off,
+                                style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.textDim)),
+                          ),
+                        ),
                       ],
               ),
             ),
