@@ -18,7 +18,7 @@ const screenshotLanguages = ['en', 'pl', 'de', 'ja', 'zh', 'ar', 'he', 'hi', 'uk
 const screenshotSize = Size(1280, 800);
 
 /// The preset shown in the editor (falls back to the first slot).
-const _shownPreset = 'G Gilmour DSOTM';
+const _shownPreset = 'Gilmour DSOTM';
 
 Future<void> makeScreenshots(AppController app, String dir) async {
   final boundary = GlobalKey();
@@ -57,7 +57,11 @@ Future<void> makeScreenshots(AppController app, String dir) async {
   await shot('en-connect');
 
   await app.startDemo(fresh: true);
-  final slot = app.presetNames.indexOf(_shownPreset);
+  // the slot names arrive a moment after the demo starts
+  for (var i = 0; i < 20 && app.presetNames.isEmpty; i++) {
+    await Future<void>.delayed(const Duration(milliseconds: 100));
+  }
+  final slot = app.presetNames.indexWhere((n) => n.contains(_shownPreset));
   await app.openSlot(slot < 0 ? 0 : slot);
   app.selectModule('AMP');
 

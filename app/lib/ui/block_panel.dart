@@ -59,7 +59,10 @@ class BlockPanel extends StatelessWidget {
         ]),
         if (alg.description != null && alg.description!.isNotEmpty) ...[
           const SizedBox(height: Space.m),
-          Text(alg.description!, style: const TextStyle(color: Palette.textDim, fontSize: 12.5, height: 1.4)),
+          Text(alg.description!,
+              // the catalog's descriptions are English: keep them left to right in RTL languages too
+              textDirection: TextDirection.ltr,
+              style: const TextStyle(color: Palette.textDim, fontSize: 12.5, height: 1.4)),
         ],
         const SizedBox(height: Space.l),
         Opacity(
