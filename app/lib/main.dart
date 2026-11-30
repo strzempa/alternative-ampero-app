@@ -8,6 +8,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'l10n.dart';
+import 'screenshots.dart';
 import 'state/app_controller.dart';
 import 'state/paths.dart';
 import 'state/settings.dart';
@@ -17,6 +18,7 @@ import 'ui/editor_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  if (_screenshotsDir.isNotEmpty) return _screenshots();
   final app = AppController(
     library: await loadBundledLibrary(rootBundle),
     compensation: await loadBundledCompensation(rootBundle),
@@ -27,6 +29,17 @@ Future<void> main() async {
   )..loadUserRecipes();
   runApp(AmperoApp(app: app));
   await app.loadCatalog();
+}
+
+/// --dart-define=SCREENSHOTS=<folder>: make the README screenshots and quit (see screenshots.dart).
+const _screenshotsDir = String.fromEnvironment('SCREENSHOTS');
+
+Future<void> _screenshots() async {
+  final app = AppController(
+    library: await loadBundledLibrary(rootBundle),
+    compensation: await loadBundledCompensation(rootBundle),
+  );
+  await makeScreenshots(app, _screenshotsDir);
 }
 
 /// Recipes copied into assets/library/recipes by tool/sync_library.sh.
@@ -48,8 +61,11 @@ Future<CompensationTable> loadBundledCompensation(AssetBundle bundle) async {
 final _theme = buildTheme();
 
 class AmperoApp extends StatelessWidget {
-  const AmperoApp({super.key, required this.app});
+  const AmperoApp({super.key, required this.app, this.frameSize});
   final AppController app;
+
+  /// Lays the app out as if the window had this size (screenshots); null = the real window.
+  final Size? frameSize;
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
@@ -63,6 +79,10 @@ class AmperoApp extends StatelessWidget {
           locale: Locale(tr.code),
           supportedLocales: [for (final code in appLanguages.keys) Locale(code)],
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
+          builder: frameSize == null
+              ? null
+              : (context, child) =>
+                  MediaQuery(data: MediaQuery.of(context).copyWith(size: frameSize), child: child!),
           // a language change rebuilds everything, const widgets included
           home: KeyedSubtree(
             key: ValueKey(tr.code),

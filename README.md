@@ -6,7 +6,7 @@ A free, open-source alternative editor for the **Hotone Ampero Mini** (MP-50), b
 **MCP server**, so an AI assistant (Claude, Copilot, …) can read and edit your tone live on the pedal,
 together with a **library of 43 ready-made presets** inspired by famous guitarists and bassists.
 
-![Alternative Ampero connected to an Ampero Mini](docs/screenshots/editor-pedal.png)
+![Alternative Ampero: the editor with a preset open](docs/screenshots/en-editor.png)
 
 > **A hobby project.** I build it in my free time, for fun and for my own playing. There is no
 > company behind it, no support promise and no schedule. **Collaboration is very welcome**: issues,
@@ -24,6 +24,34 @@ together with a **library of 43 ready-made presets** inspired by famous guitaris
 > machine and **nobody has tried it with a pedal yet**. I'm counting on the community: if you try it,
 > please [report how it went](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml),
 > even if it fails. Thank you!
+
+
+## Screenshots
+
+The tone library, the connect screen and the editor in a few of its 32 languages (Arabic and Hebrew run right to left). The app makes these itself: `flutter run -d macos --dart-define=SCREENSHOTS=$PWD/../docs/screenshots` in `app/`.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/en-library.png" width="420" alt="Tone library"></td>
+    <td><img src="docs/screenshots/en-connect.png" width="420" alt="Connect screen"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/pl-editor.png" width="420" alt="Polish"></td>
+    <td><img src="docs/screenshots/de-editor.png" width="420" alt="German"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/ja-editor.png" width="420" alt="Japanese"></td>
+    <td><img src="docs/screenshots/zh-editor.png" width="420" alt="Chinese"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/ar-editor.png" width="420" alt="Arabic (right to left)"></td>
+    <td><img src="docs/screenshots/he-editor.png" width="420" alt="Hebrew (right to left)"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/hi-editor.png" width="420" alt="Hindi"></td>
+    <td><img src="docs/screenshots/uk-editor.png" width="420" alt="Ukrainian"></td>
+  </tr>
+</table>
 
 ## What works (v1.0)
 

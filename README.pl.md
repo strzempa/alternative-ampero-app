@@ -6,7 +6,7 @@ Darmowy, otwartoźródłowy alternatywny edytor do **Hotone Ampero Mini** (MP-50
 **serwera MCP**: asystent AI (Claude, Copilot, …) może czytać i zmieniać brzmienie na żywo na pedale.
 Do tego **biblioteka 43 gotowych presetów** inspirowanych znanymi gitarzystami i basistami.
 
-![Alternative Ampero połączony z Ampero Mini](docs/screenshots/editor-pedal.png)
+![Alternative Ampero: edytor z otwartym presetem](docs/screenshots/en-editor.png)
 
 > **Projekt hobbystyczny.** Robię go w wolnym czasie, dla frajdy i do własnego grania. Nie stoi za nim
 > żadna firma, nie obiecuję wsparcia ani terminów. **Chętnie nawiążę współpracę**: zgłoszenia, pomysły,
@@ -24,6 +24,34 @@ Do tego **biblioteka 43 gotowych presetów** inspirowanych znanymi gitarzystami 
 > z Windows i **nikt jej jeszcze nie sprawdził z pedałem**. Liczę na społeczność: jeśli spróbujesz,
 > [daj znać, jak poszło](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml),
 > nawet jeśli nie zadziała. Dziękuję!
+
+
+## Zrzuty ekranu
+
+Biblioteka brzmień, ekran połączenia i edytor w kilku z 32 języków (arabski i hebrajski od prawej do lewej). Aplikacja robi je sama: `flutter run -d macos --dart-define=SCREENSHOTS=$PWD/../docs/screenshots` w `app/`.
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/en-library.png" width="420" alt="Biblioteka brzmień"></td>
+    <td><img src="docs/screenshots/en-connect.png" width="420" alt="Ekran połączenia"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/pl-editor.png" width="420" alt="Polski"></td>
+    <td><img src="docs/screenshots/de-editor.png" width="420" alt="Niemiecki"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/ja-editor.png" width="420" alt="Japoński"></td>
+    <td><img src="docs/screenshots/zh-editor.png" width="420" alt="Chiński"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/ar-editor.png" width="420" alt="Arabski (od prawej do lewej)"></td>
+    <td><img src="docs/screenshots/he-editor.png" width="420" alt="Hebrajski (od prawej do lewej)"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/hi-editor.png" width="420" alt="Hindi"></td>
+    <td><img src="docs/screenshots/uk-editor.png" width="420" alt="Ukraiński"></td>
+  </tr>
+</table>
 
 ## Co działa (v1.0)
 
