@@ -156,6 +156,8 @@ abstract class L {
 
   // settings
   String get language;
+  String get theme;
+  String themeInspired(String name);
   String get mcpPort;
   String get mcpAutoStart;
   String get helperPath;
@@ -432,6 +434,10 @@ class LPl extends L {
 
   @override
   String get language => 'Język';
+  @override
+  String get theme => 'Wygląd';
+  @override
+  String themeInspired(String name) => 'w duchu $name';
   @override
   String get mcpPort => 'Port MCP';
   @override
@@ -720,6 +726,10 @@ class LEn extends L {
 
   @override
   String get language => 'Language';
+  @override
+  String get theme => 'Theme';
+  @override
+  String themeInspired(String name) => 'in the spirit of $name';
   @override
   String get mcpPort => 'MCP port';
   @override

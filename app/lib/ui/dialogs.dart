@@ -62,20 +62,20 @@ Future<void> showSaveCodeDialog(BuildContext context, AppController app) {
           }
           return AlertDialog(
             title: Row(children: [
-              const Led(on: true, color: Palette.assistant),
+              Led(on: true, color: Palette.assistant),
               const SizedBox(width: Space.m),
               Expanded(child: Text(tr.saveCodeTitle(app.mcp.pendingPreset ?? ''))),
             ]),
             content: Column(mainAxisSize: MainAxisSize.min, children: [
-              Text(tr.saveCodeBody, style: const TextStyle(color: Palette.textDim)),
+              Text(tr.saveCodeBody, style: TextStyle(color: Palette.textDim)),
               const SizedBox(height: Space.l),
               SelectableText(code ?? '----',
-                  style: const TextStyle(
+                  style: TextStyle(
                       fontSize: 44,
                       fontWeight: FontWeight.w800,
                       letterSpacing: 10,
                       color: Palette.assistant,
-                      shadows: [Shadow(color: Color(0x884FD1C5), blurRadius: 18)])),
+                      shadows: [if (Palette.glow) Shadow(color: Palette.assistant.withAlpha(0x88), blurRadius: 18)])),
             ]),
             actions: [
               PillButton(label: tr.dontSave, style: PillStyle.ghost, onPressed: app.mcp.clearPending),
@@ -95,16 +95,16 @@ Future<void> showMcpDialog(BuildContext context, AppController app) => showDialo
           content: SizedBox(
             width: 520,
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(tr.mcpBody, style: const TextStyle(color: Palette.textDim, height: 1.4)),
+              Text(tr.mcpBody, style: TextStyle(color: Palette.textDim, height: 1.4)),
               const SizedBox(height: Space.l),
               Row(children: [
                 PillSwitch(value: app.mcp.running, onChanged: app.setMcp),
                 const SizedBox(width: Space.m),
-                Expanded(child: Text(app.mcp.running ? app.mcp.url : tr.mcpOff, style: const TextStyle(color: Palette.textDim))),
+                Expanded(child: Text(app.mcp.running ? app.mcp.url : tr.mcpOff, style: TextStyle(color: Palette.textDim))),
               ]),
               if (app.mcp.error != null) ...[
                 const SizedBox(height: Space.s),
-                Text(app.mcp.error!, style: const TextStyle(color: Palette.warn)),
+                Text(app.mcp.error!, style: TextStyle(color: Palette.warn)),
               ],
               const SizedBox(height: Space.l),
               SectionLabel(tr.mcpConfigLabel),
@@ -192,12 +192,12 @@ class _AlgorithmPickerState extends State<_AlgorithmPicker> {
                 final selected = a.name == widget.current;
                 return ListTile(
                   dense: true,
-                  shape: const StadiumBorder(),
+                  shape: pillShape(),
                   selected: selected,
                   selectedTileColor: color.withAlpha(30),
                   leading: Led(on: selected, color: color, size: 8),
                   title: Text(a.name, style: const TextStyle(fontWeight: FontWeight.w600)),
-                  subtitle: a.basedOn == null ? null : Text(a.basedOn!, style: const TextStyle(color: Palette.textDim)),
+                  subtitle: a.basedOn == null ? null : Text(a.basedOn!, style: TextStyle(color: Palette.textDim)),
                   onTap: () => Navigator.pop(context, a.name),
                 );
               },
@@ -233,7 +233,7 @@ Future<void> showRecipeDialog(BuildContext context, AppController app, Recipe r)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 4),
                   child: Text.rich(TextSpan(children: [
-                    TextSpan(text: '${e.key}: ', style: const TextStyle(color: Palette.textDim)),
+                    TextSpan(text: '${e.key}: ', style: TextStyle(color: Palette.textDim)),
                     TextSpan(text: rigText(e.value)),
                   ])),
                 ),
@@ -241,7 +241,7 @@ Future<void> showRecipeDialog(BuildContext context, AppController app, Recipe r)
             ],
             SectionLabel(tr.confidence),
             const SizedBox(height: Space.s),
-            Text(r.confidence, style: const TextStyle(color: Palette.textDim, height: 1.4)),
+            Text(r.confidence, style: TextStyle(color: Palette.textDim, height: 1.4)),
             if (captures.isNotEmpty) ...[
               const SizedBox(height: Space.l),
               SectionLabel(tr.namVariant),
@@ -251,7 +251,7 @@ Future<void> showRecipeDialog(BuildContext context, AppController app, Recipe r)
                   padding: const EdgeInsets.only(bottom: 4),
                   child: Text('${cp['module']} / ${cp['algorithm']}: ${cp['title']}', style: const TextStyle(fontSize: 13)),
                 ),
-              Text(tr.namFilesNote, style: const TextStyle(color: Palette.textFaint, fontSize: 12)),
+              Text(tr.namFilesNote, style: TextStyle(color: Palette.textFaint, fontSize: 12)),
             ],
             const SizedBox(height: Space.l),
             SectionLabel(tr.sources),
@@ -260,7 +260,7 @@ Future<void> showRecipeDialog(BuildContext context, AppController app, Recipe r)
               Padding(
                 padding: const EdgeInsets.only(bottom: 6),
                 child: SelectableText('${s['title']}\n${s['url']}',
-                    style: const TextStyle(fontSize: 12.5, color: Palette.textDim, height: 1.35)),
+                    style: TextStyle(fontSize: 12.5, color: Palette.textDim, height: 1.35)),
               ),
           ]),
         ),

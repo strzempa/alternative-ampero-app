@@ -53,6 +53,27 @@ Biblioteka brzmień, ekran połączenia i edytor w kilku z 32 języków (arabski
   </tr>
 </table>
 
+### Motywy
+
+Ustawienia > Wygląd zmienia cały wygląd edytora:
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/en-editor.png" width="420" alt="Valve Glow (domyślny)"><br><sub>Valve Glow (domyślny)</sub></td>
+    <td><img src="docs/screenshots/theme-quad.png" width="420" alt="Quad Night, w duchu Neural DSP Quad Cortex"><br><sub>Quad Night, w duchu Neural DSP Quad Cortex</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/theme-helix.png" width="420" alt="Signal Red, w duchu Line 6 Helix"><br><sub>Signal Red, w duchu Line 6 Helix</sub></td>
+    <td><img src="docs/screenshots/theme-darkglass.png" width="420" alt="Monolith, w duchu Darkglass"><br><sub>Monolith, w duchu Darkglass</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/theme-axe.png" width="420" alt="Deep Blue, w duchu Fractal Audio Axe-Fx"><br><sub>Deep Blue, w duchu Fractal Audio Axe-Fx</sub></td>
+    <td><img src="docs/screenshots/theme-light.png" width="420" alt="Studio Light"><br><sub>Studio Light</sub></td>
+  </tr>
+</table>
+
+Motywy zapożyczają nastrój od znanych modelerów (kolory, kształt rogów, poświatę), nie ich logotypy ani układy. Quad Cortex, Helix, Darkglass i Axe-Fx to znaki towarowe ich właścicieli; projekt nie jest z nimi powiązany.
+
 ## Co działa (v1.0)
 
 | Część | Stan |

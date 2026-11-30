@@ -31,7 +31,7 @@ class _LibraryPanelState extends State<LibraryPanel> {
           child: Row(children: [
             SectionLabel(tr.libraryTitle),
             const Spacer(),
-            Text('${found.length}', style: const TextStyle(color: Palette.textFaint, fontSize: 12)),
+            Text('${found.length}', style: TextStyle(color: Palette.textFaint, fontSize: 12)),
           ]),
         ),
         Padding(
@@ -103,26 +103,26 @@ class _RecipeTile extends StatelessWidget {
                 Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
                 const SizedBox(height: 2),
                 Text('${r.band != null && r.band != title ? '${r.band} · ' : ''}${r.era ?? ''}',
-                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(color: Palette.textDim, fontSize: 12)),
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: Palette.textDim, fontSize: 12)),
               ]),
             ),
             if (app.userRecipeIds.contains(r.id))
               Padding(
                 padding: const EdgeInsetsDirectional.only(start: Space.s),
                 child: Text(tr.yours,
-                    style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.accent)),
+                    style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.accent)),
               ),
             if (hasCaptures)
               Tooltip(
                 message: tr.hasCaptures,
-                child: const Padding(
+                child: Padding(
                   padding: EdgeInsetsDirectional.only(start: Space.s),
                   child: Text('NAM', style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.assistant)),
                 ),
               ),
             IconButton(
               tooltip: tr.loadIntoOpen,
-              icon: const Icon(Icons.download_rounded, size: 20, color: Palette.accent),
+              icon: Icon(Icons.download_rounded, size: 20, color: Palette.accent),
               onPressed: () => app.applyRecipe(r),
             ),
           ]),

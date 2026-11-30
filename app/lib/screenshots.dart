@@ -10,8 +10,10 @@ import 'package:flutter/rendering.dart';
 
 import 'main.dart';
 import 'state/app_controller.dart';
+import 'theme.dart';
 
-/// Languages that get an editor screenshot (English also gets the connect screen and the library).
+/// Languages that get an editor screenshot (English also gets the connect screen, the library and
+/// the editor in every other theme).
 const screenshotLanguages = ['en', 'pl', 'de', 'ja', 'zh', 'ar', 'he', 'hi', 'uk'];
 
 /// Logical size of every screenshot; saved at 2x.
@@ -71,6 +73,11 @@ Future<void> makeScreenshots(AppController app, String dir) async {
   }
 
   await app.updateSettings((s) => s.language = 'en');
+  for (final t in uiThemes.skip(1)) {
+    await app.updateSettings((s) => s.theme = t.id);
+    await shot('theme-${t.id}');
+  }
+  await app.updateSettings((s) => s.theme = uiThemes.first.id);
   app.toggleLibrary();
   await shot('en-library');
   exit(0);

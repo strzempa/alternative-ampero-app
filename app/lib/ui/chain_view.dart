@@ -74,7 +74,7 @@ class BlockCell extends StatelessWidget {
               color: on ? Palette.surfaceHigh : Palette.background,
               borderRadius: BorderRadius.circular(Sizes.radius),
               border: Border.all(color: selected ? Palette.accent : Palette.line, width: selected ? 2 : 1),
-              boxShadow: selected ? [BoxShadow(color: Palette.accent.withAlpha(60), blurRadius: 16)] : null,
+              boxShadow: selected && Palette.glow ? [BoxShadow(color: Palette.accent.withAlpha(60), blurRadius: 16)] : null,
             ),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               Container(
@@ -153,6 +153,6 @@ class _Jack extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 4),
-        Text(label, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.textDim, letterSpacing: 1)),
+        Text(label, style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: Palette.textDim, letterSpacing: 1)),
       ]);
 }

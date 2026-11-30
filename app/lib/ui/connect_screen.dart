@@ -52,10 +52,10 @@ class _ConnectScreenState extends State<ConnectScreen> {
                   const SizedBox(height: Space.s),
                   Text(tr.pedalUsb, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
                   const SizedBox(height: Space.xs),
-                  Text(tr.pedalReady, style: const TextStyle(color: Palette.textDim, height: 1.4)),
+                  Text(tr.pedalReady, style: TextStyle(color: Palette.textDim, height: 1.4)),
                   if (app.pedalError != null) ...[
                     const SizedBox(height: Space.s),
-                    Text(app.pedalError!, style: const TextStyle(color: Palette.warn, height: 1.4)),
+                    Text(app.pedalError!, style: TextStyle(color: Palette.warn, height: 1.4)),
                   ],
                   const SizedBox(height: Space.l),
                   Wrap(spacing: Space.m, runSpacing: Space.m, children: [
@@ -92,17 +92,17 @@ class _ConnectScreenState extends State<ConnectScreen> {
                     ])
                   else if (ready)
                     Row(children: [
-                      const Led(on: true, color: Palette.assistant),
+                      Led(on: true, color: Palette.assistant),
                       const SizedBox(width: Space.m),
                       Expanded(
                         child: Text(tr.catalogInfo(app.catalog!.algorithms.length, app.catalogOrigin ?? ''),
-                            style: const TextStyle(color: Palette.textDim)),
+                            style: TextStyle(color: Palette.textDim)),
                       ),
                     ])
                   else ...[
-                    Text(app.catalogError ?? tr.noCatalog, style: const TextStyle(color: Palette.warn)),
+                    Text(app.catalogError ?? tr.noCatalog, style: TextStyle(color: Palette.warn)),
                     const SizedBox(height: Space.m),
-                    Text(tr.catalogHelp, style: const TextStyle(color: Palette.textDim, height: 1.4)),
+                    Text(tr.catalogHelp, style: TextStyle(color: Palette.textDim, height: 1.4)),
                     const SizedBox(height: Space.m),
                     Row(children: [
                       Expanded(
@@ -123,7 +123,7 @@ class _ConnectScreenState extends State<ConnectScreen> {
               ),
               const SizedBox(height: Space.l),
               Text(tr.libraryFooter(app.library.recipes.length),
-                  textAlign: TextAlign.center, style: const TextStyle(color: Palette.textFaint, fontSize: 12)),
+                  textAlign: TextAlign.center, style: TextStyle(color: Palette.textFaint, fontSize: 12)),
             ]),
           ),
         ),
@@ -133,7 +133,7 @@ class _ConnectScreenState extends State<ConnectScreen> {
         end: Space.m,
         child: IconButton(
           tooltip: tr.menuSettings,
-          icon: const Icon(Icons.settings_outlined, color: Palette.textDim),
+          icon: Icon(Icons.settings_outlined, color: Palette.textDim),
           onPressed: () => showSettingsDialog(context, app),
         ),
       ),
@@ -151,14 +151,18 @@ class _Brand extends StatelessWidget {
           height: 64,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            gradient: const RadialGradient(colors: [Color(0xFFFFD08A), Palette.accent, Color(0xFF7A4A10)], stops: [0, 0.45, 1]),
-            boxShadow: [BoxShadow(color: Palette.accent.withAlpha(110), blurRadius: 32, spreadRadius: 2)],
+            gradient: RadialGradient(colors: [
+              Color.lerp(Palette.accent, Colors.white, 0.45)!,
+              Palette.accent,
+              Color.lerp(Palette.accent, Colors.black, 0.55)!,
+            ], stops: const [0, 0.45, 1]),
+            boxShadow: Palette.glow ? [BoxShadow(color: Palette.accent.withAlpha(110), blurRadius: 32, spreadRadius: 2)] : null,
           ),
-          child: const Icon(Icons.graphic_eq_rounded, color: Palette.onAccent, size: 32),
+          child: Icon(Icons.graphic_eq_rounded, color: Palette.onAccent, size: 32),
         ),
         const SizedBox(height: Space.l),
         const Text('Alternative Ampero App', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w700, letterSpacing: -0.4)),
         const SizedBox(height: Space.xs),
-        Text(tr.appSubtitle, style: const TextStyle(color: Palette.textDim)),
+        Text(tr.appSubtitle, style: TextStyle(color: Palette.textDim)),
       ]);
 }

@@ -8,6 +8,7 @@ import 'package:ampero_core/ampero_core.dart';
 import 'package:flutter/foundation.dart';
 
 import '../l10n.dart';
+import '../theme.dart';
 import 'catalog_source.dart';
 import 'mcp_host.dart';
 import 'paths.dart';
@@ -30,6 +31,7 @@ class AppController extends ChangeNotifier {
         mcp = mcp ?? McpHost(),
         settings = settings ?? AppSettings() {
     setLanguage(this.settings.language);
+    setUiTheme(this.settings.theme);
     this.mcp.port = this.settings.mcpPort;
   }
 
@@ -559,6 +561,7 @@ class AppController extends ChangeNotifier {
     change(settings);
     if (settingsFile != null) settings.save(settingsFile);
     setLanguage(settings.language);
+    setUiTheme(settings.theme);
     if (mcp.running && settings.mcpPort != oldPort) await setMcp(true);
     notifyListeners();
   }

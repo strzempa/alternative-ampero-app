@@ -3,13 +3,17 @@ import 'dart:convert';
 import 'dart:io';
 
 import '../l10n.dart';
+import '../theme.dart';
 
 import 'paths.dart';
 
 class AppSettings {
-  AppSettings({this.language = 'en', this.mcpPort = 8737, this.mcpAutoStart = false, this.helperPath});
+  AppSettings({this.language = 'en', this.theme = 'valve', this.mcpPort = 8737, this.mcpAutoStart = false, this.helperPath});
 
   String language;
+
+  /// A [UiTheme] id.
+  String theme;
   int mcpPort;
   bool mcpAutoStart;
 
@@ -18,6 +22,7 @@ class AppSettings {
 
   factory AppSettings.fromJson(Map<String, dynamic> j) => AppSettings(
         language: appLanguages.containsKey(j['language']) ? j['language'] as String : 'en',
+        theme: isUiTheme(j['theme'] as String?) ? j['theme'] as String : 'valve',
         mcpPort: (j['mcp_port'] as num?)?.toInt() ?? 8737,
         mcpAutoStart: j['mcp_auto_start'] as bool? ?? false,
         helperPath: (j['helper_path'] as String?)?.trim().isEmpty == true ? null : j['helper_path'] as String?,
@@ -25,6 +30,7 @@ class AppSettings {
 
   Map<String, dynamic> toJson() => {
         'language': language,
+        'theme': theme,
         'mcp_port': mcpPort,
         'mcp_auto_start': mcpAutoStart,
         if (helperPath != null) 'helper_path': helperPath,

@@ -53,6 +53,27 @@ The tone library, the connect screen and the editor in a few of its 32 languages
   </tr>
 </table>
 
+### Themes
+
+Settings > Theme switches the whole look of the editor:
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/en-editor.png" width="420" alt="Valve Glow (default)"><br><sub>Valve Glow (default)</sub></td>
+    <td><img src="docs/screenshots/theme-quad.png" width="420" alt="Quad Night, in the spirit of Neural DSP Quad Cortex"><br><sub>Quad Night, in the spirit of Neural DSP Quad Cortex</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/theme-helix.png" width="420" alt="Signal Red, in the spirit of Line 6 Helix"><br><sub>Signal Red, in the spirit of Line 6 Helix</sub></td>
+    <td><img src="docs/screenshots/theme-darkglass.png" width="420" alt="Monolith, in the spirit of Darkglass"><br><sub>Monolith, in the spirit of Darkglass</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/theme-axe.png" width="420" alt="Deep Blue, in the spirit of Fractal Audio Axe-Fx"><br><sub>Deep Blue, in the spirit of Fractal Audio Axe-Fx</sub></td>
+    <td><img src="docs/screenshots/theme-light.png" width="420" alt="Studio Light"><br><sub>Studio Light</sub></td>
+  </tr>
+</table>
+
+The themes borrow a mood from well-known modelers (colours, corner shapes, glow), not their logos or layouts. Quad Cortex, Helix, Darkglass and Axe-Fx are trademarks of their owners; this project is not affiliated with them.
+
 ## What works (v1.0)
 
 | Part | State |

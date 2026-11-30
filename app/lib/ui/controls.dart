@@ -33,7 +33,7 @@ class PillButton extends StatelessWidget {
       PillStyle.ghost => (Colors.transparent, Colors.transparent, Palette.textDim),
       PillStyle.warn => (Colors.transparent, Palette.warn, Palette.warn),
     };
-    final glow = enabled && style == PillStyle.primary
+    final glow = enabled && style == PillStyle.primary && Palette.glow
         ? [BoxShadow(color: Palette.accent.withAlpha(90), blurRadius: 14, spreadRadius: 0.5)]
         : const <BoxShadow>[];
     final child = AnimatedOpacity(
@@ -42,12 +42,12 @@ class PillButton extends StatelessWidget {
       child: DecoratedBox(
         decoration: ShapeDecoration(
           color: fill,
-          shape: StadiumBorder(side: BorderSide(color: border)),
+          shape: pillShape(side: BorderSide(color: border)),
           shadows: glow,
         ),
         child: Material(
           type: MaterialType.transparency,
-          shape: const StadiumBorder(),
+          shape: pillShape(),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: onPressed,
@@ -70,23 +70,28 @@ class PillButton extends StatelessWidget {
 
 /// A round LED; lit ones glow.
 class Led extends StatelessWidget {
-  const Led({super.key, required this.on, this.color = Palette.accent, this.size = 10});
+  const Led({super.key, required this.on, this.color, this.size = 10});
 
   final bool on;
-  final Color color;
+
+  /// null = the theme's accent.
+  final Color? color;
   final double size;
 
   @override
-  Widget build(BuildContext context) => AnimatedContainer(
+  Widget build(BuildContext context) {
+    final c = color ?? Palette.accent;
+    return AnimatedContainer(
         duration: const Duration(milliseconds: 150),
         width: size,
         height: size,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
-          color: on ? color : Palette.ledOff,
-          boxShadow: on ? [BoxShadow(color: color.withAlpha(150), blurRadius: size, spreadRadius: 1)] : null,
+          color: on ? c : Palette.ledOff,
+          boxShadow: on && Palette.glow ? [BoxShadow(color: c.withAlpha(150), blurRadius: size, spreadRadius: 1)] : null,
         ),
       );
+  }
 }
 
 /// On/off as a pill with a sliding LED.
@@ -113,14 +118,14 @@ class PillSwitch extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 6),
               decoration: ShapeDecoration(
                 color: value ? Palette.accent.withAlpha(36) : Palette.surface,
-                shape: StadiumBorder(side: BorderSide(color: value ? Palette.accent : Palette.line)),
+                shape: pillShape(side: BorderSide(color: value ? Palette.accent : Palette.line)),
               ),
               child: Row(
                 mainAxisAlignment: value ? MainAxisAlignment.end : MainAxisAlignment.start,
                 children: value
                     ? [
                         Text(labelOn ?? tr.on,
-                            style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.accent)),
+                            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.accent)),
                         const SizedBox(width: 6),
                         const Led(on: true),
                       ]
@@ -128,7 +133,7 @@ class PillSwitch extends StatelessWidget {
                         const Led(on: false),
                         const SizedBox(width: 6),
                         Text(labelOff ?? tr.off,
-                            style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.textDim)),
+                            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Palette.textDim)),
                       ],
               ),
             ),
@@ -164,7 +169,7 @@ class SectionLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Text(
         text.toUpperCase(),
-        style: const TextStyle(fontSize: 11, letterSpacing: 1.4, fontWeight: FontWeight.w700, color: Palette.textFaint),
+        style: TextStyle(fontSize: 11, letterSpacing: 1.4, fontWeight: FontWeight.w700, color: Palette.textFaint),
       );
 }
 

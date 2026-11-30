@@ -58,8 +58,6 @@ Future<CompensationTable> loadBundledCompensation(AssetBundle bundle) async {
   }
 }
 
-final _theme = buildTheme();
-
 class AmperoApp extends StatelessWidget {
   const AmperoApp({super.key, required this.app, this.frameSize});
   final AppController app;
@@ -73,7 +71,7 @@ class AmperoApp extends StatelessWidget {
         builder: (context, _) => MaterialApp(
           title: 'Alternative Ampero',
           debugShowCheckedModeBanner: false,
-          theme: _theme,
+          theme: buildTheme(),
           // the UI language also sets the text direction (Arabic, Hebrew, Persian, Urdu: right to left)
           // and the language of Flutter's own texts (tooltips, text fields)
           locale: Locale(tr.code),
@@ -83,9 +81,9 @@ class AmperoApp extends StatelessWidget {
               ? null
               : (context, child) =>
                   MediaQuery(data: MediaQuery.of(context).copyWith(size: frameSize), child: child!),
-          // a language change rebuilds everything, const widgets included
+          // a language or theme change rebuilds everything, const widgets included
           home: KeyedSubtree(
-            key: ValueKey(tr.code),
+            key: ValueKey('${tr.code}/${uiTheme.id}'),
             child: Scaffold(
               body: SafeArea(child: app.connected ? EditorScreen(app: app) : ConnectScreen(app: app)),
             ),

@@ -6,6 +6,8 @@ import 'package:alternative_ampero_app/l10n_more.dart';
 import 'package:alternative_ampero_app/main.dart';
 import 'package:alternative_ampero_app/state/app_controller.dart';
 import 'package:alternative_ampero_app/state/catalog_source.dart';
+import 'package:alternative_ampero_app/state/settings.dart';
+import 'package:alternative_ampero_app/theme.dart';
 import 'package:alternative_ampero_app/ui/chain_view.dart';
 import 'package:alternative_ampero_app/ui/knob.dart';
 import 'package:ampero_core/ampero_core.dart';
@@ -226,6 +228,24 @@ void main() {
       expect(tr.save, 'Save', reason: 'unknown codes fall back to English');
     });
 
+    test('theme setting restyles the app and survives a restart', () async {
+      final app = _controller();
+      expect(Palette.accent, valveGlow.accent);
+      await app.updateSettings((s) => s.theme = 'helix');
+      expect(Palette.accent, signalRed.accent);
+      expect(Sizes.radius, signalRed.radius);
+      expect(AppSettings.fromJson(app.settings.toJson()).theme, 'helix');
+      expect(AppSettings.fromJson({'theme': 'nope'}).theme, 'valve');
+      await app.updateSettings((s) => s.theme = 'valve');
+    });
+
+    test('every theme has a unique id and a colour for every module', () {
+      expect(uiThemes.map((t) => t.id).toSet().length, uiThemes.length);
+      for (final t in uiThemes) {
+        expect(t.modules.keys, containsAll(['FX1', 'FX2', 'AMP', 'NR', 'CAB', 'EQ', 'FX3', 'DLY', 'RVB']), reason: t.id);
+      }
+    });
+
     test('every language translates every text and keeps the placeholders', () {
       final english = const LEn();
       for (final code in appLanguages.keys) {
@@ -257,6 +277,28 @@ void main() {
     ));
     await tester.pumpAndSettle();
     expect(direction, TextDirection.rtl);
+  });
+
+  testWidgets('every theme draws the editor', (tester) async {
+    tester.view.physicalSize = const Size(1600, 1000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    final app = _controller();
+    await tester.runAsync(() async {
+      await app.loadCatalog(path: _catalog);
+      await app.startDemo();
+      await Future<void>.delayed(const Duration(milliseconds: 10));
+    });
+    await tester.pumpWidget(AmperoApp(app: app));
+    for (final t in uiThemes) {
+      await app.updateSettings((s) => s.theme = t.id);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull, reason: t.id);
+      expect(find.byType(BlockCell), findsWidgets, reason: t.id);
+      expect(Theme.of(tester.element(find.byType(BlockCell).first)).colorScheme.primary, t.accent, reason: t.id);
+    }
+    await app.updateSettings((s) => s.theme = 'valve');
   });
 
   testWidgets('connect screen, demo, select a block, turn a knob', (tester) async {

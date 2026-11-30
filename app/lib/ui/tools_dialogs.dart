@@ -30,13 +30,13 @@ Future<String?> _pickFile(BuildContext context, {required String title, required
           ConstrainedBox(
             constraints: const BoxConstraints(maxHeight: 280),
             child: files.isEmpty
-                ? Text(tr.noFiles, style: const TextStyle(color: Palette.textDim))
+                ? Text(tr.noFiles, style: TextStyle(color: Palette.textDim))
                 : ListView(shrinkWrap: true, children: [
                     for (final f in files)
                       ListTile(
                         dense: true,
-                        shape: const StadiumBorder(),
-                        leading: const Icon(Icons.description_outlined, size: 18, color: Palette.textDim),
+                        shape: pillShape(),
+                        leading: Icon(Icons.description_outlined, size: 18, color: Palette.textDim),
                         title: Text(f.uri.pathSegments.last),
                         onTap: () => Navigator.pop(c, f.path),
                       ),
@@ -82,7 +82,7 @@ Future<void> showHelixDialog(BuildContext context, AppController app) async {
         width: 560,
         child: SingleChildScrollView(
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr.helixNote, style: const TextStyle(color: Palette.textDim, height: 1.4)),
+            Text(tr.helixNote, style: TextStyle(color: Palette.textDim, height: 1.4)),
             const SizedBox(height: Space.l),
             SectionLabel(tr.helixReport),
             const SizedBox(height: Space.s),
@@ -98,7 +98,7 @@ Future<void> showHelixDialog(BuildContext context, AppController app) async {
               for (final line in h.unmapped)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 4),
-                  child: Text(line, style: const TextStyle(fontFamily: 'Menlo', fontSize: 12.5, color: Palette.textDim)),
+                  child: Text(line, style: TextStyle(fontFamily: 'Menlo', fontSize: 12.5, color: Palette.textDim)),
                 ),
             ],
           ]),
@@ -204,7 +204,7 @@ class _SaveRecipeDialogState extends State<_SaveRecipeDialog> {
           child: SingleChildScrollView(
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
-                Text(tr.instrument, style: const TextStyle(color: Palette.textDim)),
+                Text(tr.instrument, style: TextStyle(color: Palette.textDim)),
                 const SizedBox(width: Space.m),
                 for (final (label, value) in [(tr.guitar, 'guitar'), (tr.bass, 'bass')]) ...[
                   PillButton(
@@ -227,9 +227,9 @@ class _SaveRecipeDialogState extends State<_SaveRecipeDialog> {
               _field(_idea, tr.fieldIdea, lines: 2),
               _field(_srcTitle, tr.fieldSourceTitle),
               _field(_srcUrl, tr.fieldSourceUrl),
-              if (_tried && !_valid) Text(tr.recipeNeeds, style: const TextStyle(color: Palette.warn)),
+              if (_tried && !_valid) Text(tr.recipeNeeds, style: TextStyle(color: Palette.warn)),
               const SizedBox(height: Space.s),
-              Text(tr.recipeWhere(AppPaths.recipes), style: const TextStyle(color: Palette.textFaint, fontSize: 12)),
+              Text(tr.recipeWhere(AppPaths.recipes), style: TextStyle(color: Palette.textFaint, fontSize: 12)),
             ]),
           ),
         ),
@@ -301,6 +301,20 @@ class _SettingsDialogState extends State<_SettingsDialog> {
                 ),
             ]),
             const SizedBox(height: Space.l),
+            SectionLabel(tr.theme),
+            const SizedBox(height: Space.s),
+            Wrap(spacing: Space.s, runSpacing: Space.s, children: [
+              for (final t in uiThemes)
+                _ThemeTile(
+                  theme: t,
+                  selected: s.theme == t.id,
+                  onTap: () async {
+                    await app.updateSettings((x) => x.theme = t.id);
+                    if (context.mounted) Navigator.pop(context);
+                  },
+                ),
+            ]),
+            const SizedBox(height: Space.l),
             SectionLabel('MCP'),
             const SizedBox(height: Space.s),
             Row(children: [
@@ -321,7 +335,7 @@ class _SettingsDialogState extends State<_SettingsDialog> {
                 },
               ),
               const SizedBox(width: Space.m),
-              Expanded(child: Text(tr.mcpAutoStart, style: const TextStyle(color: Palette.textDim))),
+              Expanded(child: Text(tr.mcpAutoStart, style: TextStyle(color: Palette.textDim))),
             ]),
             const SizedBox(height: Space.l),
             SectionLabel(tr.helperPath),
@@ -341,7 +355,7 @@ class _SettingsDialogState extends State<_SettingsDialog> {
               const SizedBox(height: Space.l),
               SectionLabel(tr.demo),
               const SizedBox(height: Space.s),
-              Text(tr.resetDemoBody, style: const TextStyle(color: Palette.textDim)),
+              Text(tr.resetDemoBody, style: TextStyle(color: Palette.textDim)),
               const SizedBox(height: Space.s),
               PillButton(
                 label: tr.resetDemo,
@@ -356,7 +370,7 @@ class _SettingsDialogState extends State<_SettingsDialog> {
             const SizedBox(height: Space.l),
             SectionLabel(tr.yourFiles),
             const SizedBox(height: Space.s),
-            SelectableText(AppPaths.documents, style: const TextStyle(color: Palette.textDim, fontSize: 12.5)),
+            SelectableText(AppPaths.documents, style: TextStyle(color: Palette.textDim, fontSize: 12.5)),
           ]),
         ),
       ),
@@ -433,7 +447,7 @@ class _DiagnosticsDialogState extends State<_DiagnosticsDialog> {
         content: SizedBox(
           width: 620,
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(tr.diagBody, style: const TextStyle(color: Palette.textDim, height: 1.4)),
+            Text(tr.diagBody, style: TextStyle(color: Palette.textDim, height: 1.4)),
             const SizedBox(height: Space.l),
             Container(
               height: 300,
@@ -462,4 +476,59 @@ class _DiagnosticsDialogState extends State<_DiagnosticsDialog> {
           ),
         ],
       );
+}
+
+/// A theme preview: its own colours, whatever the current theme is.
+class _ThemeTile extends StatelessWidget {
+  const _ThemeTile({required this.theme, required this.selected, required this.onTap});
+
+  final UiTheme theme;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = theme;
+    return InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(t.radius),
+        child: Container(
+          width: 164,
+          padding: const EdgeInsets.all(Space.m),
+          decoration: BoxDecoration(
+            color: t.background,
+            borderRadius: BorderRadius.circular(t.radius),
+            border: Border.all(color: selected ? Palette.accent : t.line, width: selected ? 2 : 1),
+          ),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              for (final m in ['FX1', 'AMP', 'CAB', 'DLY', 'RVB'])
+                Container(
+                  width: 22,
+                  height: 6,
+                  margin: const EdgeInsetsDirectional.only(end: 4),
+                  decoration: BoxDecoration(color: t.modules[m], borderRadius: BorderRadius.circular(t.radiusSmall)),
+                ),
+            ]),
+            const SizedBox(height: Space.s),
+            Row(children: [
+              Container(
+                width: 12,
+                height: 12,
+                decoration: BoxDecoration(shape: BoxShape.circle, color: t.accent),
+              ),
+              const SizedBox(width: Space.s),
+              Expanded(
+                child: Text(t.name,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(color: t.text, fontWeight: FontWeight.w700, fontSize: 13)),
+              ),
+            ]),
+            const SizedBox(height: 2),
+            Text(t.inspiredBy == null ? ' ' : tr.themeInspired(t.inspiredBy!),
+                maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: t.textDim, fontSize: 11)),
+          ]),
+        ),
+    );
+  }
 }

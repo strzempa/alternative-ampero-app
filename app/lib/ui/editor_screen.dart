@@ -112,7 +112,7 @@ class _TopBar extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: Space.l),
           child: Row(children: [
-            const Icon(Icons.graphic_eq_rounded, color: Palette.accent),
+            Icon(Icons.graphic_eq_rounded, color: Palette.accent),
             if (MediaQuery.sizeOf(context).width > 1150) ...[
               const SizedBox(width: Space.s),
               const Text('Alternative Ampero', style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
@@ -145,7 +145,7 @@ class _TopBar extends StatelessWidget {
                 if (MediaQuery.sizeOf(context).width > 1000)
                 IconButton(
                   tooltip: tr.howToConnectClaude,
-                  icon: const Icon(Icons.info_outline_rounded, size: 20, color: Palette.textDim),
+                  icon: Icon(Icons.info_outline_rounded, size: 20, color: Palette.textDim),
                   onPressed: () => showMcpDialog(context, app),
                 ),
               ]),
@@ -165,7 +165,7 @@ class _TopBar extends StatelessWidget {
             else
               IconButton(
                 tooltip: tr.disconnect,
-                icon: const Icon(Icons.usb_off_rounded, size: 20, color: Palette.textDim),
+                icon: Icon(Icons.usb_off_rounded, size: 20, color: Palette.textDim),
                 onPressed: app.disconnect,
               ),
           ]),
@@ -198,7 +198,7 @@ class _MoreMenu extends StatelessWidget {
   Widget build(BuildContext context) => PopupMenuButton<_More>(
         tooltip: tr.more,
         color: Palette.surfaceHigher,
-        icon: const Icon(Icons.more_horiz_rounded, color: Palette.textDim),
+        icon: Icon(Icons.more_horiz_rounded, color: Palette.textDim),
         onSelected: (v) => _choose(context, v),
         itemBuilder: (_) => [
           _item(_More.exportFile, Icons.upload_file_rounded, tr.menuExport),
@@ -230,9 +230,9 @@ class _Tempo extends StatelessWidget {
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsetsDirectional.only(start: Space.m, end: 4),
         height: 32,
-        decoration: const ShapeDecoration(
+        decoration: ShapeDecoration(
           color: Palette.surface,
-          shape: StadiumBorder(side: BorderSide(color: Palette.line)),
+          shape: pillShape(side: BorderSide(color: Palette.line)),
         ),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
           Tooltip(
@@ -251,14 +251,14 @@ class _Tempo extends StatelessWidget {
             message: tr.tapTooltip,
             child: Material(
               color: Palette.accent.withAlpha(36),
-              shape: const StadiumBorder(),
+              shape: pillShape(),
               child: InkWell(
-                customBorder: const StadiumBorder(),
+                customBorder: pillShape(),
                 onTap: app.tap,
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: Space.m, vertical: 4),
                   child: Text(tr.tap,
-                      style: const TextStyle(
+                      style: TextStyle(
                           fontSize: 11, fontWeight: FontWeight.w800, color: Palette.accent, letterSpacing: 1)),
                 ),
               ),
@@ -269,22 +269,22 @@ class _Tempo extends StatelessWidget {
 }
 
 class _StatusPill extends StatelessWidget {
-  const _StatusPill({required this.text, this.led, this.color = Palette.text});
+  const _StatusPill({required this.text, this.led, this.color});
   final String text;
   final Color? led;
-  final Color color;
+  final Color? color;
 
   @override
   Widget build(BuildContext context) => Container(
         padding: const EdgeInsets.symmetric(horizontal: Space.m, vertical: 6),
         decoration: ShapeDecoration(
           color: Palette.surface,
-          shape: StadiumBorder(side: BorderSide(color: led ?? Palette.line)),
+          shape: pillShape(side: BorderSide(color: led ?? Palette.line)),
         ),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
           Led(on: led != null, color: led ?? Palette.ledOff, size: 8),
           const SizedBox(width: Space.s),
-          Text(text, style: TextStyle(fontSize: 12.5, color: color, fontWeight: FontWeight.w600)),
+          Text(text, style: TextStyle(fontSize: 12.5, color: color ?? Palette.text, fontWeight: FontWeight.w600)),
         ]),
       );
 }
@@ -325,9 +325,9 @@ class _PresetList extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(vertical: 2),
                 child: Material(
                   color: selected ? Palette.surfaceHigh : Colors.transparent,
-                  shape: StadiumBorder(side: BorderSide(color: selected ? Palette.accent : Colors.transparent)),
+                  shape: pillShape(side: BorderSide(color: selected ? Palette.accent : Colors.transparent)),
                   child: InkWell(
-                    customBorder: const StadiumBorder(),
+                    customBorder: pillShape(),
                     onTap: () => _open(context, i),
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: Space.m),
@@ -348,7 +348,7 @@ class _PresetList extends StatelessWidget {
                                 style: TextStyle(color: name == 'Empty' ? Palette.textFaint : Palette.text)),
                           ),
                         ),
-                        if (unsaved) const Led(on: true, color: Palette.warn, size: 7),
+                        if (unsaved) Led(on: true, color: Palette.warn, size: 7),
                       ]),
                     ),
                   ),
@@ -427,7 +427,7 @@ class _PresetStripState extends State<_PresetStrip> {
                   fontWeight: FontWeight.w800,
                   color: Palette.accent,
                   fontFeatures: const [FontFeature.tabularFigures()],
-                  shadows: const [Shadow(color: Color(0x99FFB547), blurRadius: 12)])),
+                  shadows: [if (Palette.glow) Shadow(color: Palette.accent.withAlpha(0x99), blurRadius: 12)])),
         ),
         const SizedBox(width: Space.l),
         Expanded(
@@ -459,7 +459,7 @@ class _PresetStripState extends State<_PresetStrip> {
                     child: PresetName(p.name, badgeSize: 24, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w600)),
                   ),
                   const SizedBox(width: Space.s),
-                  const Icon(Icons.edit_outlined, size: 16, color: Palette.textFaint),
+                  Icon(Icons.edit_outlined, size: 16, color: Palette.textFaint),
                 ]),
               ),
           ]),
@@ -478,10 +478,10 @@ class _PresetStripState extends State<_PresetStrip> {
         ),
         const SizedBox(width: Space.s),
         if (p.unsaved) ...[
-          Tooltip(message: tr.unsaved, child: const Led(on: true, color: Palette.warn, size: 8)),
+          Tooltip(message: tr.unsaved, child: Led(on: true, color: Palette.warn, size: 8)),
           if (MediaQuery.sizeOf(context).width > 1100) ...[
             const SizedBox(width: Space.s),
-            Text(tr.unsaved, style: const TextStyle(color: Palette.warn, fontWeight: FontWeight.w600, fontSize: 12.5)),
+            Text(tr.unsaved, style: TextStyle(color: Palette.warn, fontWeight: FontWeight.w600, fontSize: 12.5)),
           ],
           const SizedBox(width: Space.m),
           if (MediaQuery.sizeOf(context).width > 1100)

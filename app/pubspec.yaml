@@ -1,7 +1,7 @@
 name: alternative_ampero_app
 description: "Open-source editor for the Hotone Ampero Mini with an MCP server. Not affiliated with Hotone."
 publish_to: 'none'
-version: 1.1.0+2
+version: 1.2.0+3
 
 environment:
   sdk: ^3.6.0

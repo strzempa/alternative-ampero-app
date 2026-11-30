@@ -17,7 +17,7 @@ class RingKnob extends StatefulWidget {
     required this.step,
     required this.onChanged,
     this.defaultValue,
-    this.color = Palette.accent,
+    this.color,
     this.size = Sizes.knob,
   });
 
@@ -28,7 +28,9 @@ class RingKnob extends StatefulWidget {
   final num step;
   final num? defaultValue;
   final ValueChanged<num> onChanged;
-  final Color color;
+
+  /// null = the theme's accent.
+  final Color? color;
   final double size;
 
   @override
@@ -75,7 +77,7 @@ class _RingKnobState extends State<RingKnob> {
           Text(widget.label,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: const TextStyle(fontSize: 12, color: Palette.textDim, fontWeight: FontWeight.w600)),
+              style: TextStyle(fontSize: 12, color: Palette.textDim, fontWeight: FontWeight.w600)),
           const SizedBox(height: Space.xs),
           Listener(
             onPointerSignal: (e) {
@@ -99,7 +101,7 @@ class _RingKnobState extends State<RingKnob> {
                 cursor: SystemMouseCursors.resizeUpDown,
                 child: CustomPaint(
                   size: Size.square(widget.size),
-                  painter: _RingPainter(frac: frac, color: widget.color, bipolar: widget.min < 0 && widget.max > 0,
+                  painter: _RingPainter(frac: frac, color: widget.color ?? Palette.accent, bipolar: widget.min < 0 && widget.max > 0,
                       zeroFrac: range <= 0 ? 0 : (-widget.min / range).toDouble()),
                 ),
               ),
@@ -108,7 +110,7 @@ class _RingKnobState extends State<RingKnob> {
           const SizedBox(height: Space.xs),
           Text(_format(_dragValue == null ? widget.value : _snap(_dragValue!.toDouble())),
               style: TextStyle(
-                  fontSize: 13, fontWeight: FontWeight.w700, color: widget.color, fontFeatures: const [FontFeature.tabularFigures()])),
+                  fontSize: 13, fontWeight: FontWeight.w700, color: widget.color ?? Palette.accent, fontFeatures: const [FontFeature.tabularFigures()])),
         ]),
       ),
     );
@@ -133,8 +135,8 @@ class _RingPainter extends CustomPainter {
     final rect = Rect.fromCircle(center: c, radius: r);
     final track = Paint()
       ..style = PaintingStyle.stroke
-      ..strokeWidth = 5
-      ..strokeCap = StrokeCap.round
+      ..strokeWidth = Palette.knobStroke
+      ..strokeCap = Palette.squareEdges ? StrokeCap.butt : StrokeCap.round
       ..color = Palette.surfaceHigher;
     canvas.drawArc(rect, _start, _sweep, false, track);
 
@@ -149,11 +151,11 @@ class _RingPainter extends CustomPainter {
       ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 4);
     final value = Paint()
       ..style = PaintingStyle.stroke
-      ..strokeWidth = 5
-      ..strokeCap = StrokeCap.round
+      ..strokeWidth = Palette.knobStroke
+      ..strokeCap = Palette.squareEdges ? StrokeCap.butt : StrokeCap.round
       ..color = color;
     if (a1 > 0.001) {
-      canvas.drawArc(rect, a0, a1, false, glow);
+      if (Palette.glow) canvas.drawArc(rect, a0, a1, false, glow);
       canvas.drawArc(rect, a0, a1, false, value);
     }
 

@@ -1,5 +1,27 @@
 # Changelog / Historia zmian
 
+## Unreleased (1.2.0)
+
+**English**
+
+- **Themes** (Settings > Theme): six looks for the editor. *Valve Glow* (the default), and five new:
+  *Quad Night* in the spirit of Neural DSP Quad Cortex (pitch black, big rounded tiles, white
+  highlights), *Signal Red* in the spirit of Line 6 Helix (charcoal, square corners, a colour per
+  effect category), *Monolith* in the spirit of Darkglass (black and white, hairlines, no glow),
+  *Deep Blue* in the spirit of Fractal Audio Axe-Fx, and *Studio Light* for daylight. They borrow a
+  mood (colours, corners, glow), not logos or layouts, and imply no affiliation.
+- The screenshot mode also captures the editor in every theme.
+
+**Polski**
+
+- **Motywy** (Ustawienia > Wygląd): sześć wyglądów edytora. *Valve Glow* (domyślny) i pięć nowych:
+  *Quad Night* w duchu Neural DSP Quad Cortex (czerń, duże zaokrąglone kafle, białe wyróżnienia),
+  *Signal Red* w duchu Line 6 Helix (grafit, ostre rogi, kolor dla każdej kategorii efektów),
+  *Monolith* w duchu Darkglass (czerń i biel, cienkie linie, bez poświaty), *Deep Blue* w duchu
+  Fractal Audio Axe-Fx oraz *Studio Light* na dzień. Zapożyczają nastrój (kolory, rogi, poświatę),
+  nie logotypy ani układy, i nie oznaczają żadnej współpracy z producentami.
+- Tryb zrzutów ekranu robi też zrzut edytora w każdym motywie.
+
 ## 1.1.0 — 2026-11-29
 
 **English**

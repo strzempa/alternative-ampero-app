@@ -19,7 +19,7 @@ class BlockPanel extends StatelessWidget {
     final block = app.preset?.blocks[module];
     final alg = app.algorithmOf(module);
     if (block == null || alg == null) {
-      return Panel(child: Text(tr.pickBlock, style: const TextStyle(color: Palette.textDim)));
+      return Panel(child: Text(tr.pickBlock, style: TextStyle(color: Palette.textDim)));
     }
     final color = Palette.module(module);
     final knobs = [for (final p in alg.params) if (p.kind != ParamKind.menu && p.kind != ParamKind.switch_) p];
@@ -31,7 +31,7 @@ class BlockPanel extends StatelessWidget {
         Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Container(
             padding: const EdgeInsets.symmetric(horizontal: Space.m, vertical: 6),
-            decoration: ShapeDecoration(color: color.withAlpha(36), shape: StadiumBorder(side: BorderSide(color: color))),
+            decoration: ShapeDecoration(color: color.withAlpha(36), shape: pillShape(side: BorderSide(color: color))),
             child: Text(module, style: TextStyle(color: color, fontWeight: FontWeight.w800, letterSpacing: 1.2, fontSize: 12)),
           ),
           const SizedBox(width: Space.m),
@@ -45,13 +45,13 @@ class BlockPanel extends StatelessWidget {
                     child: Text(alg.name.isEmpty ? block.algorithm : alg.name,
                         style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w700)),
                   ),
-                  const Icon(Icons.expand_more_rounded, color: Palette.textDim),
+                  Icon(Icons.expand_more_rounded, color: Palette.textDim),
                 ]),
               ),
               if (alg.basedOn != null)
                 Padding(
                   padding: const EdgeInsets.only(top: 2),
-                  child: Text(tr.basedOn(alg.basedOn!), style: const TextStyle(color: Palette.textDim, fontSize: 12.5)),
+                  child: Text(tr.basedOn(alg.basedOn!), style: TextStyle(color: Palette.textDim, fontSize: 12.5)),
                 ),
             ]),
           ),
@@ -62,7 +62,7 @@ class BlockPanel extends StatelessWidget {
           Text(alg.description!,
               // the catalog's descriptions are English: keep them left to right in RTL languages too
               textDirection: TextDirection.ltr,
-              style: const TextStyle(color: Palette.textDim, fontSize: 12.5, height: 1.4)),
+              style: TextStyle(color: Palette.textDim, fontSize: 12.5, height: 1.4)),
         ],
         const SizedBox(height: Space.l),
         Opacity(
@@ -83,7 +83,7 @@ class BlockPanel extends StatelessWidget {
             for (final p in menus) _MenuParam(app: app, module: module, param: p, value: block.values[p.name], color: color),
             for (final p in switches)
               Column(mainAxisSize: MainAxisSize.min, children: [
-                Text(p.name, style: const TextStyle(fontSize: 12, color: Palette.textDim, fontWeight: FontWeight.w600)),
+                Text(p.name, style: TextStyle(fontSize: 12, color: Palette.textDim, fontWeight: FontWeight.w600)),
                 const SizedBox(height: Space.s),
                 PillSwitch(
                   value: (block.values[p.name] as num? ?? 0) != 0,
@@ -92,7 +92,7 @@ class BlockPanel extends StatelessWidget {
               ]),
           ]),
         ),
-        if (alg.params.isEmpty) Text(tr.noParams, style: const TextStyle(color: Palette.textDim)),
+        if (alg.params.isEmpty) Text(tr.noParams, style: TextStyle(color: Palette.textDim)),
       ]),
     );
   }
@@ -113,7 +113,7 @@ class _MenuParam extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(param.name, style: const TextStyle(fontSize: 12, color: Palette.textDim, fontWeight: FontWeight.w600)),
+        Text(param.name, style: TextStyle(fontSize: 12, color: Palette.textDim, fontWeight: FontWeight.w600)),
         const SizedBox(height: Space.s),
         PopupMenuButton<String>(
           tooltip: param.name,
@@ -123,11 +123,11 @@ class _MenuParam extends StatelessWidget {
           itemBuilder: (_) => [for (final o in param.options) PopupMenuItem(value: o, child: Text(o))],
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: Space.m, vertical: 8),
-            decoration: ShapeDecoration(color: Palette.background, shape: StadiumBorder(side: BorderSide(color: color.withAlpha(140)))),
+            decoration: ShapeDecoration(color: Palette.background, shape: pillShape(side: BorderSide(color: color.withAlpha(140)))),
             child: Row(mainAxisSize: MainAxisSize.min, children: [
               Text('${value ?? '—'}', style: TextStyle(color: color, fontWeight: FontWeight.w700)),
               const SizedBox(width: Space.xs),
-              const Icon(Icons.unfold_more_rounded, size: 16, color: Palette.textDim),
+              Icon(Icons.unfold_more_rounded, size: 16, color: Palette.textDim),
             ]),
           ),
         ),
