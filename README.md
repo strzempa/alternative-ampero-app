@@ -30,13 +30,13 @@ together with a **library of 43 ready-made presets** inspired by famous guitaris
 | Part | State |
 |---|---|
 | USB MIDI / SysEx protocol | Decoded from captures and confirmed on the pedal: read presets, live edits (algorithm, parameter, on/off), preset change, rename, save, patch volume/tempo, module order ([docs/PROTOCOL.md](docs/PROTOCOL.md)) |
-| Desktop app (`app/`) | Flutter, macOS. Connects to the pedal over USB, preset list P01-1 … P33-3, signal chain, knobs, undo/redo, recipe library, built-in MCP server. Demo mode (virtual pedal) without hardware |
+| Desktop app (`app/`) | Flutter, macOS. Connects to the pedal over USB, preset list P01-1 … P33-3, signal chain, knobs, undo/redo, recipe library, built-in MCP server. Demo mode (virtual pedal) without hardware. UI in English, Polish, Chinese, Spanish, German, French, Portuguese, Italian, Russian, Japanese, Korean and Turkish |
 | MCP server | Claude reads and edits the open preset live; saving needs a code you read from the app |
 | Preset library | 43 recipes (21 guitar, 22 bass) with sources and an honest confidence note, in [library/recipes/](library/recipes/); load them from the app's Library or all at once with `ampero_load_library.dart` |
 | Command-line tools | `core/bin/ampero_read.dart` (read only), `ampero_edit.dart` (live edits), `ampero_load_library.dart` (write the library to the pedal) |
 | Effects catalog | Built locally from your own Ampero Editor install; Hotone files are never shipped |
 
-Not done yet: picking up changes made on the pedal itself while the app is open, moving modules in
+Not done yet: drum machine, looper and tuner control (planned, [docs/ROADMAP.md](docs/ROADMAP.md)), picking up changes made on the pedal itself while the app is open, moving modules in
 the app, the factory bank, Linux. Windows is experimental and untested (see above).
 
 ## Safety
@@ -144,6 +144,7 @@ Very welcome, in English or Polish:
   Describe the real rig with sources, map it to Ampero blocks, never copy someone else's preset file.
 - **Tune a draft recipe** on a real pedal and send the values.
 - **Test the Windows build** with your pedal and fill in the [Windows test report](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- **Translations**: fix or improve a language in [app/lib/l10n_more.dart](app/lib/l10n_more.dart).
 - **Code**: Linux MIDI helper, module reordering in the app, pedal-side changes.
 
 ## Credits

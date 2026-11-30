@@ -1,32 +1,33 @@
 # Roadmap
 
-## 0.1 — Protocol confirmed (needs the pedal)
-- [x] Session scenario, capture parser and checklist: docs/CAPTURE_SESSION.md, `tools/sysex_log.py`, docs/PEDAL_DAY.md
-- [ ] Capture the official editor ↔ Ampero Mini with MIDI Monitor ("Spy on output to destinations")
-- [ ] Fix the model tag (P2), handshake `0x500`, the pedal's replies
-- [ ] Parameter ID formula and value encoding (P3)
-- [x] CoreMIDI helper `helper/ampero-midi` + Dart `MidiHelperTransport` + read-only `ampero_probe` (docs/MIDI_HELPER.md; builds and tests pass on macOS, not yet run on a pedal)
-- [ ] `MidiAmperoDevice` on top of the transport, once P3 is known
+## Done (1.0–1.1)
+- [x] Protocol decoded from captures and confirmed on an Ampero Mini (fw 2.2): presets, live edits,
+      on/off, preset change, rename, save, patch volume / tempo, module order (docs/PROTOCOL.md)
+- [x] `MidiAmperoDevice`, CLI tools, desktop app on the real pedal, MCP on the real pedal
+- [x] Library of 43 recipes with sources
+- [x] Ready-to-use macOS app in releases; Windows build (experimental, untested)
+- [x] UI in English (default), Polish and 10 more languages
 
-## 0.2 — Live editing over MCP
-- [ ] `set_parameter`, `set_block_enabled`, `select_algorithm` on the real pedal
-- [ ] `select_preset` (Program Change or SysEx)
-- [ ] Read the current preset (preset header/data/tail packets)
+## Next: drum machine, looper, tuner, metronome
+Not supported yet; the guards block everything that is not confirmed. Plan, in small steps on the pedal:
 
-## 0.3 — Library
-- [ ] 20 recipes (10 guitar, 10 bass), each with ≥2 sources
-- [ ] `apply_recipe` on the real pedal; mark recipes `tested` after listening
-- [ ] Measure every Sound Clone in the library with `tools/clone_calibrate.py` (docs/NAM_BASS.md)
-- [ ] `.hlx` → recipe helper using a Helix→real gear→Ampero mapping
-- [ ] `.prst` reader (import a user's own Ampero preset files)
-
-## 0.4 — Desktop app (Flutter)
-- [x] Preset list, signal chain, knobs, library browser (demo mode)
-- [x] MCP toggle with the save code shown in the window
-- [ ] Real pedal through MidiAmperoDevice
-- [ ] macOS + Windows builds, signed
+1. **Drum machine.** The official editor has Drum controls (Play/Stop, style, volume, drum tempo).
+   Capture them with MIDI Monitor like the rest (docs/CAPTURE_SESSION.md) and decode.
+2. **Looper and tuner.** The official editor has no controls for them, so there is nothing to capture.
+   Lead: the Ampero II Stage "MIDI Control Information List" uses CC 37 drum Play/Stop, 38 rhythm,
+   39 drum volume, 60 tuner, 62 looper menu, 63 rec/overdub, 64 looper play/stop, and CC 48+ for
+   slot on/off, which matches what we confirmed on the Mini (CC 48–56). Test each CC on the Mini
+   one at a time before trusting it.
+   Source: https://www.allaccess.co.jp/hotone/ampero2stage/doc/Ampero%20II%20Stage_MIDI%20Control%20Information%20List.pdf
+3. **Metronome.** Probably one of the drum machine rhythms; check after step 1.
+4. Add the confirmed messages to `SafetyGuard` (Dart) and both helpers' guards, then a Drum /
+   Looper / Tuner panel in the app and MCP tools (e.g. start the drums at the preset tempo).
 
 ## Later
-- Sound Clone / NAM workflow guide
-- Our own NAM → `.clo` converter, only if the format becomes known (would remove the need for D13)
-- Other Ampero models (Ampero, Ampero One, Ampero II) if their protocol matches
+- Pick up changes made on the pedal itself while the app is open
+- Move modules (chain order) in the app UI; the protocol is known
+- Factory bank (read only)
+- Signed + notarized macOS app (needs an Apple Developer account)
+- Linux MIDI helper
+- `.prst` reader (import a user's own Ampero preset files), `.hlx` mapping improvements
+- Measure every Sound Clone in the library (docs/NAM_BASS.md); mark recipes `tested` after listening

@@ -288,8 +288,8 @@ class _SettingsDialogState extends State<_SettingsDialog> {
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
             SectionLabel(tr.language),
             const SizedBox(height: Space.s),
-            Row(children: [
-              for (final (label, code) in [('Polski', 'pl'), ('English', 'en')]) ...[
+            Wrap(spacing: Space.s, runSpacing: Space.s, children: [
+              for (final MapEntry(key: code, value: label) in appLanguages.entries)
                 PillButton(
                   label: label,
                   dense: true,
@@ -299,8 +299,6 @@ class _SettingsDialogState extends State<_SettingsDialog> {
                     if (context.mounted) Navigator.pop(context);
                   },
                 ),
-                const SizedBox(width: Space.s),
-              ],
             ]),
             const SizedBox(height: Space.l),
             SectionLabel('MCP'),

@@ -30,13 +30,13 @@ Do tego **biblioteka 43 gotowych presetów** inspirowanych znanymi gitarzystami 
 | Część | Stan |
 |---|---|
 | Protokół USB MIDI / SysEx | Rozszyfrowany z nagrań i sprawdzony na pedale: odczyt presetów, zmiany na żywo (algorytm, parametr, wł./wył.), zmiana presetu, nazwa, zapis, głośność i tempo presetu, kolejność modułów ([docs/PROTOCOL.md](docs/PROTOCOL.md)) |
-| Aplikacja (`app/`) | Flutter, macOS. Łączy się z pedałem przez USB, lista presetów P01-1 … P33-3, łańcuch, pokrętła, cofnij/ponów, biblioteka przepisów, wbudowany serwer MCP. Tryb demo (wirtualny pedał) bez sprzętu |
+| Aplikacja (`app/`) | Flutter, macOS. Łączy się z pedałem przez USB, lista presetów P01-1 … P33-3, łańcuch, pokrętła, cofnij/ponów, biblioteka przepisów, wbudowany serwer MCP. Tryb demo (wirtualny pedał) bez sprzętu. Interfejs po angielsku, polsku, chińsku, hiszpańsku, niemiecku, francusku, portugalsku, włosku, rosyjsku, japońsku, koreańsku i turecku |
 | Serwer MCP | Claude czyta i zmienia otwarty preset na żywo; zapis wymaga kodu, który odczytujesz z aplikacji |
 | Biblioteka | 43 przepisy (21 gitarowych, 22 basowe) ze źródłami i szczerą oceną pewności, w [library/recipes/](library/recipes/); wczytasz je z Biblioteki w aplikacji albo wszystkie naraz przez `ampero_load_library.dart` |
 | Narzędzia w terminalu | `core/bin/ampero_read.dart` (tylko odczyt), `ampero_edit.dart` (zmiany na żywo), `ampero_load_library.dart` (wgranie biblioteki na pedał) |
 | Katalog efektów | Budowany lokalnie z Twojej instalacji Ampero Editor; pliki Hotone nie są dołączane |
 
-Jeszcze nie ma: odbierania zmian zrobionych na samym pedale przy otwartej aplikacji, przestawiania
+Jeszcze nie ma: sterowania automatem perkusyjnym, looperem i tunerem (w planach, [docs/ROADMAP.md](docs/ROADMAP.md)), odbierania zmian zrobionych na samym pedale przy otwartej aplikacji, przestawiania
 modułów w aplikacji, banku fabrycznego, Linuksa. Windows jest eksperymentalny i nieprzetestowany (wyżej).
 
 ## Bezpieczeństwo
@@ -144,6 +144,7 @@ Bardzo mile widziana, po polsku albo po angielsku:
   Opisz prawdziwy sprzęt ze źródłami, przełóż go na bloki Ampero, nie kopiuj cudzych plików presetów.
 - **Dostrój przepis** na prawdziwym pedale i podeślij wartości.
 - **Przetestuj wersję na Windows** z pedałem i wypełnij [raport z testu](https://github.com/strzempa/alternative-ampero-app/issues/new?template=windows-test.yml).
+- **Tłumaczenia**: popraw albo ulepsz język w [app/lib/l10n_more.dart](app/lib/l10n_more.dart).
 - **Kod**: pomocnik MIDI dla Linuksa, przestawianie modułów w aplikacji, zmiany z pedału.
 
 ## Podziękowania

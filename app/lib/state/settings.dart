@@ -2,10 +2,12 @@
 import 'dart:convert';
 import 'dart:io';
 
+import '../l10n.dart';
+
 import 'paths.dart';
 
 class AppSettings {
-  AppSettings({this.language = 'pl', this.mcpPort = 8737, this.mcpAutoStart = false, this.helperPath});
+  AppSettings({this.language = 'en', this.mcpPort = 8737, this.mcpAutoStart = false, this.helperPath});
 
   String language;
   int mcpPort;
@@ -15,7 +17,7 @@ class AppSettings {
   String? helperPath;
 
   factory AppSettings.fromJson(Map<String, dynamic> j) => AppSettings(
-        language: j['language'] == 'en' ? 'en' : 'pl',
+        language: appLanguages.containsKey(j['language']) ? j['language'] as String : 'en',
         mcpPort: (j['mcp_port'] as num?)?.toInt() ?? 8737,
         mcpAutoStart: j['mcp_auto_start'] as bool? ?? false,
         helperPath: (j['helper_path'] as String?)?.trim().isEmpty == true ? null : j['helper_path'] as String?,

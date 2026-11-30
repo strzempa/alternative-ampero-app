@@ -217,6 +217,23 @@ void main() {
       expect(tr.save, 'Save');
       await app.updateSettings((s) => s.language = 'pl');
       expect(tr.save, 'Zapisz');
+      await app.updateSettings((s) => s.language = 'de');
+      expect(tr.save, 'Speichern');
+      expect(tr.saveTooltip('P07-1'), '⌘S · speichert in P07-1');
+      await app.updateSettings((s) => s.language = 'xx');
+      expect(tr.save, 'Save', reason: 'unknown codes fall back to English');
+    });
+
+    test('every language translates every text and keeps the placeholders', () {
+      final english = const LEn();
+      for (final code in appLanguages.keys) {
+        setLanguage(code);
+        expect(tr.code, code);
+        expect(tr.catalogInfo(12, 'X'), allOf(contains('12'), contains('X')));
+        expect(tr.confirmSlotBody('NAME', 'P07-1'), allOf(contains('NAME'), contains('P07-1')));
+        if (code != 'en') expect(tr.connect, isNot(english.connect), reason: code);
+      }
+      setLanguage('en');
     });
   });
 
@@ -228,7 +245,7 @@ void main() {
     final app = _controller();
     await tester.runAsync(() => app.loadCatalog(path: _catalog));
     await tester.pumpWidget(AmperoApp(app: app));
-    expect(find.text('Tryb demo'), findsOneWidget);
+    expect(find.text('Demo mode'), findsOneWidget);
 
     await tester.runAsync(() async {
       await app.startDemo();
@@ -236,7 +253,7 @@ void main() {
     });
     await tester.pumpAndSettle();
     expect(find.byType(BlockCell), findsWidgets);
-    expect(find.text('Zapisz'), findsOneWidget);
+    expect(find.text('Save'), findsOneWidget);
 
     await tester.tap(find.byWidgetPredicate((w) => w is BlockCell && w.module == 'DLY'));
     await tester.pump(const Duration(milliseconds: 400)); // past the double-tap window
@@ -249,7 +266,7 @@ void main() {
     await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 10)));
     await tester.pumpAndSettle();
     expect(tester.widget<RingKnob>(find.byType(RingKnob).first).value, isNot(before));
-    expect(find.text('Niezapisane'), findsOneWidget);
+    expect(find.text('Unsaved'), findsOneWidget);
 
     // undo from the strip brings the value back
     await tester.tap(find.byIcon(Icons.undo_rounded));

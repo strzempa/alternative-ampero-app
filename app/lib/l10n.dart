@@ -1,9 +1,21 @@
-// Every text the app shows, in Polish and English. Widgets read the global [tr]; the language is a
-// setting, and changing it rebuilds the whole window (AmperoApp keys its tree by language).
+// Every text the app shows: English (the default) and Polish here, ten more in l10n_more.dart.
+// Widgets read the global [tr]; the language is a setting, and changing it rebuilds the whole
+// window (AmperoApp keys its tree by language).
 
-L tr = const LPl();
+import 'l10n_more.dart';
 
-void setLanguage(String code) => tr = code == 'en' ? const LEn() : const LPl();
+export 'l10n_more.dart' show moreLanguageNames;
+
+L tr = const LEn();
+
+/// Every language the app offers, in the order the settings show them: code -> own name.
+const Map<String, String> appLanguages = {'en': 'English', 'pl': 'Polski', ...moreLanguageNames};
+
+void setLanguage(String code) => tr = switch (code) {
+      'pl' => const LPl(),
+      'en' => const LEn(),
+      _ => moreLanguages[code] ?? const LEn(),
+    };
 
 abstract class L {
   const L();

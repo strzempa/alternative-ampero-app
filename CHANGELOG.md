@@ -12,6 +12,8 @@
 - **Ready-to-use macOS app** in every release (`AlternativeAmpero-macOS.zip`, universal, MIDI helper
   inside, ad-hoc signed), built by GitHub Actions.
 - Windows paths for settings (%APPDATA%) and for finding Ampero Editor's catalog.
+- **English is the default UI language**; 10 more languages besides Polish: Chinese, Spanish, German,
+  French, Portuguese, Italian, Russian, Japanese, Korean, Turkish (Settings > Language).
 - Presets from other players are welcome: README notes and a preset issue template.
 
 **Polski**
@@ -24,6 +26,8 @@
 - **Gotowa aplikacja na macOS** w każdym wydaniu (`AlternativeAmpero-macOS.zip`, Apple Silicon i Intel,
   pomocnik MIDI w środku, podpis ad-hoc), budowana przez GitHub Actions.
 - Ścieżki Windows dla ustawień (%APPDATA%) i szukania katalogu z Ampero Editor.
+- **Angielski jest domyślnym językiem interfejsu**; poza polskim 10 kolejnych: chiński, hiszpański,
+  niemiecki, francuski, portugalski, włoski, rosyjski, japoński, koreański, turecki (Ustawienia > Język).
 - Presety od innych grających mile widziane: informacja w README i szablon zgłoszenia.
 
 ## 1.0.0 — 2026-11-29
