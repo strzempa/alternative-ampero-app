@@ -201,6 +201,14 @@ Very welcome, in English or Polish:
 - Layout inspired by [Anagram App](https://github.com/jordaobass/anagram_app) by jordao_bass (MIT).
 - Built by strzempa with a lot of help from Claude (Anthropic).
 
+## Support
+
+Alternative Ampero App is free and has no ads. If it helps you dial in great tones on your Ampero Mini, you can buy me a coffee:
+
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/strzempa)
+
+[![Sponsor on GitHub](https://img.shields.io/badge/GitHub%20Sponsors-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/strzempa)
+
 ## License
 
 [MIT](LICENSE)
